@@ -3,33 +3,33 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "base",
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "startDate": "2026-11-06",
-  "cumulativePct": -1.9243381896074663,
-  "dayPct": -6.987577639751552,
+  "cumulativePct": null,
+  "dayPct": null,
+  "cumulativePending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+  "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
   "exposures": {
     "1.0": {
-      "cumulativePct": -1.9243381896074663,
-      "dayPct": -6.987577639751552
+      "cumulativePct": null,
+      "dayPct": null
     },
     "0.5": {
-      "cumulativePct": -0.7248302408367713,
-      "dayPct": -3.493788819875776
+      "cumulativePct": null,
+      "dayPct": null
     },
     "0.3": {
-      "cumulativePct": -0.37687664250368735,
-      "dayPct": -2.0962732919254656
+      "cumulativePct": null,
+      "dayPct": null
     }
   },
   "role": "comparison",
-  "tradingDays": 16,
+  "tradingDays": 17,
   "trades": 14,
-  "includesProvisional": [
-    "2026-11-27"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-137)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-144)"
 }

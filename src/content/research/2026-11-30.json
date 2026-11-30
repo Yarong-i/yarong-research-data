@@ -10,7 +10,8 @@
       "PREMARKET_CMP_OPUS-139",
       "PREMARKET_CMP_ASTRA62-142",
       "PREMARKET_CMP_ASTRA-140",
-      "PREMARKET_CMP_FABLE-141"
+      "PREMARKET_CMP_FABLE-141",
+      "POSTMARKET_CMP-144"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-138"
+        "PREMARKET-138",
+        "POSTMARKET_CMP-144"
       ],
       "premarket": {
         "status": "published",
@@ -64,8 +66,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "375500",
+            "name": "DL이앤씨",
+            "status": "provisional",
+            "open": 45200,
+            "close": 45700,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-11-30T06:40:36.703424+00:00",
+        "revision": "e61a1a1a5f89468e"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "375500",
+          "name": "DL이앤씨",
+          "dayPct": 1.106194690265494,
+          "cumPct": 14.677504987468959,
+          "exposures": {
+            "1.0": {
+              "dayPct": 1.106194690265494,
+              "cumPct": 14.677504987468959
+            },
+            "0.5": {
+              "dayPct": 0.553097345132747,
+              "cumPct": 7.330059955537815
+            },
+            "0.3": {
+              "dayPct": 0.3318584070796482,
+              "cumPct": 4.39350826832805
+            }
+          },
+          "asOf": "2026-11-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 17,
+          "trades": 13,
+          "restatedBy": "POSTMARKET_CMP-144"
+        }
       }
     },
     {
@@ -75,7 +121,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-139"
+        "PREMARKET_CMP_OPUS-139",
+        "POSTMARKET_CMP-144"
       ],
       "premarket": {
         "status": "published",
@@ -125,6 +172,40 @@
       "postmarket": {
         "status": "pending",
         "results": []
+      },
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "PRICE_PENDING",
+          "detail": "일봉 대조 불일치",
+          "ticker": "036460",
+          "name": "한국가스공사",
+          "dayPct": null,
+          "cumPct": null,
+          "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+          "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "exposures": {
+            "1.0": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.5": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.3": {
+              "dayPct": null,
+              "cumPct": null
+            }
+          },
+          "asOf": "2026-11-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 17,
+          "trades": 14,
+          "restatedBy": "POSTMARKET_CMP-144"
+        }
       }
     },
     {
@@ -134,7 +215,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-140"
+        "PREMARKET_CMP_ASTRA-140",
+        "POSTMARKET_CMP-144"
       ],
       "premarket": {
         "status": "published",
@@ -193,8 +275,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "018260",
+            "name": "삼성에스디에스",
+            "status": "provisional",
+            "open": 201500,
+            "close": 207000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-11-30T06:40:56.334234+00:00",
+        "revision": "1c3dddbdab66406c"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "018260",
+          "name": "삼성에스디에스",
+          "dayPct": 2.7295285359801413,
+          "cumPct": -12.341163331363658,
+          "exposures": {
+            "1.0": {
+              "dayPct": 2.7295285359801413,
+              "cumPct": -12.341163331363658
+            },
+            "0.5": {
+              "dayPct": 1.3647642679900707,
+              "cumPct": -6.1940773350601
+            },
+            "0.3": {
+              "dayPct": 0.8188585607940424,
+              "cumPct": -3.7200523182072343
+            }
+          },
+          "asOf": "2026-11-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 17,
+          "trades": 16,
+          "restatedBy": "POSTMARKET_CMP-144"
+        }
       }
     },
     {
@@ -204,7 +330,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-141"
+        "PREMARKET_CMP_FABLE-141",
+        "POSTMARKET_CMP-144"
       ],
       "premarket": {
         "status": "published",
@@ -284,6 +411,40 @@
       "postmarket": {
         "status": "pending",
         "results": []
+      },
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "PRICE_PENDING",
+          "detail": "일봉 대조 불일치",
+          "ticker": "006400",
+          "name": "삼성SDI",
+          "dayPct": null,
+          "cumPct": null,
+          "dayPending": "삼성SDI 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+          "cumPending": "가격 미확정일 포함: 11.30 삼성SDI 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "exposures": {
+            "1.0": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.5": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.3": {
+              "dayPct": null,
+              "cumPct": null
+            }
+          },
+          "asOf": "2026-11-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 2,
+          "trades": 1,
+          "restatedBy": "POSTMARKET_CMP-144"
+        }
       }
     },
     {
@@ -293,7 +454,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-142"
+        "PREMARKET_CMP_ASTRA62-142",
+        "POSTMARKET_CMP-144"
       ],
       "premarket": {
         "status": "published",
@@ -352,8 +514,42 @@
       "postmarket": {
         "status": "pending",
         "results": []
+      },
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "PRICE_PENDING",
+          "detail": "일봉 대조 불일치",
+          "ticker": "036460",
+          "name": "한국가스공사",
+          "dayPct": null,
+          "cumPct": null,
+          "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+          "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "exposures": {
+            "1.0": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.5": {
+              "dayPct": null,
+              "cumPct": null
+            },
+            "0.3": {
+              "dayPct": null,
+              "cumPct": null
+            }
+          },
+          "asOf": "2026-11-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 2,
+          "trades": 1,
+          "restatedBy": "POSTMARKET_CMP-144"
+        }
       }
     }
   ],
-  "updatedAt": "2026-11-29T23:32:24.624Z"
+  "updatedAt": "2026-11-30T06:41:17.196Z"
 }

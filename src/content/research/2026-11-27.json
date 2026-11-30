@@ -7,6 +7,26 @@
       "at": "2026-11-27T06:41:05.886098+00:00",
       "ticker": "모델 미기록:",
       "note": "운영 · 미기록 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-11-30T06:41:03.201444+00:00",
+      "ticker": "claude-opus-5-5:278470",
+      "note": "Opus 장후 값 갱신: 278470 종가 299,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-11-30T06:41:03.201444+00:00",
+      "ticker": "gpt-6-astra:278470",
+      "note": "Astra 장후 값 갱신: 278470 종가 299,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-11-30T06:41:03.201444+00:00",
+      "ticker": "claude-fable-5-2:006400",
+      "note": "Fable 장후 값 갱신: 006400 종가 452,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-11-30T06:41:03.201444+00:00",
+      "ticker": "gpt-6.2-astra:278470",
+      "note": "Astra 6.2 장후 값 갱신: 278470 종가 299,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
     }
   ],
   "source": {
@@ -161,21 +181,20 @@
           {
             "ticker": "278470",
             "name": "에이피알",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 322000,
             "close": 299500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-11-27T06:40:22.442406+00:00",
-        "revision": "13a879ae73176aca"
+        "revision": "9dfac3736725f7df"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "278470",
           "name": "에이피알",
           "dayPct": -6.987577639751552,
@@ -196,13 +215,67 @@
           },
           "asOf": "2026-11-27",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-137"
+          "restatedBy": "POSTMARKET_CMP-144"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-11-30T06:41:03.201444+00:00",
+          "revision": "13a879ae73176aca",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "278470",
+                "name": "에이피알",
+                "status": "provisional",
+                "open": 322000,
+                "close": 299500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-11-27T06:40:22.442406+00:00",
+            "revision": "13a879ae73176aca"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "278470",
+              "name": "에이피알",
+              "dayPct": -6.987577639751552,
+              "cumPct": -1.9243381896074663,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -6.987577639751552,
+                  "cumPct": -1.9243381896074663
+                },
+                "0.5": {
+                  "dayPct": -3.493788819875776,
+                  "cumPct": -0.7248302408367713
+                },
+                "0.3": {
+                  "dayPct": -2.0962732919254656,
+                  "cumPct": -0.37687664250368735
+                }
+              },
+              "asOf": "2026-11-27",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 16,
+              "trades": 14,
+              "restatedBy": "POSTMARKET_CMP-137"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -277,21 +350,20 @@
           {
             "ticker": "278470",
             "name": "에이피알",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 322000,
             "close": 299500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-11-27T06:40:22.442406+00:00",
-        "revision": "941c14fdecb2e48f"
+        "revision": "c3feaaab81c3918e"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "278470",
           "name": "에이피알",
           "dayPct": -6.987577639751552,
@@ -312,13 +384,67 @@
           },
           "asOf": "2026-11-27",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 15,
-          "restatedBy": "POSTMARKET_CMP-137"
+          "restatedBy": "POSTMARKET_CMP-144"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-11-30T06:41:03.201444+00:00",
+          "revision": "941c14fdecb2e48f",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "278470",
+                "name": "에이피알",
+                "status": "provisional",
+                "open": 322000,
+                "close": 299500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-11-27T06:40:22.442406+00:00",
+            "revision": "941c14fdecb2e48f"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "278470",
+              "name": "에이피알",
+              "dayPct": -6.987577639751552,
+              "cumPct": -14.670262856375727,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -6.987577639751552,
+                  "cumPct": -14.670262856375727
+                },
+                "0.5": {
+                  "dayPct": -3.493788819875776,
+                  "cumPct": -7.457070173878122
+                },
+                "0.3": {
+                  "dayPct": -2.0962732919254656,
+                  "cumPct": -4.502045494062312
+                }
+              },
+              "asOf": "2026-11-27",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 16,
+              "trades": 15,
+              "restatedBy": "POSTMARKET_CMP-137"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -415,21 +541,20 @@
           {
             "ticker": "006400",
             "name": "삼성SDI",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 422000,
             "close": 452500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-11-27T06:40:22.442406+00:00",
-        "revision": "69060a897c744ecc"
+        "revision": "e00852f27b844f95"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "006400",
           "name": "삼성SDI",
           "dayPct": 7.2274881516587675,
@@ -450,13 +575,67 @@
           },
           "asOf": "2026-11-27",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-137"
+          "restatedBy": "POSTMARKET_CMP-144"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-11-30T06:41:03.201444+00:00",
+          "revision": "69060a897c744ecc",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "006400",
+                "name": "삼성SDI",
+                "status": "provisional",
+                "open": 422000,
+                "close": 452500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-11-27T06:40:22.442406+00:00",
+            "revision": "69060a897c744ecc"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "006400",
+              "name": "삼성SDI",
+              "dayPct": 7.2274881516587675,
+              "cumPct": 7.2274881516587675,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 7.2274881516587675,
+                  "cumPct": 7.2274881516587675
+                },
+                "0.5": {
+                  "dayPct": 3.6137440758293837,
+                  "cumPct": 3.613744075829395
+                },
+                "0.3": {
+                  "dayPct": 2.1682464454976302,
+                  "cumPct": 2.1682464454976236
+                }
+              },
+              "asOf": "2026-11-27",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 1,
+              "trades": 1,
+              "restatedBy": "POSTMARKET_CMP-137"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -526,21 +705,20 @@
           {
             "ticker": "278470",
             "name": "에이피알",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 322000,
             "close": 299500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-11-27T06:40:22.442406+00:00",
-        "revision": "680ce749941252e3"
+        "revision": "5be94247528c7554"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "278470",
           "name": "에이피알",
           "dayPct": -6.987577639751552,
@@ -561,14 +739,68 @@
           },
           "asOf": "2026-11-27",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-137"
+          "restatedBy": "POSTMARKET_CMP-144"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-11-30T06:41:03.201444+00:00",
+          "revision": "680ce749941252e3",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "278470",
+                "name": "에이피알",
+                "status": "provisional",
+                "open": 322000,
+                "close": 299500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-11-27T06:40:22.442406+00:00",
+            "revision": "680ce749941252e3"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "278470",
+              "name": "에이피알",
+              "dayPct": -6.987577639751552,
+              "cumPct": -6.987577639751552,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -6.987577639751552,
+                  "cumPct": -6.987577639751552
+                },
+                "0.5": {
+                  "dayPct": -3.493788819875776,
+                  "cumPct": -3.493788819875776
+                },
+                "0.3": {
+                  "dayPct": -2.0962732919254656,
+                  "cumPct": -2.0962732919254656
+                }
+              },
+              "asOf": "2026-11-27",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 1,
+              "trades": 1,
+              "restatedBy": "POSTMARKET_CMP-137"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-27T06:41:21.542Z"
+  "updatedAt": "2026-11-30T06:41:17.196Z"
 }
