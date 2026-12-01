@@ -3,31 +3,33 @@
   "label": "GPT-6 Astra",
   "short": "Astra",
   "strategy": "base",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "startDate": "2026-11-06",
-  "cumulativePct": -12.341163331363658,
-  "dayPct": 2.7295285359801413,
+  "cumulativePct": -12.969220502991563,
+  "dayPct": -0.7164790174002067,
   "exposures": {
     "1.0": {
-      "cumulativePct": -12.341163331363658,
-      "dayPct": 2.7295285359801413
+      "cumulativePct": -12.969220502991563,
+      "dayPct": -0.7164790174002067
     },
     "0.5": {
-      "cumulativePct": -6.1940773350601,
-      "dayPct": 1.3647642679900707
+      "cumulativePct": -6.5301272115465885,
+      "dayPct": -0.35823950870010335
     },
     "0.3": {
-      "cumulativePct": -3.7200523182072343,
-      "dayPct": 0.8188585607940424
+      "cumulativePct": -3.9270000051384257,
+      "dayPct": -0.21494370522006198
     }
   },
   "role": "comparison",
-  "tradingDays": 17,
-  "trades": 16,
-  "includesProvisional": [],
+  "tradingDays": 18,
+  "trades": 17,
+  "includesProvisional": [
+    "2026-12-01"
+  ],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-144)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-151)"
 }

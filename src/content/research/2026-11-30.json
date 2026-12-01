@@ -12,6 +12,31 @@
       "at": "2026-12-01T06:41:03.125733+00:00",
       "ticker": "gpt-6-astra:018260",
       "note": "Astra 장후 값 갱신: 018260 종가 207,000원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-01T06:42:04.095577+00:00",
+      "ticker": "claude-sonnet-5:375500",
+      "note": "Sonnet 장후 값 갱신: 성과 확정"
+    },
+    {
+      "at": "2026-12-01T06:42:04.095577+00:00",
+      "ticker": "claude-opus-5-5:036460",
+      "note": "Opus 장후 값 갱신: 당일 미완료 → +1.13% · 누적 미완료 → -0.82% · 성과 확정"
+    },
+    {
+      "at": "2026-12-01T06:42:04.095577+00:00",
+      "ticker": "gpt-6-astra:018260",
+      "note": "Astra 장후 값 갱신: 성과 확정"
+    },
+    {
+      "at": "2026-12-01T06:42:04.095577+00:00",
+      "ticker": "claude-fable-5-2:006400",
+      "note": "Fable 장후 값 갱신: 당일 미완료 → +2.84% · 누적 미완료 → +10.27% · 성과 확정"
+    },
+    {
+      "at": "2026-12-01T06:42:04.095577+00:00",
+      "ticker": "gpt-6.2-astra:036460",
+      "note": "Astra 6.2 장후 값 갱신: 당일 미완료 → +1.13% · 누적 미완료 → -5.94% · 성과 확정"
     }
   ],
   "source": {
@@ -90,13 +115,12 @@
           }
         ],
         "publishedAt": "2026-11-30T06:40:36.703424+00:00",
-        "revision": "2ae8bde5466259e0"
+        "revision": "9c01ece107e6510c"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "375500",
           "name": "DL이앤씨",
           "dayPct": 1.106194690265494,
@@ -117,11 +141,11 @@
           },
           "asOf": "2026-11-30",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 17,
           "trades": 13,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-151"
         }
       },
       "postmarketHistory": [
@@ -143,6 +167,58 @@
             ],
             "publishedAt": "2026-11-30T06:40:36.703424+00:00",
             "revision": "e61a1a1a5f89468e"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "375500",
+              "name": "DL이앤씨",
+              "dayPct": 1.106194690265494,
+              "cumPct": 14.677504987468959,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.106194690265494,
+                  "cumPct": 14.677504987468959
+                },
+                "0.5": {
+                  "dayPct": 0.553097345132747,
+                  "cumPct": 7.330059955537815
+                },
+                "0.3": {
+                  "dayPct": 0.3318584070796482,
+                  "cumPct": 4.39350826832805
+                }
+              },
+              "asOf": "2026-11-30",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 17,
+              "trades": 13,
+              "restatedBy": "POSTMARKET_CMP-144"
+            }
+          }
+        },
+        {
+          "replacedAt": "2026-12-01T06:42:04.095577+00:00",
+          "revision": "2ae8bde5466259e0",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "375500",
+                "name": "DL이앤씨",
+                "status": "confirmed",
+                "open": 45200,
+                "close": 45700,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+                "closeStatus": "KIS_AUCTION"
+              }
+            ],
+            "publishedAt": "2026-11-30T06:40:36.703424+00:00",
+            "revision": "2ae8bde5466259e0"
           },
           "strategy": {
             "base": {
@@ -248,42 +324,95 @@
           }
         ],
         "publishedAt": "2026-11-30T06:40:56.334234+00:00",
-        "revision": "cfcae15314d48927"
+        "revision": "b781f7f24ef1878e"
       },
       "strategy": {
         "base": {
-          "executed": false,
-          "category": "PRICE_PENDING",
-          "detail": "일봉 대조 불일치",
+          "executed": true,
+          "category": "PICK",
           "ticker": "036460",
           "name": "한국가스공사",
-          "dayPct": null,
-          "cumPct": null,
-          "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
-          "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "dayPct": 1.1267605633802802,
+          "cumPct": -0.8192603100537488,
           "exposures": {
             "1.0": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 1.1267605633802802,
+              "cumPct": -0.8192603100537488
             },
             "0.5": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 0.5633802816901401,
+              "cumPct": -0.16553350979923165
             },
             "0.3": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 0.33802816901408406,
+              "cumPct": -0.04012242270369226
             }
           },
           "asOf": "2026-11-30",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 17,
-          "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "trades": 15,
+          "restatedBy": "POSTMARKET_CMP-151"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-01T06:42:04.095577+00:00",
+          "revision": "cfcae15314d48927",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "036460",
+                "name": "한국가스공사",
+                "status": "confirmed",
+                "open": 35500,
+                "close": 35900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+                "closeStatus": "KIS_AUCTION"
+              }
+            ],
+            "publishedAt": "2026-11-30T06:40:56.334234+00:00",
+            "revision": "cfcae15314d48927"
+          },
+          "strategy": {
+            "base": {
+              "executed": false,
+              "category": "PRICE_PENDING",
+              "detail": "일봉 대조 불일치",
+              "ticker": "036460",
+              "name": "한국가스공사",
+              "dayPct": null,
+              "cumPct": null,
+              "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+              "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+              "exposures": {
+                "1.0": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.5": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.3": {
+                  "dayPct": null,
+                  "cumPct": null
+                }
+              },
+              "asOf": "2026-11-30",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 17,
+              "trades": 14,
+              "restatedBy": "POSTMARKET_CMP-144"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -365,13 +494,12 @@
           }
         ],
         "publishedAt": "2026-11-30T06:40:56.334234+00:00",
-        "revision": "7b2a7f8112b2aacb"
+        "revision": "4609b0edd40c7e05"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "018260",
           "name": "삼성에스디에스",
           "dayPct": 2.7295285359801413,
@@ -392,11 +520,11 @@
           },
           "asOf": "2026-11-30",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 17,
           "trades": 16,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-151"
         }
       },
       "postmarketHistory": [
@@ -418,6 +546,58 @@
             ],
             "publishedAt": "2026-11-30T06:40:56.334234+00:00",
             "revision": "1c3dddbdab66406c"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "018260",
+              "name": "삼성에스디에스",
+              "dayPct": 2.7295285359801413,
+              "cumPct": -12.341163331363658,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.7295285359801413,
+                  "cumPct": -12.341163331363658
+                },
+                "0.5": {
+                  "dayPct": 1.3647642679900707,
+                  "cumPct": -6.1940773350601
+                },
+                "0.3": {
+                  "dayPct": 0.8188585607940424,
+                  "cumPct": -3.7200523182072343
+                }
+              },
+              "asOf": "2026-11-30",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 17,
+              "trades": 16,
+              "restatedBy": "POSTMARKET_CMP-144"
+            }
+          }
+        },
+        {
+          "replacedAt": "2026-12-01T06:42:04.095577+00:00",
+          "revision": "7b2a7f8112b2aacb",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "018260",
+                "name": "삼성에스디에스",
+                "status": "confirmed",
+                "open": 201500,
+                "close": 207000,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+                "closeStatus": "KIS_AUCTION"
+              }
+            ],
+            "publishedAt": "2026-11-30T06:40:56.334234+00:00",
+            "revision": "7b2a7f8112b2aacb"
           },
           "strategy": {
             "base": {
@@ -553,42 +733,95 @@
           }
         ],
         "publishedAt": "2026-11-30T06:40:56.334234+00:00",
-        "revision": "bcb0a8dd7ca4e38f"
+        "revision": "2dd2f8a89445f7db"
       },
       "strategy": {
         "base": {
-          "executed": false,
-          "category": "PRICE_PENDING",
-          "detail": "일봉 대조 불일치",
+          "executed": true,
+          "category": "PICK",
           "ticker": "006400",
           "name": "삼성SDI",
-          "dayPct": null,
-          "cumPct": null,
-          "dayPending": "삼성SDI 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
-          "cumPending": "가격 미확정일 포함: 11.30 삼성SDI 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "dayPct": 2.841530054644803,
+          "cumPct": 10.274389454328837,
           "exposures": {
             "1.0": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 2.841530054644803,
+              "cumPct": 10.274389454328837
             },
             "0.5": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 1.4207650273224015,
+              "cumPct": 5.085851915158113
             },
             "0.3": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 0.8524590163934408,
+              "cumPct": 3.0391888742133277
             }
           },
           "asOf": "2026-11-30",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 2,
-          "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "trades": 2,
+          "restatedBy": "POSTMARKET_CMP-151"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-01T06:42:04.095577+00:00",
+          "revision": "bcb0a8dd7ca4e38f",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "006400",
+                "name": "삼성SDI",
+                "status": "confirmed",
+                "open": 457500,
+                "close": 470500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+                "closeStatus": "KIS_AUCTION"
+              }
+            ],
+            "publishedAt": "2026-11-30T06:40:56.334234+00:00",
+            "revision": "bcb0a8dd7ca4e38f"
+          },
+          "strategy": {
+            "base": {
+              "executed": false,
+              "category": "PRICE_PENDING",
+              "detail": "일봉 대조 불일치",
+              "ticker": "006400",
+              "name": "삼성SDI",
+              "dayPct": null,
+              "cumPct": null,
+              "dayPending": "삼성SDI 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+              "cumPending": "가격 미확정일 포함: 11.30 삼성SDI 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+              "exposures": {
+                "1.0": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.5": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.3": {
+                  "dayPct": null,
+                  "cumPct": null
+                }
+              },
+              "asOf": "2026-11-30",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 2,
+              "trades": 1,
+              "restatedBy": "POSTMARKET_CMP-144"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -668,43 +901,96 @@
           }
         ],
         "publishedAt": "2026-11-30T06:40:56.334234+00:00",
-        "revision": "256b1de29991e840"
+        "revision": "bbfe75bdfb0e50df"
       },
       "strategy": {
         "base": {
-          "executed": false,
-          "category": "PRICE_PENDING",
-          "detail": "일봉 대조 불일치",
+          "executed": true,
+          "category": "PICK",
           "ticker": "036460",
           "name": "한국가스공사",
-          "dayPct": null,
-          "cumPct": null,
-          "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
-          "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+          "dayPct": 1.1267605633802802,
+          "cumPct": -5.93955034555157,
           "exposures": {
             "1.0": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 1.1267605633802802,
+              "cumPct": -5.93955034555157
             },
             "0.5": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 0.5633802816901401,
+              "cumPct": -2.9500918554807076
             },
             "0.3": {
-              "dayPct": null,
-              "cumPct": null
+              "dayPct": 0.33802816901408406,
+              "cumPct": -1.765331117137603
             }
           },
           "asOf": "2026-11-30",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 2,
-          "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "trades": 2,
+          "restatedBy": "POSTMARKET_CMP-151"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-01T06:42:04.095577+00:00",
+          "revision": "256b1de29991e840",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "036460",
+                "name": "한국가스공사",
+                "status": "confirmed",
+                "open": 35500,
+                "close": 35900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+                "closeStatus": "KIS_AUCTION"
+              }
+            ],
+            "publishedAt": "2026-11-30T06:40:56.334234+00:00",
+            "revision": "256b1de29991e840"
+          },
+          "strategy": {
+            "base": {
+              "executed": false,
+              "category": "PRICE_PENDING",
+              "detail": "일봉 대조 불일치",
+              "ticker": "036460",
+              "name": "한국가스공사",
+              "dayPct": null,
+              "cumPct": null,
+              "dayPending": "한국가스공사 일봉 대조 불일치 - 가격이 확정되면 채웁니다 (0%로 채우지 않음)",
+              "cumPending": "가격 미확정일 포함: 11.30 한국가스공사 일봉 대조 불일치 - 확정되면 누적을 다시 계산해 갱신합니다",
+              "exposures": {
+                "1.0": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.5": {
+                  "dayPct": null,
+                  "cumPct": null
+                },
+                "0.3": {
+                  "dayPct": null,
+                  "cumPct": null
+                }
+              },
+              "asOf": "2026-11-30",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 2,
+              "trades": 1,
+              "restatedBy": "POSTMARKET_CMP-144"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-01T06:41:17.156Z"
+  "updatedAt": "2026-12-01T06:42:33.314Z"
 }
