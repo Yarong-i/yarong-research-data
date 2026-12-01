@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-02",
+  "market": "open",
+  "registeredAt": "2026-12-01T23:31:19.193Z",
+  "corrections": [],
+  "source": {
+    "system": "YATC ASK",
+    "runs": [
+      "PREMARKET-152"
+    ],
+    "origins": [
+      "158 서버 공개용 내보내기"
+    ]
+  },
+  "models": [
+    {
+      "key": "sonnet",
+      "model": "claude-sonnet-5",
+      "label": "Claude Sonnet 5 (운영)",
+      "short": "Sonnet",
+      "role": "operating",
+      "runs": [
+        "PREMARKET-152"
+      ],
+      "premarket": {
+        "status": "published",
+        "picks": [
+          {
+            "order": 1,
+            "ticker": "259960",
+            "name": "크래프톤",
+            "reasons": [
+              "크래프톤은 2026-12-01 이사회에서 GPU 및 부대설비 취득(취득가액 2,770억원, 자산총액대비 2.94%)과 AI 데이터센터 운영법인 '크래프톤그리드'에 대한 신규 출자(취득금액 2,500억원, 자기자본대비 3.48%)를 결정했다고 공시했다.",
+              "해당 공시 관련 보도는 2026-12-01 정규장 종가 체결 시각(15:30) 이후인 15:56부터 집중적으로 나오기 시작했고(최초보도 1건에 반복 87건) 이는 전일 가격 자료에는 아직 반영되지 않은 신규 정보로 볼 수 있다.",
+              "2026-12-02 이른 아침까지도 '5천억 통 큰 베팅' 등 관련 보도가 이어지며 시장의 관심이 지속되고 있는 것으로 보인다."
+            ],
+            "risks": [
+              "총 약 5,270억원 규모 투자의 재원 조달 방식(자기자금 또는 차입 여부)이 공시에 명시되어 있지 않아 재무 부담 가능성을 판단하기 어렵다.",
+              "해당 공시 반영 전인 2026-12-01 정규장에서 주가는 직전 종가 대비 -0.95% 하락 마감해, 투자자들이 대규모 capex를 반드시 호재로 받아들일지는 불확실하다."
+            ],
+            "changeConditions": [
+              "12/2 개장 시가가 이미 공시 내용을 큰 폭으로 선반영해 갭업하거나, 반대로 재원조달 우려로 갭다운 출발할 경우 판단을 재검토해야 함",
+              "투자 재원이 차입에 의한 것으로 추가 확인되거나 신설법인 크래프톤그리드의 재무구조가 공개되어 레버리지 우려가 제기될 경우"
+            ],
+            "score": 5,
+            "rank": 1,
+            "finalRank": 1
+          },
+          {
+            "order": 2,
+            "ticker": "010140",
+            "name": "삼성중공업",
+            "reasons": [
+              "삼성중공업은 2026-12-01 오세아니아 지역 선주로부터 LNG운반선 1척(계약금액 3,326억원, 최근매출액대비 3.1%)을 수주했다고 공시했다.",
+              "같은 날 보도에 따르면 이번 수주는 셔틀탱커 1척을 포함한 총 2척, 5,354억원 규모이며 연간 수주 목표의 94%를 달성했다고 전해졌다.",
+              "보도에 따르면 한국기업평가는 2026-12-01 삼성중공업의 신용등급을 'A'로 상향 조정했다고 함.",
+              "2026-12-01 정규장에서 주가는 직전 종가 대비 +6.82% 상승 마감했다."
+            ],
+            "risks": [
+              "신용등급 상향 보도와 FLNG 시장 전망 기사는 가격 자료 기준시각 이후에 나온 자료로, 이미 발생한 12/1 급등의 원인으로 볼 수 없으며 익일 모멘텀 지속 여부는 불확실하다.",
+              "12/1 하루 동안 이미 +6.82% 급등해 단기 과열 및 차익매물 출회 가능성이 있다.",
+              "'FLNG 명가' 등 긍정적 업황 전망 기사는 구체적 분석기관명이나 수치 근거가 제목·요약에 제시되지 않아 신뢰도를 판단하기 어렵다."
+            ],
+            "changeConditions": [
+              "12/2 개장 후 전일 급등분에 대한 차익매물로 하락 전환되거나 거래량이 급감할 경우",
+              "한기평 신용등급 상향의 구체적 근거가 추가로 확인되면 긍정적으로, 반대로 FLNG 전망이 추측성 보도로 확인되면 부정적으로 재평가"
+            ],
+            "score": 6,
+            "rank": 2,
+            "finalRank": 2
+          }
+        ],
+        "excluded": [
+          {
+            "ticker": "005490",
+            "name": "POSCO홀딩스",
+            "reason": "확인된 추천 이유가 이 종목의 새 공시·뉴스(수집 구간 내)를 인용하지 않음",
+            "rank": 3,
+            "score": 6
+          }
+        ],
+        "publishedAt": "2026-12-01T23:30:43.477417+00:00",
+        "rankStatus": "모델 순위 확인"
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "opus",
+      "model": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "short": "Opus",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra",
+      "model": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "short": "Astra",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "fable",
+      "model": "claude-fable-5-2",
+      "label": "Claude Fable 5.2",
+      "short": "Fable",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra62",
+      "model": "gpt-6.2-astra",
+      "label": "GPT-6.2 Astra",
+      "short": "Astra 6.2",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    }
+  ]
+}
