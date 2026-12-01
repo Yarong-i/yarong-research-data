@@ -78,8 +78,30 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 48850,
+            "close": 48500,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "010140",
+            "name": "삼성중공업",
+            "status": "provisional",
+            "open": 15670,
+            "close": 16130,
+            "prevClose": 15100,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-01T06:40:53.736811+00:00",
+        "revision": "0f4a76ce97525b8f"
       }
     },
     {
@@ -142,8 +164,19 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 48850,
+            "close": 48500,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "revision": "d3e1b01c33e514ed"
       }
     },
     {
@@ -192,8 +225,19 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 48850,
+            "close": 48500,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "revision": "d3e1b01c33e514ed"
       }
     },
     {
@@ -315,5 +359,5 @@
       }
     }
   ],
-  "updatedAt": "2026-11-30T23:31:22.343Z"
+  "updatedAt": "2026-12-01T06:41:17.156Z"
 }
