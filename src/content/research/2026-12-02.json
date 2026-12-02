@@ -10,7 +10,8 @@
       "PREMARKET_CMP_OPUS-153",
       "PREMARKET_CMP_ASTRA62-155",
       "PREMARKET_CMP_ASTRA-156",
-      "PREMARKET_CMP_FABLE-154"
+      "PREMARKET_CMP_FABLE-154",
+      "POSTMARKET_CMP-158"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-152"
+        "PREMARKET-152",
+        "POSTMARKET_CMP-158"
       ],
       "premarket": {
         "status": "published",
@@ -87,8 +89,62 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "259960",
+            "name": "크래프톤",
+            "status": "provisional",
+            "open": 207000,
+            "close": 202000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "010140",
+            "name": "삼성중공업",
+            "status": "provisional",
+            "open": 16150,
+            "close": 16200,
+            "prevClose": 16130,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-02T06:41:12.185536+00:00",
+        "revision": "aeab4bb5180e0747"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "259960",
+          "name": "크래프톤",
+          "dayPct": -2.4154589371980673,
+          "cumPct": 11.105723066493933,
+          "exposures": {
+            "1.0": {
+              "dayPct": -2.4154589371980673,
+              "cumPct": 11.105723066493933
+            },
+            "0.5": {
+              "dayPct": -1.2077294685990336,
+              "cumPct": 5.653948217175886
+            },
+            "0.3": {
+              "dayPct": -0.7246376811594202,
+              "cumPct": 3.4142722907943845
+            }
+          },
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 19,
+          "trades": 15,
+          "restatedBy": "POSTMARKET_CMP-158"
+        }
       }
     },
     {
@@ -98,7 +154,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-153"
+        "PREMARKET_CMP_OPUS-153",
+        "POSTMARKET_CMP-158"
       ],
       "premarket": {
         "status": "published",
@@ -161,8 +218,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "005490",
+            "name": "POSCO홀딩스",
+            "status": "provisional",
+            "open": 265000,
+            "close": 259000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-02T06:41:23.763409+00:00",
+        "revision": "02cd767bc1bdf235"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "005490",
+          "name": "POSCO홀딩스",
+          "dayPct": -2.264150943396226,
+          "cumPct": -3.7593818879311125,
+          "exposures": {
+            "1.0": {
+              "dayPct": -2.264150943396226,
+              "cumPct": -3.7593818879311125
+            },
+            "0.5": {
+              "dayPct": -1.132075471698113,
+              "cumPct": -1.6493326911757755
+            },
+            "0.3": {
+              "dayPct": -0.6792452830188678,
+              "cumPct": -0.9324932314634937
+            }
+          },
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 19,
+          "trades": 17,
+          "restatedBy": "POSTMARKET_CMP-158"
+        }
       }
     },
     {
@@ -172,7 +273,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-156"
+        "PREMARKET_CMP_ASTRA-156",
+        "POSTMARKET_CMP-158"
       ],
       "premarket": {
         "status": "published",
@@ -243,8 +345,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "005490",
+            "name": "POSCO홀딩스",
+            "status": "provisional",
+            "open": 265000,
+            "close": 259000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-02T06:41:23.763409+00:00",
+        "revision": "6db22285e8d7f547"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "005490",
+          "name": "POSCO홀딩스",
+          "dayPct": -2.264150943396226,
+          "cumPct": -14.939728718018175,
+          "exposures": {
+            "1.0": {
+              "dayPct": -2.264150943396226,
+              "cumPct": -14.939728718018175
+            },
+            "0.5": {
+              "dayPct": -1.132075471698113,
+              "cumPct": -7.588276714812093
+            },
+            "0.3": {
+              "dayPct": -0.6792452830188678,
+              "cumPct": -4.579571325858245
+            }
+          },
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 19,
+          "trades": 18,
+          "restatedBy": "POSTMARKET_CMP-158"
+        }
       }
     },
     {
@@ -254,7 +400,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-154"
+        "PREMARKET_CMP_FABLE-154",
+        "POSTMARKET_CMP-158"
       ],
       "premarket": {
         "status": "published",
@@ -334,8 +481,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "005490",
+            "name": "POSCO홀딩스",
+            "status": "provisional",
+            "open": 265000,
+            "close": 259000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-02T06:41:23.763409+00:00",
+        "revision": "5e7124c3ff964115"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "005490",
+          "name": "POSCO홀딩스",
+          "dayPct": -2.264150943396226,
+          "cumPct": 10.941471768351008,
+          "exposures": {
+            "1.0": {
+              "dayPct": -2.264150943396226,
+              "cumPct": 10.941471768351008
+            },
+            "0.5": {
+              "dayPct": -1.132075471698113,
+              "cumPct": 5.42116095126266
+            },
+            "0.3": {
+              "dayPct": -0.6792452830188678,
+              "cumPct": 3.240565098756698
+            }
+          },
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 4,
+          "trades": 4,
+          "restatedBy": "POSTMARKET_CMP-158"
+        }
       }
     },
     {
@@ -345,7 +536,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-155"
+        "PREMARKET_CMP_ASTRA62-155",
+        "POSTMARKET_CMP-158"
       ],
       "premarket": {
         "status": "published",
@@ -401,10 +593,54 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "005490",
+            "name": "POSCO홀딩스",
+            "status": "provisional",
+            "open": 265000,
+            "close": 259000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-02T06:41:23.763409+00:00",
+        "revision": "3a89791b64f1c7c3"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "005490",
+          "name": "POSCO홀딩스",
+          "dayPct": -2.264150943396226,
+          "cumPct": -8.727885646522548,
+          "exposures": {
+            "1.0": {
+              "dayPct": -2.264150943396226,
+              "cumPct": -8.727885646522548
+            },
+            "0.5": {
+              "dayPct": -1.132075471698113,
+              "cumPct": -4.392505275615932
+            },
+            "0.3": {
+              "dayPct": -0.6792452830188678,
+              "cumPct": -2.642300487687943
+            }
+          },
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 4,
+          "trades": 4,
+          "restatedBy": "POSTMARKET_CMP-158"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-01T23:33:18.771Z"
+  "updatedAt": "2026-12-02T06:42:18.963Z"
 }

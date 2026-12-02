@@ -17,6 +17,31 @@
       "at": "2026-12-01T06:42:04.095577+00:00",
       "ticker": "gpt-6-astra:034020",
       "note": "Astra 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-02T06:42:01.905761+00:00",
+      "ticker": "claude-sonnet-5:034020",
+      "note": "Sonnet 장후 값 갱신: 034020 종가 48,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 010140 종가 16,130원 그대로, 잠정 → 확정, 근거 PROVISIONAL_UNCONFIRMED → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-02T06:42:01.905761+00:00",
+      "ticker": "claude-opus-5-5:034020",
+      "note": "Opus 장후 값 갱신: 034020 종가 48,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-02T06:42:01.905761+00:00",
+      "ticker": "gpt-6-astra:034020",
+      "note": "Astra 장후 값 갱신: 034020 종가 48,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-02T06:42:01.905761+00:00",
+      "ticker": "claude-fable-5-2:010140",
+      "note": "Fable 장후 값 갱신: 010140 종가 16,130원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-02T06:42:01.905761+00:00",
+      "ticker": "gpt-6.2-astra:034020",
+      "note": "Astra 6.2 장후 값 갱신: 034020 종가 48,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
     }
   ],
   "source": {
@@ -101,25 +126,25 @@
           {
             "ticker": "034020",
             "name": "두산에너빌리티",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 48850,
             "close": 48500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           },
           {
             "ticker": "010140",
             "name": "삼성중공업",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 15670,
             "close": 16130,
             "prevClose": 15100,
-            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
-            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-01T06:40:53.736811+00:00",
-        "revision": "5684d9bb4c96686b"
+        "revision": "a7979a083c4ac14e"
       },
       "postmarketHistory": [
         {
@@ -151,13 +176,74 @@
             "publishedAt": "2026-12-01T06:40:53.736811+00:00",
             "revision": "0f4a76ce97525b8f"
           }
+        },
+        {
+          "replacedAt": "2026-12-02T06:42:01.905761+00:00",
+          "revision": "5684d9bb4c96686b",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "034020",
+                "name": "두산에너빌리티",
+                "status": "provisional",
+                "open": 48850,
+                "close": 48500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              },
+              {
+                "ticker": "010140",
+                "name": "삼성중공업",
+                "status": "provisional",
+                "open": 15670,
+                "close": 16130,
+                "prevClose": 15100,
+                "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+                "closeStatus": "PROVISIONAL_UNCONFIRMED"
+              }
+            ],
+            "publishedAt": "2026-12-01T06:40:53.736811+00:00",
+            "revision": "5684d9bb4c96686b"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "dayPct": -0.7164790174002067,
+              "cumPct": 13.855864726555666,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.7164790174002067,
+                  "cumPct": 13.855864726555666
+                },
+                "0.5": {
+                  "dayPct": -0.35823950870010335,
+                  "cumPct": 6.945561276065582
+                },
+                "0.3": {
+                  "dayPct": -0.21494370522006198,
+                  "cumPct": 4.169120993646902
+                }
+              },
+              "asOf": "2026-12-01",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 18,
+              "trades": 14,
+              "restatedBy": "POSTMARKET_CMP-151"
+            }
+          }
         }
       ],
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "034020",
           "name": "두산에너빌리티",
           "dayPct": -0.7164790174002067,
@@ -178,11 +264,11 @@
           },
           "asOf": "2026-12-01",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 18,
           "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-151"
+          "restatedBy": "POSTMARKET_CMP-158"
         }
       }
     },
@@ -252,15 +338,15 @@
           {
             "ticker": "034020",
             "name": "두산에너빌리티",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 48850,
             "close": 48500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-01T06:41:07.891728+00:00",
-        "revision": "062b06a6fac7f937"
+        "revision": "49945507669201f5"
       },
       "postmarketHistory": [
         {
@@ -281,13 +367,64 @@
             ],
             "revision": "d3e1b01c33e514ed"
           }
+        },
+        {
+          "replacedAt": "2026-12-02T06:42:01.905761+00:00",
+          "revision": "062b06a6fac7f937",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "034020",
+                "name": "두산에너빌리티",
+                "status": "provisional",
+                "open": 48850,
+                "close": 48500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-01T06:41:07.891728+00:00",
+            "revision": "062b06a6fac7f937"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "dayPct": -0.7164790174002067,
+              "cumPct": -1.5298694992345374,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.7164790174002067,
+                  "cumPct": -1.5298694992345374
+                },
+                "0.5": {
+                  "dayPct": -0.35823950870010335,
+                  "cumPct": -0.5231800120671037
+                },
+                "0.3": {
+                  "dayPct": -0.21494370522006198,
+                  "cumPct": -0.2549798873017761
+                }
+              },
+              "asOf": "2026-12-01",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 18,
+              "trades": 16,
+              "restatedBy": "POSTMARKET_CMP-151"
+            }
+          }
         }
       ],
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "034020",
           "name": "두산에너빌리티",
           "dayPct": -0.7164790174002067,
@@ -308,11 +445,11 @@
           },
           "asOf": "2026-12-01",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 18,
           "trades": 16,
-          "restatedBy": "POSTMARKET_CMP-151"
+          "restatedBy": "POSTMARKET_CMP-158"
         }
       }
     },
@@ -368,15 +505,15 @@
           {
             "ticker": "034020",
             "name": "두산에너빌리티",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 48850,
             "close": 48500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-01T06:41:07.891728+00:00",
-        "revision": "6fd543b310a81f60"
+        "revision": "6ad27dee47f6d71b"
       },
       "postmarketHistory": [
         {
@@ -397,13 +534,64 @@
             ],
             "revision": "d3e1b01c33e514ed"
           }
+        },
+        {
+          "replacedAt": "2026-12-02T06:42:01.905761+00:00",
+          "revision": "6fd543b310a81f60",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "034020",
+                "name": "두산에너빌리티",
+                "status": "provisional",
+                "open": 48850,
+                "close": 48500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-01T06:41:07.891728+00:00",
+            "revision": "6fd543b310a81f60"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "dayPct": -0.7164790174002067,
+              "cumPct": -12.969220502991563,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.7164790174002067,
+                  "cumPct": -12.969220502991563
+                },
+                "0.5": {
+                  "dayPct": -0.35823950870010335,
+                  "cumPct": -6.5301272115465885
+                },
+                "0.3": {
+                  "dayPct": -0.21494370522006198,
+                  "cumPct": -3.9270000051384257
+                }
+              },
+              "asOf": "2026-12-01",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 18,
+              "trades": 17,
+              "restatedBy": "POSTMARKET_CMP-151"
+            }
+          }
         }
       ],
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "034020",
           "name": "두산에너빌리티",
           "dayPct": -0.7164790174002067,
@@ -424,11 +612,11 @@
           },
           "asOf": "2026-12-01",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 18,
           "trades": 17,
-          "restatedBy": "POSTMARKET_CMP-151"
+          "restatedBy": "POSTMARKET_CMP-158"
         }
       }
     },
@@ -504,21 +692,20 @@
           {
             "ticker": "010140",
             "name": "삼성중공업",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 15670,
             "close": 16130,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-01T06:41:07.891728+00:00",
-        "revision": "71a4a5ea38817c50"
+        "revision": "c3849748a5057a9a"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "010140",
           "name": "삼성중공업",
           "dayPct": 2.935545628589664,
@@ -539,13 +726,67 @@
           },
           "asOf": "2026-12-01",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-151"
+          "restatedBy": "POSTMARKET_CMP-158"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-02T06:42:01.905761+00:00",
+          "revision": "71a4a5ea38817c50",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "010140",
+                "name": "삼성중공업",
+                "status": "provisional",
+                "open": 15670,
+                "close": 16130,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-01T06:41:07.891728+00:00",
+            "revision": "71a4a5ea38817c50"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "010140",
+              "name": "삼성중공업",
+              "dayPct": 2.935545628589664,
+              "cumPct": 13.51154447340932,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.935545628589664,
+                  "cumPct": 13.51154447340932
+                },
+                "0.5": {
+                  "dayPct": 1.467772814294832,
+                  "cumPct": 6.628273481238955
+                },
+                "0.3": {
+                  "dayPct": 0.8806636885768993,
+                  "cumPct": 3.9466175956326843
+                }
+              },
+              "asOf": "2026-12-01",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 3,
+              "trades": 3,
+              "restatedBy": "POSTMARKET_CMP-151"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -597,21 +838,20 @@
           {
             "ticker": "034020",
             "name": "두산에너빌리티",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 48850,
             "close": 48500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-01T06:41:07.891728+00:00",
-        "revision": "f2ac1d26bbe4c0af"
+        "revision": "4f24e0db0671544e"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "034020",
           "name": "두산에너빌리티",
           "dayPct": -0.7164790174002067,
@@ -632,14 +872,68 @@
           },
           "asOf": "2026-12-01",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-151"
+          "restatedBy": "POSTMARKET_CMP-158"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-02T06:42:01.905761+00:00",
+          "revision": "f2ac1d26bbe4c0af",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "034020",
+                "name": "두산에너빌리티",
+                "status": "provisional",
+                "open": 48850,
+                "close": 48500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-01T06:41:07.891728+00:00",
+            "revision": "f2ac1d26bbe4c0af"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "dayPct": -0.7164790174002067,
+              "cumPct": -6.613473730997976,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.7164790174002067,
+                  "cumPct": -6.613473730997976
+                },
+                "0.5": {
+                  "dayPct": -0.35823950870010335,
+                  "cumPct": -3.2977629696115396
+                },
+                "0.3": {
+                  "dayPct": -0.21494370522006198,
+                  "cumPct": -1.9764803542450804
+                }
+              },
+              "asOf": "2026-12-01",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 3,
+              "trades": 3,
+              "restatedBy": "POSTMARKET_CMP-151"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-01T06:42:33.314Z"
+  "updatedAt": "2026-12-02T06:42:18.963Z"
 }
