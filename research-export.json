@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-02T06:42:01.905761+00:00",
+ "exportedAt": "2026-12-02T23:30:02.508344+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -8406,6 +8406,125 @@
        "trades": 4,
        "restatedBy": "POSTMARKET_CMP-158"
       }
+     }
+    }
+   ],
+   "corrections": []
+  },
+  {
+   "date": "2026-12-03",
+   "market": "open",
+   "models": [
+    {
+     "key": "sonnet",
+     "model": "claude-sonnet-5",
+     "label": "Claude Sonnet 5 (운영)",
+     "short": "Sonnet",
+     "role": "operating",
+     "runs": [
+      "PREMARKET-159"
+     ],
+     "premarket": {
+      "status": "published",
+      "picks": [
+       {
+        "order": 1,
+        "ticker": "051600",
+        "name": "한전KPS",
+        "reasons": [
+         "한전KPS는 2026-12-02 정정공시를 통해 정부·지방자치단체·공공기관 대상 입찰참가자격 제한처분에 대한 집행정지 신청이 인용되어, 행정처분 취소소송 판결 선고 시까지 입찰참가자격에 영향이 없다고 밝혔음. 해당 거래처 매출은 2025년 기준 전체 매출액의 86.24%에 해당하는 것으로 공시됨.",
+         "이 집행정지 인용 사실은 2026-12-03 새벽(02:50) 보도를 통해 전해졌으며, 이는 전일(12-02) 정규장 종가 기준시각(15:30) 이후 시점으로, 12-02 종가에는 반영되지 않았을 가능성이 있어 12-03 개장 관점에서 새로운 정보로 작용할 수 있음.",
+         "보도에 따르면 회사는 같은 시기 재무·안전·노사 현안에 대한 비상경영체제에 돌입했다고 전해짐. 이는 공공입찰 리스크 완화 소식과 함께 시장의 주목을 끌 수 있는 요인으로 해석할 수 있음."
+        ],
+        "risks": [
+         "집행정지는 잠정 조치로, 본안인 입찰참가자격제한처분 취소소송의 1심 판결이 불리하게 나올 경우 제한이 재개될 수 있음. 공시상 판결 선고 예정일자는 제공되지 않음.",
+         "보도에 따르면 회사가 재무건전성 회복을 위한 비상경영대책반을 가동한 상태로, 펀더멘털 측면의 우려가 병존함.",
+         "정정공시의 접수 시각이 제공되지 않아 12-02 정규장 마감 전/후 중 언제 공개되었는지 확인할 수 없어, 12-02 종가에 이미 일부 반영됐을 가능성을 배제할 수 없음."
+        ],
+        "changeConditions": [
+         "행정처분 취소소송 1심 판결 결과가 회사에 불리하게 나올 경우, 입찰참가자격 제한이 재개되어 매출액대비 86.24%에 해당하는 공공부문 거래에 실질적 영향이 발생할 수 있음.",
+         "비상경영 대응 과정에서 추가 실적 악화나 추가 거래중단·소송 관련 공시가 나올 경우 리스크가 커질 수 있음."
+        ],
+        "score": 3,
+        "rank": 1,
+        "finalRank": 1
+       }
+      ],
+      "excluded": [],
+      "publishedAt": "2026-12-02T23:29:19.169902+00:00",
+      "rankStatus": "모델 순위 확인"
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "opus",
+     "model": "claude-opus-5-5",
+     "label": "Claude Opus 5.5",
+     "short": "Opus",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra",
+     "model": "gpt-6-astra",
+     "label": "GPT-6 Astra",
+     "short": "Astra",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "fable",
+     "model": "claude-fable-5-2",
+     "label": "Claude Fable 5.2",
+     "short": "Fable",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra62",
+     "model": "gpt-6.2-astra",
+     "label": "GPT-6.2 Astra",
+     "short": "Astra 6.2",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
      }
     }
    ],
