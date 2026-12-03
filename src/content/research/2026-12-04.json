@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-04",
+  "market": "open",
+  "registeredAt": "2026-12-03T23:30:18.399Z",
+  "corrections": [],
+  "source": {
+    "system": "YATC ASK",
+    "runs": [
+      "PREMARKET-166"
+    ],
+    "origins": [
+      "158 서버 공개용 내보내기"
+    ]
+  },
+  "models": [
+    {
+      "key": "sonnet",
+      "model": "claude-sonnet-5",
+      "label": "Claude Sonnet 5 (운영)",
+      "short": "Sonnet",
+      "role": "operating",
+      "runs": [
+        "PREMARKET-166"
+      ],
+      "premarket": {
+        "status": "published",
+        "picks": [
+          {
+            "order": 1,
+            "ticker": "009540",
+            "name": "HD한국조선해양",
+            "reasons": [
+              "HD한국조선해양은 12/3 자회사 HD현대삼호의 LNGC 3척 수주(계약금액 9,892억원, 최근매출액 대비 12.26%)를 공시함. 대규모 공급계약으로 스크린 규칙상 +3 가중치가 부여된 핵심 신규 공시임.",
+              "해당 계약 체결 관련 보도(LNG선 27% 수주, 한 달 새 2.2조원 가스선 수주 등)는 가격자료 기준시각(12/3 15:30) 이후인 16:12~17:50에 나와, 전일 종가(+4.12%)에는 아직 충분히 반영되지 않았을 가능성이 있어 익일(12/4) 개장 시 관심이 이어질 수 있음."
+            ],
+            "risks": [
+              "공시상 계약상대는 '아시아 소재 선주'로만 명시되어 구체적 거래상대방이 비공개이며, 조회된 15건 공시 중 12건은 목록 정보만 확보되어 추가 맥락(직전 수주 이력 등) 확인이 제한적임.",
+              "전일 미국 증시 반도체 랠리나 유가 급락 등 매크로 뉴스는 모두 가격자료 기준시각 이후 보도이며 조선업과 직접 연관성이 낮아 당일 수급에 어떤 영향을 줄지 불확실함."
+            ],
+            "changeConditions": [
+              "12/4 개장 이후 시가·초반 거래량에서 해당 수주 공시가 이미 충분히 반영되어 추가 수급 유입이 확인되지 않을 경우 관심도를 하향 조정해야 함.",
+              "계약 내용에 대한 정정공시(취소·금액 변경 등)가 추가로 나올 경우 재평가 필요."
+            ],
+            "score": 6,
+            "rank": 1,
+            "finalRank": 1
+          }
+        ],
+        "excluded": [
+          {
+            "ticker": "033780",
+            "name": "KT&G",
+            "reason": "확인되지 않은 위험: 제안 2 KT&G(033780) · 위험 1 - 근거 ID 없이 제출된 위험 - 인용한 근거가 없어 확인할 수 없음",
+            "rank": 2,
+            "score": 6
+          }
+        ],
+        "publishedAt": "2026-12-03T23:29:47.834855+00:00",
+        "rankStatus": "모델 순위 확인"
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "opus",
+      "model": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "short": "Opus",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra",
+      "model": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "short": "Astra",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "fable",
+      "model": "claude-fable-5-2",
+      "label": "Claude Fable 5.2",
+      "short": "Fable",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra62",
+      "model": "gpt-6.2-astra",
+      "label": "GPT-6.2 Astra",
+      "short": "Astra 6.2",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    }
+  ]
+}
