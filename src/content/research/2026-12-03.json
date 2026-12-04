@@ -2,7 +2,33 @@
   "date": "2026-12-03",
   "market": "open",
   "registeredAt": "2026-12-02T23:30:23.432Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-04T06:41:03.271168+00:00",
+      "ticker": "claude-sonnet-5:051600",
+      "note": "Sonnet 장후 값 갱신: 051600 종가 36,100원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-04T06:41:03.271168+00:00",
+      "ticker": "claude-opus-5-5:456040",
+      "note": "Opus 장후 값 갱신: 456040 종가 55,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-04T06:41:03.271168+00:00",
+      "ticker": "gpt-6-astra:456040",
+      "note": "Astra 장후 값 갱신: 456040 종가 55,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-04T06:41:03.271168+00:00",
+      "ticker": "claude-fable-5-2:456040",
+      "note": "Fable 장후 값 갱신: 456040 종가 55,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-04T06:41:03.271168+00:00",
+      "ticker": "gpt-6.2-astra:456040",
+      "note": "Astra 6.2 장후 값 갱신: 456040 종가 55,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -64,21 +90,20 @@
           {
             "ticker": "051600",
             "name": "한전KPS",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 34850,
             "close": 36100,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-03T06:40:51.248389+00:00",
-        "revision": "b57b0cf8106ce1fd"
+        "revision": "12b037cb514df4bc"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "051600",
           "name": "한전KPS",
           "dayPct": 3.5868005738880937,
@@ -99,13 +124,67 @@
           },
           "asOf": "2026-12-03",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 16,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-172"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-04T06:41:03.271168+00:00",
+          "revision": "b57b0cf8106ce1fd",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "051600",
+                "name": "한전KPS",
+                "status": "provisional",
+                "open": 34850,
+                "close": 36100,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-03T06:40:51.248389+00:00",
+            "revision": "b57b0cf8106ce1fd"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "051600",
+              "name": "한전KPS",
+              "dayPct": 3.5868005738880937,
+              "cumPct": 15.090863779065455,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.5868005738880937,
+                  "cumPct": 15.090863779065455
+                },
+                "0.5": {
+                  "dayPct": 1.7934002869440469,
+                  "cumPct": 7.54874642767045
+                },
+                "0.3": {
+                  "dayPct": 1.076040172166428,
+                  "cumPct": 4.527051404396909
+                }
+              },
+              "asOf": "2026-12-03",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 20,
+              "trades": 16,
+              "restatedBy": "POSTMARKET_CMP-165"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -174,21 +253,20 @@
           {
             "ticker": "456040",
             "name": "OCI",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 54000,
             "close": 55500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-03T06:41:02.851267+00:00",
-        "revision": "4dd7bd146f05c532"
+        "revision": "a3400fcb2176d3bc"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "456040",
           "name": "OCI",
           "dayPct": 2.777777777777768,
@@ -209,13 +287,67 @@
           },
           "asOf": "2026-12-03",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 18,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-172"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-04T06:41:03.271168+00:00",
+          "revision": "4dd7bd146f05c532",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "456040",
+                "name": "OCI",
+                "status": "provisional",
+                "open": 54000,
+                "close": 55500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-03T06:41:02.851267+00:00",
+            "revision": "4dd7bd146f05c532"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "456040",
+              "name": "OCI",
+              "dayPct": 2.777777777777768,
+              "cumPct": -1.086031384818098,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.777777777777768,
+                  "cumPct": -1.086031384818098
+                },
+                "0.5": {
+                  "dayPct": 1.388888888888884,
+                  "cumPct": -0.28335120077543907
+                },
+                "0.3": {
+                  "dayPct": 0.8333333333333304,
+                  "cumPct": -0.10693067505903597
+                }
+              },
+              "asOf": "2026-12-03",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 20,
+              "trades": 18,
+              "restatedBy": "POSTMARKET_CMP-165"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -282,21 +414,20 @@
           {
             "ticker": "456040",
             "name": "OCI",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 54000,
             "close": 55500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-03T06:41:02.851267+00:00",
-        "revision": "2b3e22732d67778c"
+        "revision": "8715e9af9c9bb7a1"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "456040",
           "name": "OCI",
           "dayPct": 2.777777777777768,
@@ -317,13 +448,67 @@
           },
           "asOf": "2026-12-03",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-172"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-04T06:41:03.271168+00:00",
+          "revision": "2b3e22732d67778c",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "456040",
+                "name": "OCI",
+                "status": "provisional",
+                "open": 54000,
+                "close": 55500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-03T06:41:02.851267+00:00",
+            "revision": "2b3e22732d67778c"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "456040",
+              "name": "OCI",
+              "dayPct": 2.777777777777768,
+              "cumPct": -12.576943404629803,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.777777777777768,
+                  "cumPct": -12.576943404629803
+                },
+                "0.5": {
+                  "dayPct": 1.388888888888884,
+                  "cumPct": -6.304780558073375
+                },
+                "0.3": {
+                  "dayPct": 0.8333333333333304,
+                  "cumPct": -3.7844010869070632
+                }
+              },
+              "asOf": "2026-12-03",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 20,
+              "trades": 19,
+              "restatedBy": "POSTMARKET_CMP-165"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -395,21 +580,20 @@
           {
             "ticker": "456040",
             "name": "OCI",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 54000,
             "close": 55500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-03T06:41:02.851267+00:00",
-        "revision": "5734127cda3f5b4c"
+        "revision": "bb0208d4b042fe01"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "456040",
           "name": "OCI",
           "dayPct": 2.777777777777768,
@@ -430,13 +614,67 @@
           },
           "asOf": "2026-12-03",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-172"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-04T06:41:03.271168+00:00",
+          "revision": "5734127cda3f5b4c",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "456040",
+                "name": "OCI",
+                "status": "provisional",
+                "open": 54000,
+                "close": 55500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-03T06:41:02.851267+00:00",
+            "revision": "5734127cda3f5b4c"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "456040",
+              "name": "OCI",
+              "dayPct": 2.777777777777768,
+              "cumPct": 14.023179317471858,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.777777777777768,
+                  "cumPct": 14.023179317471858
+                },
+                "0.5": {
+                  "dayPct": 1.388888888888884,
+                  "cumPct": 6.8853437422524255
+                },
+                "0.3": {
+                  "dayPct": 0.8333333333333304,
+                  "cumPct": 4.100903141246315
+                }
+              },
+              "asOf": "2026-12-03",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 5,
+              "trades": 5,
+              "restatedBy": "POSTMARKET_CMP-165"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -507,21 +745,20 @@
           {
             "ticker": "456040",
             "name": "OCI",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 54000,
             "close": 55500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-03T06:41:02.851267+00:00",
-        "revision": "6996e716fafb267f"
+        "revision": "590817e487817255"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "456040",
           "name": "OCI",
           "dayPct": 2.777777777777768,
@@ -542,14 +779,68 @@
           },
           "asOf": "2026-12-03",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-172"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-04T06:41:03.271168+00:00",
+          "revision": "6996e716fafb267f",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "456040",
+                "name": "OCI",
+                "status": "provisional",
+                "open": 54000,
+                "close": 55500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-03T06:41:02.851267+00:00",
+            "revision": "6996e716fafb267f"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "456040",
+              "name": "OCI",
+              "dayPct": 2.777777777777768,
+              "cumPct": -6.192549136703751,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.777777777777768,
+                  "cumPct": -6.192549136703751
+                },
+                "0.5": {
+                  "dayPct": 1.388888888888884,
+                  "cumPct": -3.0646234044439336
+                },
+                "0.3": {
+                  "dayPct": 0.8333333333333304,
+                  "cumPct": -1.8309863250853486
+                }
+              },
+              "asOf": "2026-12-03",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 5,
+              "trades": 5,
+              "restatedBy": "POSTMARKET_CMP-165"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-03T06:41:21.603Z"
+  "updatedAt": "2026-12-04T06:41:32.827Z"
 }
