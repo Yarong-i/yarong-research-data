@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-07",
+  "market": "open",
+  "registeredAt": "2026-12-06T23:30:27.785Z",
+  "corrections": [],
+  "source": {
+    "system": "YATC ASK",
+    "runs": [
+      "PREMARKET-173"
+    ],
+    "origins": [
+      "158 서버 공개용 내보내기"
+    ]
+  },
+  "models": [
+    {
+      "key": "sonnet",
+      "model": "claude-sonnet-5",
+      "label": "Claude Sonnet 5 (운영)",
+      "short": "Sonnet",
+      "role": "operating",
+      "runs": [
+        "PREMARKET-173"
+      ],
+      "premarket": {
+        "status": "published",
+        "picks": [
+          {
+            "order": 1,
+            "ticker": "000720",
+            "name": "현대건설",
+            "reasons": [
+              "2026-12-04 공시에 따르면 현대건설은 압구정아파트지구 특별계획구역3 재건축정비사업 공사도급계약을 체결했으며 계약금액은 5,546,200,000,000원으로 최근매출액 대비 17.85%에 해당하는 대형 신규 수주임.",
+              "해당 계약체결은 다수 매체(최초보도 포함 반복 35건)로 보도되어 압구정 일대 정비사업 중 역대 최대 규모라는 점이 확인됨(제목·요약만 확보).",
+              "보도에 따르면 올해 누적 도시정비 수주액 기준 현대건설(14.4조)이 삼성물산(12.8조)을 앞서는 것으로 전해져 업계 내 수주 경쟁력이 부각될 수 있음(제목·요약만 확보)."
+            ],
+            "risks": [
+              "계약 공시와 같은 날인 2026-12-04 정규장 종가는 직전 세션 대비 -5.13% 하락했으며, 관련 뉴스(C3-N1)는 가격 기준시각 이전 보도였음에도 주가는 반등하지 못해 시장이 해당 호재를 긍정적으로 반영하지 않았을 가능성이 있음.",
+              "가격자료 기준시각이 2026-12-04 15:30이며 이후 2026-12-05~12-07 개장 전까지의 가격 데이터가 없어 추천일 직전 실제 가격 수준 및 반응을 확인할 수 없음."
+            ],
+            "changeConditions": [
+              "공시에 명시된 대로 공사계약서 조건 등에 따라 공사기간 및 계약금액이 변동될 경우 재평가 필요.",
+              "경쟁사(삼성물산 등)의 추가 대형 수주 발표로 연간 누적 수주 1위 구도가 바뀔 경우 모멘텀 재평가 필요."
+            ],
+            "score": 6,
+            "rank": 1,
+            "finalRank": 1
+          },
+          {
+            "order": 2,
+            "ticker": "006260",
+            "name": "LS",
+            "reasons": [
+              "LS는 자회사 LS ELECTRIC의 북미 데이터센터 전력설비 공급계약 증액(189,234,767,645원, 매출액대비 3.81%) 및 엘에스파워솔루션 지분 추가취득(59,178,960,000원, 지분비율 62.77%)을 자회사 주요경영사항으로 각각 공시함.",
+              "보도에 따르면 LS일렉트릭이 무역의 날 10억불 수출탑을 수상했고 북미 수출이 48% 증가했다고 전해짐(제목·요약만 확보)."
+            ],
+            "risks": [
+              "공시 당일인 2026-12-04 정규장 종가는 직전 세션 대비 -8.57% 하락했으며, 공시 접수 시각이 제공되지 않아 공시와 가격 변동의 선후관계를 판단할 수 없음.",
+              "LS는 지주회사로 해당 계약 및 지분취득의 직접 당사자가 아니라 자회사 보고 형태이며, 실제 효과는 LS ELECTRIC에 더 직접적으로 귀속될 수 있음.",
+              "가격자료가 2026-12-04 종가 기준이며 이후 2026-12-05~12-07 개장 전 데이터가 없어 현재 가격 수준을 확인할 수 없음."
+            ],
+            "changeConditions": [
+              "콜옵션 거래대금 지급 예정일(2026-12-17)이 지연되거나 변경될 경우 재확인 필요.",
+              "자회사 공급계약의 계약기간·계약금액이 추가로 변경될 경우 재평가 필요."
+            ],
+            "score": 8,
+            "rank": 3,
+            "finalRank": 2
+          }
+        ],
+        "excluded": [
+          {
+            "ticker": "010120",
+            "name": "LS ELECTRIC",
+            "reason": "확인된 추천 이유가 이 종목의 새 공시·뉴스(수집 구간 내)를 인용하지 않음",
+            "rank": 2,
+            "score": 8
+          }
+        ],
+        "publishedAt": "2026-12-06T23:29:49.448200+00:00",
+        "rankStatus": "모델 순위 확인"
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "opus",
+      "model": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "short": "Opus",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra",
+      "model": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "short": "Astra",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "fable",
+      "model": "claude-fable-5-2",
+      "label": "Claude Fable 5.2",
+      "short": "Fable",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra62",
+      "model": "gpt-6.2-astra",
+      "label": "GPT-6.2 Astra",
+      "short": "Astra 6.2",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    }
+  ]
+}
