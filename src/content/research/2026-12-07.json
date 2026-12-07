@@ -10,7 +10,8 @@
       "PREMARKET_CMP_OPUS-174",
       "PREMARKET_CMP_ASTRA62-177",
       "PREMARKET_CMP_ASTRA-175",
-      "PREMARKET_CMP_FABLE-176"
+      "PREMARKET_CMP_FABLE-176",
+      "POSTMARKET_CMP-179"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-173"
+        "PREMARKET-173",
+        "POSTMARKET_CMP-179"
       ],
       "premarket": {
         "status": "published",
@@ -85,8 +87,62 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81100,
+            "close": 80800,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "006260",
+            "name": "LS",
+            "status": "provisional",
+            "open": 223000,
+            "close": 225500,
+            "prevClose": 213500,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-07T06:41:22.628716+00:00",
+        "revision": "36ff16c8283df534"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": -0.36991368680641123,
+          "cumPct": 7.985604965080095,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.36991368680641123,
+              "cumPct": 7.985604965080095
+            },
+            "0.5": {
+              "dayPct": -0.18495684340320562,
+              "cumPct": 4.223133651609823
+            },
+            "0.3": {
+              "dayPct": -0.11097410604192337,
+              "cumPct": 2.5863942571371146
+            }
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 22,
+          "trades": 18,
+          "restatedBy": "POSTMARKET_CMP-179"
+        }
       }
     },
     {
@@ -96,7 +152,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-174"
+        "PREMARKET_CMP_OPUS-174",
+        "POSTMARKET_CMP-179"
       ],
       "premarket": {
         "status": "published",
@@ -165,8 +222,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81100,
+            "close": 80800,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-07T06:41:35.661309+00:00",
+        "revision": "d7b3d82fcf203218"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": -0.36991368680641123,
+          "cumPct": -0.24644668607423093,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.36991368680641123,
+              "cumPct": -0.24644668607423093
+            },
+            "0.5": {
+              "dayPct": -0.18495684340320562,
+              "cumPct": 0.14097576434832781
+            },
+            "0.3": {
+              "dayPct": -0.11097410604192337,
+              "cumPct": 0.14838714622036342
+            }
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 22,
+          "trades": 20,
+          "restatedBy": "POSTMARKET_CMP-179"
+        }
       }
     },
     {
@@ -176,7 +277,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-175"
+        "PREMARKET_CMP_ASTRA-175",
+        "POSTMARKET_CMP-179"
       ],
       "premarket": {
         "status": "published",
@@ -249,8 +351,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81100,
+            "close": 80800,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-07T06:41:35.661309+00:00",
+        "revision": "761391be5383d185"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": -0.36991368680641123,
+          "cumPct": -11.834893907855037,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.36991368680641123,
+              "cumPct": -11.834893907855037
+            },
+            "0.5": {
+              "dayPct": -0.18495684340320562,
+              "cumPct": -5.906076744907251
+            },
+            "0.3": {
+              "dayPct": -0.11097410604192337,
+              "cumPct": -3.538482553683553
+            }
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 22,
+          "trades": 21,
+          "restatedBy": "POSTMARKET_CMP-179"
+        }
       }
     },
     {
@@ -260,7 +406,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-176"
+        "PREMARKET_CMP_FABLE-176",
+        "POSTMARKET_CMP-179"
       ],
       "premarket": {
         "status": "published",
@@ -302,8 +449,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "036570",
+            "name": "NC",
+            "status": "provisional",
+            "open": 184100,
+            "close": 186300,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-07T06:41:35.661309+00:00",
+        "revision": "f2cd87d5eec13f6b"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "036570",
+          "name": "NC",
+          "dayPct": 1.195002715915261,
+          "cumPct": 16.797206005340428,
+          "exposures": {
+            "1.0": {
+              "dayPct": 1.195002715915261,
+              "cumPct": 16.797206005340428
+            },
+            "0.5": {
+              "dayPct": 0.5975013579576305,
+              "cumPct": 8.181624175307501
+            },
+            "0.3": {
+              "dayPct": 0.3585008147745783,
+              "cumPct": 4.857496940873185
+            }
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 7,
+          "trades": 7,
+          "restatedBy": "POSTMARKET_CMP-179"
+        }
       }
     },
     {
@@ -313,7 +504,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-177"
+        "PREMARKET_CMP_ASTRA62-177",
+        "POSTMARKET_CMP-179"
       ],
       "premarket": {
         "status": "published",
@@ -378,10 +570,54 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81100,
+            "close": 80800,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-07T06:41:35.661309+00:00",
+        "revision": "7d34925765518cc4"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": -0.36991368680641123,
+          "cumPct": -4.580803910813557,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.36991368680641123,
+              "cumPct": -4.580803910813557
+            },
+            "0.5": {
+              "dayPct": -0.18495684340320562,
+              "cumPct": -2.230000915519259
+            },
+            "0.3": {
+              "dayPct": -0.11097410604192337,
+              "cumPct": -1.323383150756241
+            }
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 7,
+          "trades": 7,
+          "restatedBy": "POSTMARKET_CMP-179"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-06T23:32:18.599Z"
+  "updatedAt": "2026-12-07T06:42:18.882Z"
 }

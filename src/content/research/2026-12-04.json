@@ -2,7 +2,33 @@
   "date": "2026-12-04",
   "market": "open",
   "registeredAt": "2026-12-03T23:30:18.399Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-07T06:42:02.211968+00:00",
+      "ticker": "claude-sonnet-5:009540",
+      "note": "Sonnet 장후 값 갱신: 009540 종가 242,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-07T06:42:02.211968+00:00",
+      "ticker": "claude-opus-5-5:028050",
+      "note": "Opus 장후 값 갱신: 028050 종가 66,200원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-07T06:42:02.211968+00:00",
+      "ticker": "gpt-6-astra:028050",
+      "note": "Astra 장후 값 갱신: 028050 종가 66,200원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-07T06:42:02.211968+00:00",
+      "ticker": "claude-fable-5-2:028050",
+      "note": "Fable 장후 값 갱신: 028050 종가 66,200원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-07T06:42:02.211968+00:00",
+      "ticker": "gpt-6.2-astra:033780",
+      "note": "Astra 6.2 장후 값 갱신: 033780 종가 170,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -70,21 +96,20 @@
           {
             "ticker": "009540",
             "name": "HD한국조선해양",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 257500,
             "close": 242500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-04T06:40:40.647951+00:00",
-        "revision": "6478bc9eb90e7c5b"
+        "revision": "3526f8989b210920"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "009540",
           "name": "HD한국조선해양",
           "dayPct": -5.825242718446599,
@@ -105,13 +130,67 @@
           },
           "asOf": "2026-12-04",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 17,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-179"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-07T06:42:02.211968+00:00",
+          "revision": "6478bc9eb90e7c5b",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "009540",
+                "name": "HD한국조선해양",
+                "status": "provisional",
+                "open": 257500,
+                "close": 242500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-04T06:40:40.647951+00:00",
+            "revision": "6478bc9eb90e7c5b"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "009540",
+              "name": "HD한국조선해양",
+              "dayPct": -5.825242718446599,
+              "cumPct": 8.386541617178157,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -5.825242718446599,
+                  "cumPct": 8.386541617178157
+                },
+                "0.5": {
+                  "dayPct": -2.9126213592232997,
+                  "cumPct": 4.416258667641215
+                },
+                "0.3": {
+                  "dayPct": -1.7475728155339796,
+                  "cumPct": 2.700365069174415
+                }
+              },
+              "asOf": "2026-12-04",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 21,
+              "trades": 17,
+              "restatedBy": "POSTMARKET_CMP-172"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -201,21 +280,20 @@
           {
             "ticker": "028050",
             "name": "삼성E&A",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 65400,
             "close": 66200,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-04T06:40:56.207745+00:00",
-        "revision": "56a10be905748c7d"
+        "revision": "ba5ec0610a21e2b2"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "028050",
           "name": "삼성E&A",
           "dayPct": 1.2232415902140747,
@@ -236,13 +314,67 @@
           },
           "asOf": "2026-12-04",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-179"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-07T06:42:02.211968+00:00",
+          "revision": "56a10be905748c7d",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "028050",
+                "name": "삼성E&A",
+                "status": "provisional",
+                "open": 65400,
+                "close": 66200,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-04T06:40:56.207745+00:00",
+            "revision": "56a10be905748c7d"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "028050",
+              "name": "삼성E&A",
+              "dayPct": 1.2232415902140747,
+              "cumPct": 0.12392541781409694,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.2232415902140747,
+                  "cumPct": 0.12392541781409694
+                },
+                "0.5": {
+                  "dayPct": 0.6116207951070374,
+                  "cumPct": 0.32653655946446314
+                },
+                "0.3": {
+                  "dayPct": 0.3669724770642224,
+                  "cumPct": 0.2596493958581858
+                }
+              },
+              "asOf": "2026-12-04",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 21,
+              "trades": 19,
+              "restatedBy": "POSTMARKET_CMP-172"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -328,21 +460,20 @@
           {
             "ticker": "028050",
             "name": "삼성E&A",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 65400,
             "close": 66200,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-04T06:40:56.207745+00:00",
-        "revision": "bb0176e13b6c9d2a"
+        "revision": "cf0e1ae73f0e8351"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "028050",
           "name": "삼성E&A",
           "dayPct": 1.2232415902140747,
@@ -363,13 +494,67 @@
           },
           "asOf": "2026-12-04",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 20,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-179"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-07T06:42:02.211968+00:00",
+          "revision": "bb0176e13b6c9d2a",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "028050",
+                "name": "삼성E&A",
+                "status": "provisional",
+                "open": 65400,
+                "close": 66200,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-04T06:40:56.207745+00:00",
+            "revision": "bb0176e13b6c9d2a"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "028050",
+              "name": "삼성E&A",
+              "dayPct": 1.2232415902140747,
+              "cumPct": -11.50754821691885,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.2232415902140747,
+                  "cumPct": -11.50754821691885
+                },
+                "0.5": {
+                  "dayPct": 0.6116207951070374,
+                  "cumPct": -5.731721111945376
+                },
+                "0.3": {
+                  "dayPct": 0.3669724770642224,
+                  "cumPct": -3.431316320253497
+                }
+              },
+              "asOf": "2026-12-04",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 21,
+              "trades": 20,
+              "restatedBy": "POSTMARKET_CMP-172"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -463,21 +648,20 @@
           {
             "ticker": "028050",
             "name": "삼성E&A",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 65400,
             "close": 66200,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-04T06:40:56.207745+00:00",
-        "revision": "2601c8994380caf5"
+        "revision": "a2db265fdf4d24cb"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "028050",
           "name": "삼성E&A",
           "dayPct": 1.2232415902140747,
@@ -498,13 +682,67 @@
           },
           "asOf": "2026-12-04",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-179"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-07T06:42:02.211968+00:00",
+          "revision": "2601c8994380caf5",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "028050",
+                "name": "삼성E&A",
+                "status": "provisional",
+                "open": 65400,
+                "close": 66200,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-04T06:40:56.207745+00:00",
+            "revision": "2601c8994380caf5"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "028050",
+              "name": "삼성E&A",
+              "dayPct": 1.2232415902140747,
+              "cumPct": 15.417958269367539,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.2232415902140747,
+                  "cumPct": 15.417958269367539
+                },
+                "0.5": {
+                  "dayPct": 0.6116207951070374,
+                  "cumPct": 7.5390767315016705
+                },
+                "0.3": {
+                  "dayPct": 0.3669724770642224,
+                  "cumPct": 4.482924804149979
+                }
+              },
+              "asOf": "2026-12-04",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 6,
+              "trades": 6,
+              "restatedBy": "POSTMARKET_CMP-172"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -584,21 +822,20 @@
           {
             "ticker": "033780",
             "name": "KT&G",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 167000,
             "close": 170500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-04T06:40:56.207745+00:00",
-        "revision": "57f7ca8563794fe5"
+        "revision": "997fbb2d7c7d644b"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "033780",
           "name": "KT&G",
           "dayPct": 2.095808383233533,
@@ -619,14 +856,68 @@
           },
           "asOf": "2026-12-04",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-179"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-07T06:42:02.211968+00:00",
+          "revision": "57f7ca8563794fe5",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "033780",
+                "name": "KT&G",
+                "status": "provisional",
+                "open": 167000,
+                "close": 170500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-04T06:40:56.207745+00:00",
+            "revision": "57f7ca8563794fe5"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "033780",
+              "name": "KT&G",
+              "dayPct": 2.095808383233533,
+              "cumPct": -4.226524717413116,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 2.095808383233533,
+                  "cumPct": -4.226524717413116
+                },
+                "0.5": {
+                  "dayPct": 1.0479041916167664,
+                  "cumPct": -2.0488335299396088
+                },
+                "0.3": {
+                  "dayPct": 0.6287425149700598,
+                  "cumPct": -1.213755999584376
+                }
+              },
+              "asOf": "2026-12-04",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 6,
+              "trades": 6,
+              "restatedBy": "POSTMARKET_CMP-172"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-04T06:41:32.827Z"
+  "updatedAt": "2026-12-07T06:42:18.882Z"
 }
