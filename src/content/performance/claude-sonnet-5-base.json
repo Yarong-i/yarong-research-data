@@ -3,33 +3,33 @@
   "label": "Claude Sonnet 5 (운영)",
   "short": "Sonnet",
   "strategy": "base",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "startDate": "2026-11-06",
-  "cumulativePct": 7.985604965080095,
-  "dayPct": -0.36991368680641123,
+  "cumulativePct": 17.814391824765785,
+  "dayPct": 9.101941747572816,
   "exposures": {
     "1.0": {
-      "cumulativePct": 7.985604965080095,
-      "dayPct": -0.36991368680641123
+      "cumulativePct": 17.814391824765785,
+      "dayPct": 9.101941747572816
     },
     "0.5": {
-      "cumulativePct": 4.223133651609823,
-      "dayPct": -0.18495684340320562
+      "cumulativePct": 8.966298107842041,
+      "dayPct": 4.550970873786408
     },
     "0.3": {
-      "cumulativePct": 2.5863942571371146,
-      "dayPct": -0.11097410604192337
+      "cumulativePct": 5.387600411003124,
+      "dayPct": 2.730582524271845
     }
   },
   "role": "operating",
-  "tradingDays": 22,
-  "trades": 18,
+  "tradingDays": 23,
+  "trades": 19,
   "includesProvisional": [
-    "2026-12-07"
+    "2026-12-08"
   ],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-179)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
 }
