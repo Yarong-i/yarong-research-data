@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-10",
+  "market": "open",
+  "registeredAt": "2026-12-09T23:30:19.307Z",
+  "corrections": [],
+  "source": {
+    "system": "YATC ASK",
+    "runs": [
+      "PREMARKET-194"
+    ],
+    "origins": [
+      "158 서버 공개용 내보내기"
+    ]
+  },
+  "models": [
+    {
+      "key": "sonnet",
+      "model": "claude-sonnet-5",
+      "label": "Claude Sonnet 5 (운영)",
+      "short": "Sonnet",
+      "role": "operating",
+      "runs": [
+        "PREMARKET-194"
+      ],
+      "premarket": {
+        "status": "published",
+        "picks": [
+          {
+            "order": 1,
+            "ticker": "042660",
+            "name": "한화오션",
+            "reasons": [
+              "DART 공시(접수 2026-12-09)에 따르면 한화오션은 미주 지역 선주와 LNG운반선(LNGC) 10척, 계약금액 3,222,200,000,000원(최근매출액 대비 25.2%) 규모의 단일판매·공급계약을 체결했다고 밝힘.",
+              "보도에 따르면 이번 계약은 대우조선해양 시절을 포함해 창사 이래 단일 상선 수주로는 역대 최대 규모라고 전해짐.",
+              "12/9 정규장 종가는 전일 종가 대비 +1.58% 상승 마감했고, 장중 특징주 기사는 해당 수주 발표 이후 상승세를 보였다고 전함."
+            ],
+            "risks": [
+              "해당 공시(C5-D1)의 접수 시각이 제공되지 않아 12/9 장중 가격 변동과의 선후관계를 단정할 수 없고, 이미 전일 종가(+1.58%)에 호재가 상당 부분 반영되었을 가능성이 있음.",
+              "원청노조가 상급단체인 금속노조 탈퇴 찬반투표를 추진한다는 보도가 있어 노사 관계 관련 불확실성이 존재할 수 있음."
+            ],
+            "changeConditions": [
+              "12/10 시가가 전일 종가 대비 큰 갭하락으로 출발하거나, 노조 관련 보도(탈퇴 투표 결과 등)가 구체적인 생산 차질로 이어지는 것이 확인될 경우 재검토 필요."
+            ],
+            "score": 6,
+            "rank": 1,
+            "finalRank": 1
+          },
+          {
+            "order": 2,
+            "ticker": "285130",
+            "name": "SK케미칼",
+            "reasons": [
+              "DART 공시(C6-D3)에 따르면 SK케미칼은 2026-12-09 이사회에서 자기주식취득 신탁계약(255억원, 에스케이증권 위탁)을 체결하기로 결정했고, 이 중 200억원은 주주가치 제고 목적으로 전량 소각할 계획이라고 명시함.",
+              "같은 날 공정공시(C6-D2)에서 2026~2028년 3개년간 총 600억원 규모의 자기주식 매입, 이 중 545억원 소각 계획을 밝힘.",
+              "보도에 따르면 이를 '545억원어치 자사주 소각 추진'으로 전했고, 12/9 정규장 종가는 전일 대비 +3.16% 상승 마감함."
+            ],
+            "risks": [
+              "같은 날 'AI·친환경 고부가 소재 기대감'으로 SK케미칼 등 관련주가 동반 상승했다는 보도가 있어, 12/9 상승이 자사주 공시만의 효과인지 섹터 랠리 효과인지 구분하기 어려움.",
+              "매입·소각 계획은 2026~2028년에 걸친 장기 계획으로, 신탁계약 기간도 2027년 6월까지로 설정되어 있어 즉각적인 수급 영향은 제한적일 수 있음."
+            ],
+            "changeConditions": [
+              "신탁계약에 따른 실제 매입 집행 내역(향후 결과보고서)이 공시되어 계획대로 이행되는지 확인되거나, 반대로 매입 속도가 예상보다 더디게 나타날 경우 재평가 필요."
+            ],
+            "score": 6,
+            "rank": 2,
+            "finalRank": 2
+          }
+        ],
+        "excluded": [
+          {
+            "ticker": "064350",
+            "name": "현대로템",
+            "reason": "확인되지 않은 위험: 제안 3 현대로템(064350) · 위험 2 - 확보하지 못한 기사 본문·공시 원문을 읽은 것처럼 씀",
+            "rank": 3,
+            "score": 6
+          }
+        ],
+        "publishedAt": "2026-12-09T23:29:41.947017+00:00",
+        "rankStatus": "모델 순위 확인"
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "opus",
+      "model": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "short": "Opus",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra",
+      "model": "gpt-6-astra",
+      "label": "GPT-6 Astra",
+      "short": "Astra",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "fable",
+      "model": "claude-fable-5-2",
+      "label": "Claude Fable 5.2",
+      "short": "Fable",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    },
+    {
+      "key": "astra62",
+      "model": "gpt-6.2-astra",
+      "label": "GPT-6.2 Astra",
+      "short": "Astra 6.2",
+      "role": "comparison",
+      "runs": [],
+      "premarket": {
+        "status": "pending",
+        "picks": [],
+        "excluded": []
+      },
+      "postmarket": {
+        "status": "pending",
+        "results": []
+      }
+    }
+  ]
+}
