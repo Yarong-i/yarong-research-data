@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-08T23:31:03.355955+00:00",
+ "exportedAt": "2026-12-09T06:41:03.346973+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -1165,7 +1165,7 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -1293,7 +1293,7 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -1419,7 +1419,7 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -1583,7 +1583,7 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -1692,7 +1692,7 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -1819,7 +1819,7 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -1954,7 +1954,7 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2083,7 +2083,7 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2209,7 +2209,7 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -2274,7 +2274,7 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2326,7 +2326,7 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2378,7 +2378,7 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -2477,7 +2477,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2588,7 +2588,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2714,7 +2714,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -2823,7 +2823,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -2954,7 +2954,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3080,7 +3080,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -3238,7 +3238,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3346,7 +3346,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3446,7 +3446,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -3554,7 +3554,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3664,7 +3664,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3791,7 +3791,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -3851,7 +3851,7 @@
        "final": true,
        "tradingDays": 9,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3905,7 +3905,7 @@
        "final": true,
        "tradingDays": 9,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -3992,7 +3992,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 9,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -4098,7 +4098,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -4197,7 +4197,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -4307,7 +4307,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -4465,7 +4465,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -4597,7 +4597,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -4712,7 +4712,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -4869,7 +4869,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -4979,7 +4979,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -5087,7 +5087,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -5190,7 +5190,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -5306,7 +5306,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -5434,7 +5434,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -5517,7 +5517,7 @@
        "final": true,
        "tradingDays": 14,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -5647,7 +5647,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -5774,7 +5774,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -5902,7 +5902,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6012,7 +6012,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6139,7 +6139,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -6198,7 +6198,7 @@
        "final": true,
        "tradingDays": 16,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6314,7 +6314,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6429,7 +6429,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6566,7 +6566,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6676,7 +6676,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -6778,7 +6778,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6881,7 +6881,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -6995,7 +6995,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7128,7 +7128,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7240,7 +7240,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -7366,7 +7366,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7474,7 +7474,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7568,7 +7568,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7682,7 +7682,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -7774,7 +7774,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -7909,7 +7909,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8027,7 +8027,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8153,7 +8153,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8288,7 +8288,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8399,7 +8399,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -8494,7 +8494,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8603,7 +8603,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8710,7 +8710,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8822,7 +8822,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -8933,7 +8933,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -9034,7 +9034,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9164,7 +9164,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9290,7 +9290,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 20,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9424,7 +9424,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9544,7 +9544,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -9677,7 +9677,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9801,7 +9801,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 20,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -9929,7 +9929,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10026,7 +10026,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10146,7 +10146,7 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -10227,11 +10227,11 @@
        {
         "ticker": "064400",
         "name": "LG씨엔에스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 82400.0,
         "close": 89900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        },
        {
         "ticker": "000720",
@@ -10245,13 +10245,12 @@
        }
       ],
       "publishedAt": "2026-12-08T06:40:47.127767+00:00",
-      "revision": "b3932121b6bebdf0"
+      "revision": "483fb79cdd2e479d"
      },
      "strategy": {
       "base": {
        "executed": true,
        "category": "PICK",
-       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
        "ticker": "064400",
        "name": "LG씨엔에스",
        "dayPct": 9.101941747572816,
@@ -10272,11 +10271,11 @@
        },
        "asOf": "2026-12-08",
        "startDate": "2026-11-06",
-       "final": false,
-       "closeStatus": "PROVISIONAL",
+       "final": true,
+       "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10348,21 +10347,20 @@
        {
         "ticker": "064400",
         "name": "LG씨엔에스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 82400.0,
         "close": 89900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-      "revision": "ee58239e91cf23d7"
+      "revision": "7ad8f3de79290f2b"
      },
      "strategy": {
       "base": {
        "executed": true,
        "category": "PICK",
-       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
        "ticker": "064400",
        "name": "LG씨엔에스",
        "dayPct": 9.101941747572816,
@@ -10383,11 +10381,11 @@
        },
        "asOf": "2026-12-08",
        "startDate": "2026-11-06",
-       "final": false,
-       "closeStatus": "PROVISIONAL",
+       "final": true,
+       "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10436,21 +10434,20 @@
        {
         "ticker": "064400",
         "name": "LG씨엔에스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 82400.0,
         "close": 89900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-      "revision": "d8eccf62dd27deca"
+      "revision": "d98c9ca2d2044029"
      },
      "strategy": {
       "base": {
        "executed": true,
        "category": "PICK",
-       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
        "ticker": "064400",
        "name": "LG씨엔에스",
        "dayPct": 9.101941747572816,
@@ -10471,11 +10468,11 @@
        },
        "asOf": "2026-12-08",
        "startDate": "2026-11-06",
-       "final": false,
-       "closeStatus": "PROVISIONAL",
+       "final": true,
+       "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 22,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10538,7 +10535,7 @@
        "final": true,
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     },
@@ -10619,21 +10616,20 @@
        {
         "ticker": "064400",
         "name": "LG씨엔에스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 82400.0,
         "close": 89900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-      "revision": "07d51f9ca1a652e6"
+      "revision": "7174c7eeaf4b1185"
      },
      "strategy": {
       "base": {
        "executed": true,
        "category": "PICK",
-       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
        "ticker": "064400",
        "name": "LG씨엔에스",
        "dayPct": 9.101941747572816,
@@ -10654,11 +10650,11 @@
        },
        "asOf": "2026-12-08",
        "startDate": "2026-11-27",
-       "final": false,
-       "closeStatus": "PROVISIONAL",
+       "final": true,
+       "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-186"
+       "restatedBy": "POSTMARKET_CMP-193"
       }
      }
     }
@@ -10676,7 +10672,8 @@
      "short": "Sonnet",
      "role": "operating",
      "runs": [
-      "PREMARKET-187"
+      "PREMARKET-187",
+      "POSTMARKET_CMP-193"
      ],
      "premarket": {
       "status": "published",
@@ -10711,8 +10708,52 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "status": "provisional",
+        "open": 182800.0,
+        "close": 182400.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-09T06:40:54.959867+00:00",
+      "revision": "ec26378b71dc9172"
+     },
+     "strategy": {
+      "base": {
+       "executed": true,
+       "category": "PICK",
+       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+       "ticker": "005930",
+       "name": "삼성전자",
+       "dayPct": -0.2188183807439792,
+       "cumPct": 17.55659228029145,
+       "exposures": {
+        "1.0": {
+         "dayPct": -0.2188183807439792,
+         "cumPct": 17.55659228029145
+        },
+        "0.5": {
+         "dayPct": -0.1094091903719896,
+         "cumPct": 8.847078963303922
+        },
+        "0.3": {
+         "dayPct": -0.06564551422319376,
+         "cumPct": 5.318418178785844
+        }
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": false,
+       "closeStatus": "PROVISIONAL",
+       "tradingDays": 24,
+       "trades": 20,
+       "restatedBy": "POSTMARKET_CMP-193"
+      }
      }
     },
     {
@@ -10722,7 +10763,8 @@
      "short": "Opus",
      "role": "comparison",
      "runs": [
-      "PREMARKET_CMP_OPUS-188"
+      "PREMARKET_CMP_OPUS-188",
+      "POSTMARKET_CMP-193"
      ],
      "premarket": {
       "status": "published",
@@ -10774,8 +10816,52 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "status": "provisional",
+        "open": 182800.0,
+        "close": 182400.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+      "revision": "14ede4b5bbfc3ae7"
+     },
+     "strategy": {
+      "base": {
+       "executed": true,
+       "category": "PICK",
+       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+       "ticker": "005930",
+       "name": "삼성전자",
+       "dayPct": -0.2188183807439792,
+       "cumPct": 8.594916880149107,
+       "exposures": {
+        "1.0": {
+         "dayPct": -0.2188183807439792,
+         "cumPct": 8.594916880149107
+        },
+        "0.5": {
+         "dayPct": -0.1094091903719896,
+         "cumPct": 4.583812773470264
+        },
+        "0.3": {
+         "dayPct": -0.06564551422319376,
+         "cumPct": 2.81548341546054
+        }
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": false,
+       "closeStatus": "PROVISIONAL",
+       "tradingDays": 24,
+       "trades": 22,
+       "restatedBy": "POSTMARKET_CMP-193"
+      }
      }
     },
     {
@@ -10785,7 +10871,8 @@
      "short": "Astra",
      "role": "comparison",
      "runs": [
-      "PREMARKET_CMP_ASTRA-189"
+      "PREMARKET_CMP_ASTRA-189",
+      "POSTMARKET_CMP-193"
      ],
      "premarket": {
       "status": "published",
@@ -10836,8 +10923,52 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "status": "provisional",
+        "open": 182800.0,
+        "close": 182400.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+      "revision": "c468e0147aa53f6a"
+     },
+     "strategy": {
+      "base": {
+       "executed": true,
+       "category": "PICK",
+       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+       "ticker": "005930",
+       "name": "삼성전자",
+       "dayPct": -0.2188183807439792,
+       "cumPct": -4.020638365877405,
+       "exposures": {
+        "1.0": {
+         "dayPct": -0.2188183807439792,
+         "cumPct": -4.020638365877405
+        },
+        "0.5": {
+         "dayPct": -0.1094091903719896,
+         "cumPct": -1.731522209359837
+        },
+        "0.3": {
+         "dayPct": -0.06564551422319376,
+         "cumPct": -0.9695729522669172
+        }
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": false,
+       "closeStatus": "PROVISIONAL",
+       "tradingDays": 24,
+       "trades": 23,
+       "restatedBy": "POSTMARKET_CMP-193"
+      }
      }
     },
     {
@@ -10847,7 +10978,8 @@
      "short": "Fable",
      "role": "comparison",
      "runs": [
-      "PREMARKET_CMP_FABLE-190"
+      "PREMARKET_CMP_FABLE-190",
+      "POSTMARKET_CMP-193"
      ],
      "premarket": {
       "status": "published",
@@ -10883,8 +11015,52 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "status": "provisional",
+        "open": 182800.0,
+        "close": 182400.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+      "revision": "fda4bf1c891c149a"
+     },
+     "strategy": {
+      "base": {
+       "executed": true,
+       "category": "PICK",
+       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+       "ticker": "005930",
+       "name": "삼성전자",
+       "dayPct": -0.2188183807439792,
+       "cumPct": 16.541632250405325,
+       "exposures": {
+        "1.0": {
+         "dayPct": -0.2188183807439792,
+         "cumPct": 16.541632250405325
+        },
+        "0.5": {
+         "dayPct": -0.1094091903719896,
+         "cumPct": 8.063263536166044
+        },
+        "0.3": {
+         "dayPct": -0.06564551422319376,
+         "cumPct": 4.78866269780478
+        }
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-27",
+       "final": false,
+       "closeStatus": "PROVISIONAL",
+       "tradingDays": 9,
+       "trades": 8,
+       "restatedBy": "POSTMARKET_CMP-193"
+      }
      }
     },
     {
@@ -10894,7 +11070,8 @@
      "short": "Astra 6.2",
      "role": "comparison",
      "runs": [
-      "PREMARKET_CMP_ASTRA62-191"
+      "PREMARKET_CMP_ASTRA62-191",
+      "POSTMARKET_CMP-193"
      ],
      "premarket": {
       "status": "published",
@@ -10960,8 +11137,52 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "status": "provisional",
+        "open": 182800.0,
+        "close": 182400.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+      "revision": "476fa6c08916c96b"
+     },
+     "strategy": {
+      "base": {
+       "executed": true,
+       "category": "PICK",
+       "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+       "ticker": "005930",
+       "name": "삼성전자",
+       "dayPct": -0.2188183807439792,
+       "cumPct": 3.8763966178364972,
+       "exposures": {
+        "1.0": {
+         "dayPct": -0.2188183807439792,
+         "cumPct": 3.8763966178364972
+        },
+        "0.5": {
+         "dayPct": -0.1094091903719896,
+         "cumPct": 2.107645757072807
+        },
+        "0.3": {
+         "dayPct": -0.06564551422319376,
+         "cumPct": 1.3045177486921578
+        }
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-27",
+       "final": false,
+       "closeStatus": "PROVISIONAL",
+       "tradingDays": 9,
+       "trades": 9,
+       "restatedBy": "POSTMARKET_CMP-193"
+      }
      }
     }
    ],
@@ -10974,169 +11195,171 @@
    "label": "Claude Sonnet 5 (운영)",
    "short": "Sonnet",
    "strategy": "base",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "startDate": "2026-11-06",
-   "cumulativePct": 17.814391824765785,
-   "dayPct": 9.101941747572816,
+   "cumulativePct": 17.55659228029145,
+   "dayPct": -0.2188183807439792,
    "exposures": {
     "1.0": {
-     "cumulativePct": 17.814391824765785,
-     "dayPct": 9.101941747572816
+     "cumulativePct": 17.55659228029145,
+     "dayPct": -0.2188183807439792
     },
     "0.5": {
-     "cumulativePct": 8.966298107842041,
-     "dayPct": 4.550970873786408
+     "cumulativePct": 8.847078963303922,
+     "dayPct": -0.1094091903719896
     },
     "0.3": {
-     "cumulativePct": 5.387600411003124,
-     "dayPct": 2.730582524271845
+     "cumulativePct": 5.318418178785844,
+     "dayPct": -0.06564551422319376
     }
    },
    "role": "operating",
-   "tradingDays": 23,
-   "trades": 19,
+   "tradingDays": 24,
+   "trades": 20,
    "includesProvisional": [
-    "2026-12-08"
+    "2026-12-09"
    ],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
   },
   {
    "model": "claude-opus-5-5",
    "label": "Claude Opus 5.5",
    "short": "Opus",
    "strategy": "base",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "startDate": "2026-11-06",
-   "cumulativePct": 8.83306362769327,
-   "dayPct": 9.101941747572816,
+   "cumulativePct": 8.594916880149107,
+   "dayPct": -0.2188183807439792,
    "exposures": {
     "1.0": {
-     "cumulativePct": 8.83306362769327,
-     "dayPct": 9.101941747572816
+     "cumulativePct": 8.594916880149107,
+     "dayPct": -0.2188183807439792
     },
     "0.5": {
-     "cumulativePct": 4.698362404109324,
-     "dayPct": 4.550970873786408
+     "cumulativePct": 4.583812773470264,
+     "dayPct": -0.1094091903719896
     },
     "0.3": {
-     "cumulativePct": 2.8830215039751916,
-     "dayPct": 2.730582524271845
+     "cumulativePct": 2.81548341546054,
+     "dayPct": -0.06564551422319376
     }
    },
    "role": "comparison",
-   "tradingDays": 23,
-   "trades": 21,
+   "tradingDays": 24,
+   "trades": 22,
    "includesProvisional": [
-    "2026-12-08"
+    "2026-12-09"
    ],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
   },
   {
    "model": "gpt-6-astra",
    "label": "GPT-6 Astra",
    "short": "Astra",
    "strategy": "base",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "startDate": "2026-11-06",
-   "cumulativePct": -3.810157309662232,
-   "dayPct": 9.101941747572816,
+   "cumulativePct": -4.020638365877405,
+   "dayPct": -0.2188183807439792,
    "exposures": {
     "1.0": {
-     "cumulativePct": -3.810157309662232,
-     "dayPct": 9.101941747572816
+     "cumulativePct": -4.020638365877405,
+     "dayPct": -0.2188183807439792
     },
     "0.5": {
-     "cumulativePct": -1.6238897035650512,
-     "dayPct": 4.550970873786408
+     "cumulativePct": -1.731522209359837,
+     "dayPct": -0.1094091903719896
     },
     "0.3": {
-     "cumulativePct": -0.9045212156469917,
-     "dayPct": 2.730582524271845
+     "cumulativePct": -0.9695729522669172,
+     "dayPct": -0.06564551422319376
     }
    },
    "role": "comparison",
-   "tradingDays": 23,
-   "trades": 22,
+   "tradingDays": 24,
+   "trades": 23,
    "includesProvisional": [
-    "2026-12-08"
+    "2026-12-09"
    ],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
   },
   {
    "model": "claude-fable-5-2",
    "label": "Claude Fable 5.2",
    "short": "Fable",
    "strategy": "base",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "startDate": "2026-11-27",
-   "cumulativePct": 16.797206005340428,
-   "dayPct": 0.0,
+   "cumulativePct": 16.541632250405325,
+   "dayPct": -0.2188183807439792,
    "exposures": {
     "1.0": {
-     "cumulativePct": 16.797206005340428,
-     "dayPct": 0.0
+     "cumulativePct": 16.541632250405325,
+     "dayPct": -0.2188183807439792
     },
     "0.5": {
-     "cumulativePct": 8.181624175307501,
-     "dayPct": 0.0
+     "cumulativePct": 8.063263536166044,
+     "dayPct": -0.1094091903719896
     },
     "0.3": {
-     "cumulativePct": 4.857496940873185,
-     "dayPct": 0.0
+     "cumulativePct": 4.78866269780478,
+     "dayPct": -0.06564551422319376
     }
    },
    "role": "comparison",
-   "tradingDays": 8,
-   "trades": 7,
-   "includesProvisional": [],
+   "tradingDays": 9,
+   "trades": 8,
+   "includesProvisional": [
+    "2026-12-09"
+   ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
   },
   {
    "model": "gpt-6.2-astra",
    "label": "GPT-6.2 Astra",
    "short": "Astra 6.2",
    "strategy": "base",
-   "asOf": "2026-12-08",
+   "asOf": "2026-12-09",
    "startDate": "2026-11-27",
-   "cumulativePct": 4.104195733226468,
-   "dayPct": 9.101941747572816,
+   "cumulativePct": 3.8763966178364972,
+   "dayPct": -0.2188183807439792,
    "exposures": {
     "1.0": {
-     "cumulativePct": 4.104195733226468,
-     "dayPct": 9.101941747572816
+     "cumulativePct": 3.8763966178364972,
+     "dayPct": -0.2188183807439792
     },
     "0.5": {
-     "cumulativePct": 2.219483266116695,
-     "dayPct": 4.550970873786408
+     "cumulativePct": 2.107645757072807,
+     "dayPct": -0.1094091903719896
     },
     "0.3": {
-     "cumulativePct": 1.3710633044718978,
-     "dayPct": 2.730582524271845
+     "cumulativePct": 1.3045177486921578,
+     "dayPct": -0.06564551422319376
     }
    },
    "role": "comparison",
-   "tradingDays": 8,
-   "trades": 8,
+   "tradingDays": 9,
+   "trades": 9,
    "includesProvisional": [
-    "2026-12-08"
+    "2026-12-09"
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-186)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
   }
  ]
 }
