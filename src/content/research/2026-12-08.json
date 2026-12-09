@@ -7,6 +7,26 @@
       "at": "2026-12-08T06:41:03.048684+00:00",
       "ticker": "claude-fable-5-2:",
       "note": "Fable 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-09T06:41:03.346973+00:00",
+      "ticker": "claude-sonnet-5:064400",
+      "note": "Sonnet 장후 값 갱신: 064400 종가 89,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-09T06:41:03.346973+00:00",
+      "ticker": "claude-opus-5-5:064400",
+      "note": "Opus 장후 값 갱신: 064400 종가 89,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-09T06:41:03.346973+00:00",
+      "ticker": "gpt-6-astra:064400",
+      "note": "Astra 장후 값 갱신: 064400 종가 89,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-09T06:41:03.346973+00:00",
+      "ticker": "gpt-6.2-astra:064400",
+      "note": "Astra 6.2 장후 값 갱신: 064400 종가 89,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
     }
   ],
   "source": {
@@ -94,11 +114,11 @@
           {
             "ticker": "064400",
             "name": "LG씨엔에스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 82400,
             "close": 89900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           },
           {
             "ticker": "000720",
@@ -112,13 +132,12 @@
           }
         ],
         "publishedAt": "2026-12-08T06:40:47.127767+00:00",
-        "revision": "b3932121b6bebdf0"
+        "revision": "483fb79cdd2e479d"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064400",
           "name": "LG씨엔에스",
           "dayPct": 9.101941747572816,
@@ -139,13 +158,77 @@
           },
           "asOf": "2026-12-08",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-09T06:41:03.346973+00:00",
+          "revision": "b3932121b6bebdf0",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064400",
+                "name": "LG씨엔에스",
+                "status": "provisional",
+                "open": 82400,
+                "close": 89900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              },
+              {
+                "ticker": "000720",
+                "name": "현대건설",
+                "status": "provisional",
+                "open": 79200,
+                "close": 81900,
+                "prevClose": 80800,
+                "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+                "closeStatus": "PROVISIONAL_UNCONFIRMED"
+              }
+            ],
+            "publishedAt": "2026-12-08T06:40:47.127767+00:00",
+            "revision": "b3932121b6bebdf0"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064400",
+              "name": "LG씨엔에스",
+              "dayPct": 9.101941747572816,
+              "cumPct": 17.814391824765785,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 9.101941747572816,
+                  "cumPct": 17.814391824765785
+                },
+                "0.5": {
+                  "dayPct": 4.550970873786408,
+                  "cumPct": 8.966298107842041
+                },
+                "0.3": {
+                  "dayPct": 2.730582524271845,
+                  "cumPct": 5.387600411003124
+                }
+              },
+              "asOf": "2026-12-08",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 23,
+              "trades": 19,
+              "restatedBy": "POSTMARKET_CMP-186"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -215,21 +298,20 @@
           {
             "ticker": "064400",
             "name": "LG씨엔에스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 82400,
             "close": 89900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-        "revision": "ee58239e91cf23d7"
+        "revision": "7ad8f3de79290f2b"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064400",
           "name": "LG씨엔에스",
           "dayPct": 9.101941747572816,
@@ -250,13 +332,67 @@
           },
           "asOf": "2026-12-08",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-09T06:41:03.346973+00:00",
+          "revision": "ee58239e91cf23d7",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064400",
+                "name": "LG씨엔에스",
+                "status": "provisional",
+                "open": 82400,
+                "close": 89900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-08T06:40:53.901989+00:00",
+            "revision": "ee58239e91cf23d7"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064400",
+              "name": "LG씨엔에스",
+              "dayPct": 9.101941747572816,
+              "cumPct": 8.83306362769327,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 9.101941747572816,
+                  "cumPct": 8.83306362769327
+                },
+                "0.5": {
+                  "dayPct": 4.550970873786408,
+                  "cumPct": 4.698362404109324
+                },
+                "0.3": {
+                  "dayPct": 2.730582524271845,
+                  "cumPct": 2.8830215039751916
+                }
+              },
+              "asOf": "2026-12-08",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 23,
+              "trades": 21,
+              "restatedBy": "POSTMARKET_CMP-186"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -303,21 +439,20 @@
           {
             "ticker": "064400",
             "name": "LG씨엔에스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 82400,
             "close": 89900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-        "revision": "d8eccf62dd27deca"
+        "revision": "d98c9ca2d2044029"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064400",
           "name": "LG씨엔에스",
           "dayPct": 9.101941747572816,
@@ -338,13 +473,67 @@
           },
           "asOf": "2026-12-08",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 22,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-09T06:41:03.346973+00:00",
+          "revision": "d8eccf62dd27deca",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064400",
+                "name": "LG씨엔에스",
+                "status": "provisional",
+                "open": 82400,
+                "close": 89900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-08T06:40:53.901989+00:00",
+            "revision": "d8eccf62dd27deca"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064400",
+              "name": "LG씨엔에스",
+              "dayPct": 9.101941747572816,
+              "cumPct": -3.810157309662232,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 9.101941747572816,
+                  "cumPct": -3.810157309662232
+                },
+                "0.5": {
+                  "dayPct": 4.550970873786408,
+                  "cumPct": -1.6238897035650512
+                },
+                "0.3": {
+                  "dayPct": 2.730582524271845,
+                  "cumPct": -0.9045212156469917
+                }
+              },
+              "asOf": "2026-12-08",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 23,
+              "trades": 22,
+              "restatedBy": "POSTMARKET_CMP-186"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -496,21 +685,20 @@
           {
             "ticker": "064400",
             "name": "LG씨엔에스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 82400,
             "close": 89900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-08T06:40:53.901989+00:00",
-        "revision": "07d51f9ca1a652e6"
+        "revision": "7174c7eeaf4b1185"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064400",
           "name": "LG씨엔에스",
           "dayPct": 9.101941747572816,
@@ -531,14 +719,68 @@
           },
           "asOf": "2026-12-08",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 8,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-09T06:41:03.346973+00:00",
+          "revision": "07d51f9ca1a652e6",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064400",
+                "name": "LG씨엔에스",
+                "status": "provisional",
+                "open": 82400,
+                "close": 89900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-08T06:40:53.901989+00:00",
+            "revision": "07d51f9ca1a652e6"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064400",
+              "name": "LG씨엔에스",
+              "dayPct": 9.101941747572816,
+              "cumPct": 4.104195733226468,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 9.101941747572816,
+                  "cumPct": 4.104195733226468
+                },
+                "0.5": {
+                  "dayPct": 4.550970873786408,
+                  "cumPct": 2.219483266116695
+                },
+                "0.3": {
+                  "dayPct": 2.730582524271845,
+                  "cumPct": 1.3710633044718978
+                }
+              },
+              "asOf": "2026-12-08",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 8,
+              "trades": 8,
+              "restatedBy": "POSTMARKET_CMP-186"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-08T06:41:18.281Z"
+  "updatedAt": "2026-12-09T06:41:23.625Z"
 }
