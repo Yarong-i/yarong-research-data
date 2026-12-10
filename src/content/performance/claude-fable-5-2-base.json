@@ -3,29 +3,31 @@
   "label": "Claude Fable 5.2",
   "short": "Fable",
   "strategy": "base",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "startDate": "2026-11-27",
-  "cumulativePct": 16.541632250405325,
-  "dayPct": -0.2188183807439792,
+  "cumulativePct": 15.444253415655762,
+  "dayPct": -0.941619585687381,
   "exposures": {
     "1.0": {
-      "cumulativePct": 16.541632250405325,
-      "dayPct": -0.2188183807439792
+      "cumulativePct": 15.444253415655762,
+      "dayPct": -0.941619585687381
     },
     "0.5": {
-      "cumulativePct": 8.063263536166044,
-      "dayPct": -0.1094091903719896
+      "cumulativePct": 7.554491108971284,
+      "dayPct": -0.4708097928436905
     },
     "0.3": {
-      "cumulativePct": 4.78866269780478,
-      "dayPct": -0.06564551422319376
+      "cumulativePct": 4.492649526342052,
+      "dayPct": -0.2824858757062143
     }
   },
   "role": "comparison",
-  "tradingDays": 9,
-  "trades": 8,
-  "includesProvisional": [],
+  "tradingDays": 10,
+  "trades": 9,
+  "includesProvisional": [
+    "2026-12-10"
+  ],
   "unverifiedCorrections": [],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-200)"
 }
