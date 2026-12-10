@@ -24,9 +24,7 @@
   "role": "comparison",
   "tradingDays": 9,
   "trades": 9,
-  "includesProvisional": [
-    "2026-12-09"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"

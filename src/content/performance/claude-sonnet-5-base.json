@@ -24,9 +24,7 @@
   "role": "operating",
   "tradingDays": 24,
   "trades": 20,
-  "includesProvisional": [
-    "2026-12-09"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [
     "2026-11-06"
   ],

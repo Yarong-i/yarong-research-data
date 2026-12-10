@@ -2,7 +2,33 @@
   "date": "2026-12-09",
   "market": "open",
   "registeredAt": "2026-12-08T23:30:19.694Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-10T06:41:03.182792+00:00",
+      "ticker": "claude-sonnet-5:005930",
+      "note": "Sonnet 장후 값 갱신: 005930 종가 182,400원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-10T06:41:03.182792+00:00",
+      "ticker": "claude-opus-5-5:005930",
+      "note": "Opus 장후 값 갱신: 005930 종가 182,400원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-10T06:41:03.182792+00:00",
+      "ticker": "gpt-6-astra:005930",
+      "note": "Astra 장후 값 갱신: 005930 종가 182,400원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-10T06:41:03.182792+00:00",
+      "ticker": "claude-fable-5-2:005930",
+      "note": "Fable 장후 값 갱신: 005930 종가 182,400원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-10T06:41:03.182792+00:00",
+      "ticker": "gpt-6.2-astra:005930",
+      "note": "Astra 6.2 장후 값 갱신: 005930 종가 182,400원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -66,15 +92,15 @@
           {
             "ticker": "005930",
             "name": "삼성전자",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 182800,
             "close": 182400,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-09T06:40:54.959867+00:00",
-        "revision": "ec26378b71dc9172"
+        "revision": "f8d9c14c68b06c55"
       },
       "strategy": {
         "base": {
@@ -107,7 +133,61 @@
           "trades": 20,
           "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-10T06:41:03.182792+00:00",
+          "revision": "ec26378b71dc9172",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "005930",
+                "name": "삼성전자",
+                "status": "provisional",
+                "open": 182800,
+                "close": 182400,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-09T06:40:54.959867+00:00",
+            "revision": "ec26378b71dc9172"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "005930",
+              "name": "삼성전자",
+              "dayPct": -0.2188183807439792,
+              "cumPct": 17.55659228029145,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.2188183807439792,
+                  "cumPct": 17.55659228029145
+                },
+                "0.5": {
+                  "dayPct": -0.1094091903719896,
+                  "cumPct": 8.847078963303922
+                },
+                "0.3": {
+                  "dayPct": -0.06564551422319376,
+                  "cumPct": 5.318418178785844
+                }
+              },
+              "asOf": "2026-12-09",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 24,
+              "trades": 20,
+              "restatedBy": "POSTMARKET_CMP-193"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -174,15 +254,15 @@
           {
             "ticker": "005930",
             "name": "삼성전자",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 182800,
             "close": 182400,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-        "revision": "14ede4b5bbfc3ae7"
+        "revision": "a7d93de2468768cc"
       },
       "strategy": {
         "base": {
@@ -215,7 +295,61 @@
           "trades": 22,
           "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-10T06:41:03.182792+00:00",
+          "revision": "14ede4b5bbfc3ae7",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "005930",
+                "name": "삼성전자",
+                "status": "provisional",
+                "open": 182800,
+                "close": 182400,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+            "revision": "14ede4b5bbfc3ae7"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "005930",
+              "name": "삼성전자",
+              "dayPct": -0.2188183807439792,
+              "cumPct": 8.594916880149107,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.2188183807439792,
+                  "cumPct": 8.594916880149107
+                },
+                "0.5": {
+                  "dayPct": -0.1094091903719896,
+                  "cumPct": 4.583812773470264
+                },
+                "0.3": {
+                  "dayPct": -0.06564551422319376,
+                  "cumPct": 2.81548341546054
+                }
+              },
+              "asOf": "2026-12-09",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 24,
+              "trades": 22,
+              "restatedBy": "POSTMARKET_CMP-193"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -281,15 +415,15 @@
           {
             "ticker": "005930",
             "name": "삼성전자",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 182800,
             "close": 182400,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-        "revision": "c468e0147aa53f6a"
+        "revision": "b2bf4b658e1da7b8"
       },
       "strategy": {
         "base": {
@@ -322,7 +456,61 @@
           "trades": 23,
           "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-10T06:41:03.182792+00:00",
+          "revision": "c468e0147aa53f6a",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "005930",
+                "name": "삼성전자",
+                "status": "provisional",
+                "open": 182800,
+                "close": 182400,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+            "revision": "c468e0147aa53f6a"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "005930",
+              "name": "삼성전자",
+              "dayPct": -0.2188183807439792,
+              "cumPct": -4.020638365877405,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.2188183807439792,
+                  "cumPct": -4.020638365877405
+                },
+                "0.5": {
+                  "dayPct": -0.1094091903719896,
+                  "cumPct": -1.731522209359837
+                },
+                "0.3": {
+                  "dayPct": -0.06564551422319376,
+                  "cumPct": -0.9695729522669172
+                }
+              },
+              "asOf": "2026-12-09",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 24,
+              "trades": 23,
+              "restatedBy": "POSTMARKET_CMP-193"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -373,15 +561,15 @@
           {
             "ticker": "005930",
             "name": "삼성전자",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 182800,
             "close": 182400,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-        "revision": "fda4bf1c891c149a"
+        "revision": "918ed10c27eb3c2c"
       },
       "strategy": {
         "base": {
@@ -414,7 +602,61 @@
           "trades": 8,
           "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-10T06:41:03.182792+00:00",
+          "revision": "fda4bf1c891c149a",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "005930",
+                "name": "삼성전자",
+                "status": "provisional",
+                "open": 182800,
+                "close": 182400,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+            "revision": "fda4bf1c891c149a"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "005930",
+              "name": "삼성전자",
+              "dayPct": -0.2188183807439792,
+              "cumPct": 16.541632250405325,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.2188183807439792,
+                  "cumPct": 16.541632250405325
+                },
+                "0.5": {
+                  "dayPct": -0.1094091903719896,
+                  "cumPct": 8.063263536166044
+                },
+                "0.3": {
+                  "dayPct": -0.06564551422319376,
+                  "cumPct": 4.78866269780478
+                }
+              },
+              "asOf": "2026-12-09",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 9,
+              "trades": 8,
+              "restatedBy": "POSTMARKET_CMP-193"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -495,15 +737,15 @@
           {
             "ticker": "005930",
             "name": "삼성전자",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 182800,
             "close": 182400,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-        "revision": "476fa6c08916c96b"
+        "revision": "d25e92b9a99ea3cf"
       },
       "strategy": {
         "base": {
@@ -536,8 +778,62 @@
           "trades": 9,
           "restatedBy": "POSTMARKET_CMP-193"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-10T06:41:03.182792+00:00",
+          "revision": "476fa6c08916c96b",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "005930",
+                "name": "삼성전자",
+                "status": "provisional",
+                "open": 182800,
+                "close": 182400,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-09T06:41:01.627171+00:00",
+            "revision": "476fa6c08916c96b"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "005930",
+              "name": "삼성전자",
+              "dayPct": -0.2188183807439792,
+              "cumPct": 3.8763966178364972,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.2188183807439792,
+                  "cumPct": 3.8763966178364972
+                },
+                "0.5": {
+                  "dayPct": -0.1094091903719896,
+                  "cumPct": 2.107645757072807
+                },
+                "0.3": {
+                  "dayPct": -0.06564551422319376,
+                  "cumPct": 1.3045177486921578
+                }
+              },
+              "asOf": "2026-12-09",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 9,
+              "trades": 9,
+              "restatedBy": "POSTMARKET_CMP-193"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-09T06:41:23.625Z"
+  "updatedAt": "2026-12-10T06:41:21.856Z"
 }
