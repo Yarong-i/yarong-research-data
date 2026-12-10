@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-10T06:42:02.606456+00:00",
+ "exportedAt": "2026-12-10T23:25:03.434851+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -11783,6 +11783,119 @@
        "trades": 10,
        "restatedBy": "POSTMARKET_CMP-200"
       }
+     }
+    }
+   ],
+   "corrections": []
+  },
+  {
+   "date": "2026-12-11",
+   "market": "open",
+   "models": [
+    {
+     "key": "sonnet",
+     "model": "모델 미기록",
+     "label": "운영 모델 (모델 미기록)",
+     "short": "운영 · 미기록",
+     "role": "operating",
+     "runs": [
+      "PREMARKET-201"
+     ],
+     "premarket": {
+      "status": "failed",
+      "picks": [],
+      "excluded": [],
+      "publishedAt": "2026-12-10T23:21:12.599846+00:00",
+      "detail": "KRX 코스피200 명단이 오래됨: 기준일 2026-11-26, 15일 경과 (한도 14일)"
+     },
+     "postmarket": {
+      "status": "nothing",
+      "results": [],
+      "revision": "9302cb268c3f3063"
+     }
+    },
+    {
+     "key": "opus",
+     "model": "claude-opus-5-5",
+     "label": "Claude Opus 5.5",
+     "short": "Opus",
+     "role": "comparison",
+     "runs": [
+      "PREMARKET_CMP_OPUS-202"
+     ],
+     "premarket": {
+      "status": "failed",
+      "picks": [],
+      "excluded": [],
+      "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음"
+     },
+     "postmarket": {
+      "status": "nothing",
+      "results": [],
+      "revision": "9302cb268c3f3063"
+     }
+    },
+    {
+     "key": "astra",
+     "model": "gpt-6-astra",
+     "label": "GPT-6 Astra",
+     "short": "Astra",
+     "role": "comparison",
+     "runs": [
+      "PREMARKET_CMP_ASTRA-204"
+     ],
+     "premarket": {
+      "status": "failed",
+      "picks": [],
+      "excluded": [],
+      "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음"
+     },
+     "postmarket": {
+      "status": "nothing",
+      "results": [],
+      "revision": "9302cb268c3f3063"
+     }
+    },
+    {
+     "key": "fable",
+     "model": "claude-fable-5-2",
+     "label": "Claude Fable 5.2",
+     "short": "Fable",
+     "role": "comparison",
+     "runs": [
+      "PREMARKET_CMP_FABLE-203"
+     ],
+     "premarket": {
+      "status": "failed",
+      "picks": [],
+      "excluded": [],
+      "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음"
+     },
+     "postmarket": {
+      "status": "nothing",
+      "results": [],
+      "revision": "9302cb268c3f3063"
+     }
+    },
+    {
+     "key": "astra62",
+     "model": "gpt-6.2-astra",
+     "label": "GPT-6.2 Astra",
+     "short": "Astra 6.2",
+     "role": "comparison",
+     "runs": [
+      "PREMARKET_CMP_ASTRA62-205"
+     ],
+     "premarket": {
+      "status": "failed",
+      "picks": [],
+      "excluded": [],
+      "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음"
+     },
+     "postmarket": {
+      "status": "nothing",
+      "results": [],
+      "revision": "9302cb268c3f3063"
      }
     }
    ],
