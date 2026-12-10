@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-09T23:31:05.746143+00:00",
+ "exportedAt": "2026-12-10T06:41:03.182792+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -10713,15 +10713,15 @@
        {
         "ticker": "005930",
         "name": "삼성전자",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 182800.0,
         "close": 182400.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-09T06:40:54.959867+00:00",
-      "revision": "ec26378b71dc9172"
+      "revision": "f8d9c14c68b06c55"
      },
      "strategy": {
       "base": {
@@ -10821,15 +10821,15 @@
        {
         "ticker": "005930",
         "name": "삼성전자",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 182800.0,
         "close": 182400.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-      "revision": "14ede4b5bbfc3ae7"
+      "revision": "a7d93de2468768cc"
      },
      "strategy": {
       "base": {
@@ -10928,15 +10928,15 @@
        {
         "ticker": "005930",
         "name": "삼성전자",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 182800.0,
         "close": 182400.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-      "revision": "c468e0147aa53f6a"
+      "revision": "b2bf4b658e1da7b8"
      },
      "strategy": {
       "base": {
@@ -11020,15 +11020,15 @@
        {
         "ticker": "005930",
         "name": "삼성전자",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 182800.0,
         "close": 182400.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-      "revision": "fda4bf1c891c149a"
+      "revision": "918ed10c27eb3c2c"
      },
      "strategy": {
       "base": {
@@ -11142,15 +11142,15 @@
        {
         "ticker": "005930",
         "name": "삼성전자",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 182800.0,
         "close": 182400.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-09T06:41:01.627171+00:00",
-      "revision": "476fa6c08916c96b"
+      "revision": "d25e92b9a99ea3cf"
      },
      "strategy": {
       "base": {
@@ -11258,8 +11258,31 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "042660",
+        "name": "한화오션",
+        "status": "provisional",
+        "open": 53100.0,
+        "close": 52600.0,
+        "prevClose": 51300.0,
+        "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+        "closeStatus": "PROVISIONAL_UNCONFIRMED"
+       },
+       {
+        "ticker": "285130",
+        "name": "SK케미칼",
+        "status": "provisional",
+        "open": 47100.0,
+        "close": 45600.0,
+        "prevClose": 44100.0,
+        "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+        "closeStatus": "PROVISIONAL_UNCONFIRMED"
+       }
+      ],
+      "publishedAt": "2026-12-10T06:41:00.146675+00:00",
+      "revision": "2c2bff6adef59fc7"
      }
     },
     {
@@ -11586,9 +11609,7 @@
    "role": "operating",
    "tradingDays": 24,
    "trades": 20,
-   "includesProvisional": [
-    "2026-12-09"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -11621,9 +11642,7 @@
    "role": "comparison",
    "tradingDays": 24,
    "trades": 22,
-   "includesProvisional": [
-    "2026-12-09"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -11656,9 +11675,7 @@
    "role": "comparison",
    "tradingDays": 24,
    "trades": 23,
-   "includesProvisional": [
-    "2026-12-09"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -11691,9 +11708,7 @@
    "role": "comparison",
    "tradingDays": 9,
    "trades": 8,
-   "includesProvisional": [
-    "2026-12-09"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
@@ -11724,9 +11739,7 @@
    "role": "comparison",
    "tradingDays": 9,
    "trades": 9,
-   "includesProvisional": [
-    "2026-12-09"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-193)"
