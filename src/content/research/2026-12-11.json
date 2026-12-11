@@ -2,7 +2,33 @@
   "date": "2026-12-11",
   "market": "open",
   "registeredAt": "2026-12-10T23:25:23.391Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-11T06:41:02.425511+00:00",
+      "ticker": "모델 미기록:",
+      "note": "운영 · 미기록 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-11T06:41:02.425511+00:00",
+      "ticker": "claude-opus-5-5:",
+      "note": "Opus 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-11T06:41:02.425511+00:00",
+      "ticker": "gpt-6-astra:",
+      "note": "Astra 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-11T06:41:02.425511+00:00",
+      "ticker": "claude-fable-5-2:",
+      "note": "Fable 장후 값 갱신: 성과 추가"
+    },
+    {
+      "at": "2026-12-11T06:41:02.425511+00:00",
+      "ticker": "gpt-6.2-astra:",
+      "note": "Astra 6.2 장후 값 갱신: 성과 추가"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -10,7 +36,8 @@
       "PREMARKET_CMP_OPUS-202",
       "PREMARKET_CMP_ASTRA-204",
       "PREMARKET_CMP_FABLE-203",
-      "PREMARKET_CMP_ASTRA62-205"
+      "PREMARKET_CMP_ASTRA62-205",
+      "POSTMARKET_CMP-207"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +51,8 @@
       "short": "운영 · 미기록",
       "role": "operating",
       "runs": [
-        "PREMARKET-201"
+        "PREMARKET-201",
+        "POSTMARKET_CMP-207"
       ],
       "premarket": {
         "status": "failed",
@@ -36,7 +64,47 @@
       "postmarket": {
         "status": "nothing",
         "results": [],
-        "revision": "9302cb268c3f3063"
+        "revision": "e7f4171d6dd2598d"
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-11T06:41:02.425511+00:00",
+          "revision": "9302cb268c3f3063",
+          "postmarket": {
+            "status": "nothing",
+            "results": [],
+            "revision": "9302cb268c3f3063"
+          }
+        }
+      ],
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "OTHER_FAILED",
+          "detail": "KRX 코스피200 명단이 오래됨: 기준일 2026-11-26, 15일 경과 (한도 14일)",
+          "dayPct": 0,
+          "cumPct": 16.449656383113552,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0,
+              "cumPct": 16.449656383113552
+            },
+            "0.5": {
+              "dayPct": 0,
+              "cumPct": 8.334616256320393
+            },
+            "0.3": {
+              "dayPct": 0,
+              "cumPct": 5.0209085229135475
+            }
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 21,
+          "restatedBy": "POSTMARKET_CMP-207"
+        }
       }
     },
     {
@@ -46,7 +114,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-202"
+        "PREMARKET_CMP_OPUS-202",
+        "POSTMARKET_CMP-207"
       ],
       "premarket": {
         "status": "failed",
@@ -57,7 +126,48 @@
       "postmarket": {
         "status": "nothing",
         "results": [],
-        "revision": "9302cb268c3f3063"
+        "publishedAt": "2026-12-11T06:40:30.427518+00:00",
+        "revision": "eb66e35c747d5b8b"
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-11T06:41:02.425511+00:00",
+          "revision": "9302cb268c3f3063",
+          "postmarket": {
+            "status": "nothing",
+            "results": [],
+            "revision": "9302cb268c3f3063"
+          }
+        }
+      ],
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "OTHER_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": 7.57236587374468,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0,
+              "cumPct": 7.57236587374468
+            },
+            "0.5": {
+              "dayPct": 0,
+              "cumPct": 4.091421941203444
+            },
+            "0.3": {
+              "dayPct": 0,
+              "cumPct": 2.5250441967727966
+            }
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 23,
+          "restatedBy": "POSTMARKET_CMP-207"
+        }
       }
     },
     {
@@ -67,7 +177,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-204"
+        "PREMARKET_CMP_ASTRA-204",
+        "POSTMARKET_CMP-207"
       ],
       "premarket": {
         "status": "failed",
@@ -78,7 +189,48 @@
       "postmarket": {
         "status": "nothing",
         "results": [],
-        "revision": "9302cb268c3f3063"
+        "publishedAt": "2026-12-11T06:40:30.427518+00:00",
+        "revision": "2fc0c30c441a2702"
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-11T06:41:02.425511+00:00",
+          "revision": "9302cb268c3f3063",
+          "postmarket": {
+            "status": "nothing",
+            "results": [],
+            "revision": "9302cb268c3f3063"
+          }
+        }
+      ],
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "OTHER_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": -4.924398833242027,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0,
+              "cumPct": -4.924398833242027
+            },
+            "0.5": {
+              "dayPct": 0,
+              "cumPct": -2.194179826076592
+            },
+            "0.3": {
+              "dayPct": 0,
+              "cumPct": -1.2493199213283068
+            }
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 24,
+          "restatedBy": "POSTMARKET_CMP-207"
+        }
       }
     },
     {
@@ -88,7 +240,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-203"
+        "PREMARKET_CMP_FABLE-203",
+        "POSTMARKET_CMP-207"
       ],
       "premarket": {
         "status": "failed",
@@ -99,7 +252,48 @@
       "postmarket": {
         "status": "nothing",
         "results": [],
-        "revision": "9302cb268c3f3063"
+        "publishedAt": "2026-12-11T06:40:30.427518+00:00",
+        "revision": "1f01f8bb7a348086"
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-11T06:41:02.425511+00:00",
+          "revision": "9302cb268c3f3063",
+          "postmarket": {
+            "status": "nothing",
+            "results": [],
+            "revision": "9302cb268c3f3063"
+          }
+        }
+      ],
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "OTHER_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": 15.444253415655762,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0,
+              "cumPct": 15.444253415655762
+            },
+            "0.5": {
+              "dayPct": 0,
+              "cumPct": 7.554491108971284
+            },
+            "0.3": {
+              "dayPct": 0,
+              "cumPct": 4.492649526342052
+            }
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 9,
+          "restatedBy": "POSTMARKET_CMP-207"
+        }
       }
     },
     {
@@ -109,7 +303,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-205"
+        "PREMARKET_CMP_ASTRA62-205",
+        "POSTMARKET_CMP-207"
       ],
       "premarket": {
         "status": "failed",
@@ -120,8 +315,50 @@
       "postmarket": {
         "status": "nothing",
         "results": [],
-        "revision": "9302cb268c3f3063"
+        "publishedAt": "2026-12-11T06:40:30.427518+00:00",
+        "revision": "bd924808aec17a67"
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-11T06:41:02.425511+00:00",
+          "revision": "9302cb268c3f3063",
+          "postmarket": {
+            "status": "nothing",
+            "results": [],
+            "revision": "9302cb268c3f3063"
+          }
+        }
+      ],
+      "strategy": {
+        "base": {
+          "executed": false,
+          "category": "OTHER_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": 2.898276122376653,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0,
+              "cumPct": 2.898276122376653
+            },
+            "0.5": {
+              "dayPct": 0,
+              "cumPct": 1.6269129616063749
+            },
+            "0.3": {
+              "dayPct": 0,
+              "cumPct": 1.0183467945998004
+            }
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 10,
+          "restatedBy": "POSTMARKET_CMP-207"
+        }
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-11T06:41:23.463Z"
 }
