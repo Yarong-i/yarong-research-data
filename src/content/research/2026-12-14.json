@@ -2,7 +2,33 @@
   "date": "2026-12-14",
   "market": "open",
   "registeredAt": "2026-12-13T23:32:20.235Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-15T06:41:03.195183+00:00",
+      "ticker": "claude-sonnet-5:042700",
+      "note": "Sonnet 장후 값 갱신: 042700 종가 164,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-15T06:41:03.195183+00:00",
+      "ticker": "claude-opus-5-5:051600",
+      "note": "Opus 장후 값 갱신: 051600 종가 36,850원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-15T06:41:03.195183+00:00",
+      "ticker": "gpt-6-astra:042700",
+      "note": "Astra 장후 값 갱신: 042700 종가 164,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-15T06:41:03.195183+00:00",
+      "ticker": "claude-fable-5-2:042700",
+      "note": "Fable 장후 값 갱신: 042700 종가 164,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-15T06:41:03.195183+00:00",
+      "ticker": "gpt-6.2-astra:042700",
+      "note": "Astra 6.2 장후 값 갱신: 042700 종가 164,900원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -87,11 +113,11 @@
           {
             "ticker": "042700",
             "name": "한미반도체",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 162100,
             "close": 164900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           },
           {
             "ticker": "047040",
@@ -105,7 +131,7 @@
           }
         ],
         "publishedAt": "2026-12-14T06:40:36.310748+00:00",
-        "revision": "a33eaaf237fdb0e2"
+        "revision": "d2c9ab57ff428b18"
       },
       "strategy": {
         "base": {
@@ -138,7 +164,71 @@
           "trades": 22,
           "restatedBy": "POSTMARKET_CMP-214"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-15T06:41:03.195183+00:00",
+          "revision": "a33eaaf237fdb0e2",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "042700",
+                "name": "한미반도체",
+                "status": "provisional",
+                "open": 162100,
+                "close": 164900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              },
+              {
+                "ticker": "047040",
+                "name": "대우건설",
+                "status": "provisional",
+                "open": 11780,
+                "close": 11600,
+                "prevClose": 11370,
+                "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+                "closeStatus": "PROVISIONAL_UNCONFIRMED"
+              }
+            ],
+            "publishedAt": "2026-12-14T06:40:36.310748+00:00",
+            "revision": "a33eaaf237fdb0e2"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "042700",
+              "name": "한미반도체",
+              "dayPct": 1.727328809376938,
+              "cumPct": 18.461124846239517,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.727328809376938,
+                  "cumPct": 18.461124846239517
+                },
+                "0.5": {
+                  "dayPct": 0.863664404688469,
+                  "cumPct": 9.270263774882093
+                },
+                "0.3": {
+                  "dayPct": 0.5181986428130814,
+                  "cumPct": 5.565125445549279
+                }
+              },
+              "asOf": "2026-12-14",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 27,
+              "trades": 22,
+              "restatedBy": "POSTMARKET_CMP-214"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -229,15 +319,15 @@
           {
             "ticker": "051600",
             "name": "한전KPS",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 35750,
             "close": 36850,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-        "revision": "a7879f5857f89ac6"
+        "revision": "d09d7e3f63170b42"
       },
       "strategy": {
         "base": {
@@ -270,7 +360,61 @@
           "trades": 24,
           "restatedBy": "POSTMARKET_CMP-214"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-15T06:41:03.195183+00:00",
+          "revision": "a7879f5857f89ac6",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "051600",
+                "name": "한전KPS",
+                "status": "provisional",
+                "open": 35750,
+                "close": 36850,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-14T06:40:45.399200+00:00",
+            "revision": "a7879f5857f89ac6"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "051600",
+              "name": "한전KPS",
+              "dayPct": 3.076923076923066,
+              "cumPct": 10.882284823706033,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.076923076923066,
+                  "cumPct": 10.882284823706033
+                },
+                "0.5": {
+                  "dayPct": 1.538461538461533,
+                  "cumPct": 5.692828432606567
+                },
+                "0.3": {
+                  "dayPct": 0.9230769230769197,
+                  "cumPct": 3.47142922012762
+                }
+              },
+              "asOf": "2026-12-14",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 27,
+              "trades": 24,
+              "restatedBy": "POSTMARKET_CMP-214"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -345,15 +489,15 @@
           {
             "ticker": "042700",
             "name": "한미반도체",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 162100,
             "close": 164900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-        "revision": "1d89e05b5a96216f"
+        "revision": "edfdcbcb3ee97fa2"
       },
       "strategy": {
         "base": {
@@ -386,7 +530,61 @@
           "trades": 25,
           "restatedBy": "POSTMARKET_CMP-214"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-15T06:41:03.195183+00:00",
+          "revision": "1d89e05b5a96216f",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "042700",
+                "name": "한미반도체",
+                "status": "provisional",
+                "open": 162100,
+                "close": 164900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-14T06:40:45.399200+00:00",
+            "revision": "1d89e05b5a96216f"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "042700",
+              "name": "한미반도체",
+              "dayPct": 1.727328809376938,
+              "cumPct": -3.2821305836002956,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.727328809376938,
+                  "cumPct": -3.2821305836002956
+                },
+                "0.5": {
+                  "dayPct": 0.863664404688469,
+                  "cumPct": -1.349465771520797
+                },
+                "0.3": {
+                  "dayPct": 0.5181986428130814,
+                  "cumPct": -0.7375952373919414
+                }
+              },
+              "asOf": "2026-12-14",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 27,
+              "trades": 25,
+              "restatedBy": "POSTMARKET_CMP-214"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -459,15 +657,15 @@
           {
             "ticker": "042700",
             "name": "한미반도체",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 162100,
             "close": 164900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-        "revision": "a5c554f0d3bab8df"
+        "revision": "5f130a3e5dfe0389"
       },
       "strategy": {
         "base": {
@@ -500,7 +698,61 @@
           "trades": 10,
           "restatedBy": "POSTMARKET_CMP-214"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-15T06:41:03.195183+00:00",
+          "revision": "a5c554f0d3bab8df",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "042700",
+                "name": "한미반도체",
+                "status": "provisional",
+                "open": 162100,
+                "close": 164900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-14T06:40:45.399200+00:00",
+            "revision": "a5c554f0d3bab8df"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "042700",
+              "name": "한미반도체",
+              "dayPct": 1.727328809376938,
+              "cumPct": 17.4383552636745,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.727328809376938,
+                  "cumPct": 17.4383552636745
+                },
+                "0.5": {
+                  "dayPct": 0.863664404688469,
+                  "cumPct": 8.483400964323318
+                },
+                "0.3": {
+                  "dayPct": 0.5181986428130814,
+                  "cumPct": 5.034129018026978
+                }
+              },
+              "asOf": "2026-12-14",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 12,
+              "trades": 10,
+              "restatedBy": "POSTMARKET_CMP-214"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -580,15 +832,15 @@
           {
             "ticker": "042700",
             "name": "한미반도체",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 162100,
             "close": 164900,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-        "revision": "c85386f9866e318e"
+        "revision": "e9f9c71716208c0b"
       },
       "strategy": {
         "base": {
@@ -621,8 +873,62 @@
           "trades": 11,
           "restatedBy": "POSTMARKET_CMP-214"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-15T06:41:03.195183+00:00",
+          "revision": "c85386f9866e318e",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "042700",
+                "name": "한미반도체",
+                "status": "provisional",
+                "open": 162100,
+                "close": 164900,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-14T06:40:45.399200+00:00",
+            "revision": "c85386f9866e318e"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "042700",
+              "name": "한미반도체",
+              "dayPct": 1.727328809376938,
+              "cumPct": 4.675667690190677,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 1.727328809376938,
+                  "cumPct": 4.675667690190677
+                },
+                "0.5": {
+                  "dayPct": 0.863664404688469,
+                  "cumPct": 2.5046284344395042
+                },
+                "0.3": {
+                  "dayPct": 0.5181986428130814,
+                  "cumPct": 1.5418224966816219
+                }
+              },
+              "asOf": "2026-12-14",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 12,
+              "trades": 11,
+              "restatedBy": "POSTMARKET_CMP-214"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-14T06:41:23.223Z"
+  "updatedAt": "2026-12-15T06:41:25.311Z"
 }
