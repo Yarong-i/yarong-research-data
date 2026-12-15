@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-14T23:32:02.393683+00:00",
+ "exportedAt": "2026-12-15T06:41:03.195183+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -12123,11 +12123,11 @@
        {
         "ticker": "042700",
         "name": "한미반도체",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 162100.0,
         "close": 164900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        },
        {
         "ticker": "047040",
@@ -12141,7 +12141,7 @@
        }
       ],
       "publishedAt": "2026-12-14T06:40:36.310748+00:00",
-      "revision": "a33eaaf237fdb0e2"
+      "revision": "d2c9ab57ff428b18"
      },
      "strategy": {
       "base": {
@@ -12265,15 +12265,15 @@
        {
         "ticker": "051600",
         "name": "한전KPS",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 35750.0,
         "close": 36850.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-      "revision": "a7879f5857f89ac6"
+      "revision": "d09d7e3f63170b42"
      },
      "strategy": {
       "base": {
@@ -12381,15 +12381,15 @@
        {
         "ticker": "042700",
         "name": "한미반도체",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 162100.0,
         "close": 164900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-      "revision": "1d89e05b5a96216f"
+      "revision": "edfdcbcb3ee97fa2"
      },
      "strategy": {
       "base": {
@@ -12495,15 +12495,15 @@
        {
         "ticker": "042700",
         "name": "한미반도체",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 162100.0,
         "close": 164900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-      "revision": "a5c554f0d3bab8df"
+      "revision": "5f130a3e5dfe0389"
      },
      "strategy": {
       "base": {
@@ -12616,15 +12616,15 @@
        {
         "ticker": "042700",
         "name": "한미반도체",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 162100.0,
         "close": 164900.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-14T06:40:45.399200+00:00",
-      "revision": "c85386f9866e318e"
+      "revision": "e9f9c71716208c0b"
      },
      "strategy": {
       "base": {
@@ -12736,8 +12736,30 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "336260",
+        "name": "두산퓨얼셀",
+        "status": "provisional",
+        "open": 28650.0,
+        "close": 28200.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       },
+       {
+        "ticker": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "status": "provisional",
+        "open": 419000.0,
+        "close": 411500.0,
+        "prevClose": 421000.0,
+        "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+        "closeStatus": "PROVISIONAL_UNCONFIRMED"
+       }
+      ],
+      "publishedAt": "2026-12-15T06:40:51.099361+00:00",
+      "revision": "2e05a80e83f557bc"
      }
     },
     {
@@ -12819,8 +12841,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "047040",
+        "name": "대우건설",
+        "status": "provisional",
+        "open": 11530.0,
+        "close": 11320.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "513c959ad2ba81ce"
      }
     },
     {
@@ -12898,8 +12931,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "336260",
+        "name": "두산퓨얼셀",
+        "status": "provisional",
+        "open": 28650.0,
+        "close": 28200.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "b5c8c0f1d235fb2a"
      }
     },
     {
@@ -12986,8 +13030,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "047040",
+        "name": "대우건설",
+        "status": "provisional",
+        "open": 11530.0,
+        "close": 11320.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "513c959ad2ba81ce"
      }
     },
     {
@@ -13094,9 +13149,7 @@
    "role": "operating",
    "tradingDays": 27,
    "trades": 22,
-   "includesProvisional": [
-    "2026-12-14"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -13129,9 +13182,7 @@
    "role": "comparison",
    "tradingDays": 27,
    "trades": 24,
-   "includesProvisional": [
-    "2026-12-14"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -13164,9 +13215,7 @@
    "role": "comparison",
    "tradingDays": 27,
    "trades": 25,
-   "includesProvisional": [
-    "2026-12-14"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -13199,9 +13248,7 @@
    "role": "comparison",
    "tradingDays": 12,
    "trades": 10,
-   "includesProvisional": [
-    "2026-12-14"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-214)"
@@ -13232,9 +13279,7 @@
    "role": "comparison",
    "tradingDays": 12,
    "trades": 11,
-   "includesProvisional": [
-    "2026-12-14"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-214)"
