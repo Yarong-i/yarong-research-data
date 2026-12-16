@@ -10,7 +10,8 @@
       "PREMARKET_CMP_FABLE-225",
       "PREMARKET_CMP_ASTRA62-226",
       "PREMARKET_CMP_OPUS-224",
-      "PREMARKET_CMP_ASTRA-223"
+      "PREMARKET_CMP_ASTRA-223",
+      "POSTMARKET_CMP-228"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-222"
+        "PREMARKET-222",
+        "POSTMARKET_CMP-228"
       ],
       "premarket": {
         "status": "published",
@@ -99,8 +101,72 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "028050",
+            "name": "삼성E&A",
+            "status": "provisional",
+            "open": 65400,
+            "close": 65000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "267260",
+            "name": "HD현대일렉트릭",
+            "status": "provisional",
+            "open": 493000,
+            "close": 529000,
+            "prevClose": 507000,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          },
+          {
+            "ticker": "010140",
+            "name": "삼성중공업",
+            "status": "provisional",
+            "open": 15210,
+            "close": 15260,
+            "prevClose": 15540,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-16T06:40:46.800715+00:00",
+        "revision": "312c206de5be83e8"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "028050",
+          "name": "삼성E&A",
+          "dayPct": -0.6116207951070374,
+          "cumPct": 15.88732613006123,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6116207951070374,
+              "cumPct": 15.88732613006123
+            },
+            "0.5": {
+              "dayPct": -0.3058103975535187,
+              "cumPct": 8.080584805880697
+            },
+            "0.3": {
+              "dayPct": -0.1834862385321112,
+              "cumPct": 4.874913385620916
+            }
+          },
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 29,
+          "trades": 24,
+          "restatedBy": "POSTMARKET_CMP-228"
+        }
       }
     },
     {
@@ -110,7 +176,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-224"
+        "PREMARKET_CMP_OPUS-224",
+        "POSTMARKET_CMP-228"
       ],
       "premarket": {
         "status": "published",
@@ -188,8 +255,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267260",
+            "name": "HD현대일렉트릭",
+            "status": "provisional",
+            "open": 493000,
+            "close": 529000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-16T06:40:59.181657+00:00",
+        "revision": "314975f7566563c6"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267260",
+          "name": "HD현대일렉트릭",
+          "dayPct": 7.302231237322521,
+          "cumPct": 16.812155707063248,
+          "exposures": {
+            "1.0": {
+              "dayPct": 7.302231237322521,
+              "cumPct": 16.812155707063248
+            },
+            "0.5": {
+              "dayPct": 3.6511156186612603,
+              "cumPct": 8.554142845374324
+            },
+            "0.3": {
+              "dayPct": 2.190669371196756,
+              "cumPct": 5.1603921638933015
+            }
+          },
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 29,
+          "trades": 26,
+          "restatedBy": "POSTMARKET_CMP-228"
+        }
       }
     },
     {
@@ -199,7 +310,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-223"
+        "PREMARKET_CMP_ASTRA-223",
+        "POSTMARKET_CMP-228"
       ],
       "premarket": {
         "status": "published",
@@ -271,8 +383,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267260",
+            "name": "HD현대일렉트릭",
+            "status": "provisional",
+            "open": 493000,
+            "close": 529000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-16T06:40:59.181657+00:00",
+        "revision": "fe3bf87bbc5d6625"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267260",
+          "name": "HD현대일렉트릭",
+          "dayPct": 7.302231237322521,
+          "cumPct": 2.1503727493791036,
+          "exposures": {
+            "1.0": {
+              "dayPct": 7.302231237322521,
+              "cumPct": 2.1503727493791036
+            },
+            "0.5": {
+              "dayPct": 3.6511156186612603,
+              "cumPct": 1.4493501348477489
+            },
+            "0.3": {
+              "dayPct": 2.190669371196756,
+              "cumPct": 0.9589408646528685
+            }
+          },
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 29,
+          "trades": 27,
+          "restatedBy": "POSTMARKET_CMP-228"
+        }
       }
     },
     {
@@ -282,7 +438,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-225"
+        "PREMARKET_CMP_FABLE-225",
+        "POSTMARKET_CMP-228"
       ],
       "premarket": {
         "status": "published",
@@ -365,8 +522,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267260",
+            "name": "HD현대일렉트릭",
+            "status": "provisional",
+            "open": 493000,
+            "close": 529000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-16T06:40:59.181657+00:00",
+        "revision": "d19ec6e919e8a967"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267260",
+          "name": "HD현대일렉트릭",
+          "dayPct": 7.302231237322521,
+          "cumPct": 23.718838070956405,
+          "exposures": {
+            "1.0": {
+              "dayPct": 7.302231237322521,
+              "cumPct": 23.718838070956405
+            },
+            "0.5": {
+              "dayPct": 3.6511156186612603,
+              "cumPct": 11.420261708126823
+            },
+            "0.3": {
+              "dayPct": 2.190669371196756,
+              "cumPct": 6.748599892540086
+            }
+          },
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 14,
+          "trades": 12,
+          "restatedBy": "POSTMARKET_CMP-228"
+        }
       }
     },
     {
@@ -376,7 +577,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-226"
+        "PREMARKET_CMP_ASTRA62-226",
+        "POSTMARKET_CMP-228"
       ],
       "premarket": {
         "status": "published",
@@ -440,10 +642,54 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267260",
+            "name": "HD현대일렉트릭",
+            "status": "provisional",
+            "open": 493000,
+            "close": 529000,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-16T06:40:59.181657+00:00",
+        "revision": "3b41f9a097cf9c95"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267260",
+          "name": "HD현대일렉트릭",
+          "dayPct": 7.302231237322521,
+          "cumPct": 12.826793832968653,
+          "exposures": {
+            "1.0": {
+              "dayPct": 7.302231237322521,
+              "cumPct": 12.826793832968653
+            },
+            "0.5": {
+              "dayPct": 3.6511156186612603,
+              "cumPct": 6.4872071776377105
+            },
+            "0.3": {
+              "dayPct": 2.190669371196756,
+              "cumPct": 3.9069151512084233
+            }
+          },
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 14,
+          "trades": 13,
+          "restatedBy": "POSTMARKET_CMP-228"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-15T23:32:22.747Z"
+  "updatedAt": "2026-12-16T06:41:23.509Z"
 }
