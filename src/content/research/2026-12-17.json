@@ -10,7 +10,8 @@
       "PREMARKET_CMP_ASTRA62-233",
       "PREMARKET_CMP_OPUS-231",
       "PREMARKET_CMP_ASTRA-230",
-      "PREMARKET_CMP_FABLE-232"
+      "PREMARKET_CMP_FABLE-232",
+      "POSTMARKET_CMP-235"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-229"
+        "PREMARKET-229",
+        "POSTMARKET_CMP-235"
       ],
       "premarket": {
         "status": "published",
@@ -89,8 +91,62 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267270",
+            "name": "HD건설기계",
+            "status": "provisional",
+            "open": 88200,
+            "close": 87600,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "329180",
+            "name": "HD현대중공업",
+            "status": "provisional",
+            "open": 268000,
+            "close": 259000,
+            "prevClose": 264000,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-17T06:40:54.174484+00:00",
+        "revision": "23d3f1079c778aa6"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "dayPct": -0.6802721088435382,
+          "cumPct": 15.098976972713896,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6802721088435382,
+              "cumPct": 15.098976972713896
+            },
+            "0.5": {
+              "dayPct": -0.3401360544217691,
+              "cumPct": 7.712963769126002
+            },
+            "0.3": {
+              "dayPct": -0.20408163265306145,
+              "cumPct": 4.660882950140044
+            }
+          },
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 30,
+          "trades": 25,
+          "restatedBy": "POSTMARKET_CMP-235"
+        }
       }
     },
     {
@@ -100,7 +156,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-231"
+        "PREMARKET_CMP_OPUS-231",
+        "POSTMARKET_CMP-235"
       ],
       "premarket": {
         "status": "published",
@@ -162,8 +219,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267270",
+            "name": "HD건설기계",
+            "status": "provisional",
+            "open": 88200,
+            "close": 87600,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-17T06:41:01.990289+00:00",
+        "revision": "c741ca2e36970b0b"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "dayPct": -0.6802721088435382,
+          "cumPct": 16.017515192049192,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6802721088435382,
+              "cumPct": 16.017515192049192
+            },
+            "0.5": {
+              "dayPct": -0.3401360544217691,
+              "cumPct": 8.184911066988686
+            },
+            "0.3": {
+              "dayPct": -0.20408163265306145,
+              "cumPct": 4.945779118660876
+            }
+          },
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 30,
+          "trades": 27,
+          "restatedBy": "POSTMARKET_CMP-235"
+        }
       }
     },
     {
@@ -173,7 +274,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-230"
+        "PREMARKET_CMP_ASTRA-230",
+        "POSTMARKET_CMP-235"
       ],
       "premarket": {
         "status": "published",
@@ -247,8 +349,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267270",
+            "name": "HD건설기계",
+            "status": "provisional",
+            "open": 88200,
+            "close": 87600,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-17T06:41:01.990289+00:00",
+        "revision": "108f31b774d5e922"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "dayPct": -0.6802721088435382,
+          "cumPct": 1.4554722544853682,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6802721088435382,
+              "cumPct": 1.4554722544853682
+            },
+            "0.5": {
+              "dayPct": -0.3401360544217691,
+              "cumPct": 1.104284318062554
+            },
+            "0.3": {
+              "dayPct": -0.20408163265306145,
+              "cumPct": 0.7529022098270666
+            }
+          },
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 30,
+          "trades": 28,
+          "restatedBy": "POSTMARKET_CMP-235"
+        }
       }
     },
     {
@@ -258,7 +404,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-232"
+        "PREMARKET_CMP_FABLE-232",
+        "POSTMARKET_CMP-235"
       ],
       "premarket": {
         "status": "published",
@@ -318,8 +465,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267270",
+            "name": "HD건설기계",
+            "status": "provisional",
+            "open": 88200,
+            "close": 87600,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-17T06:41:01.990289+00:00",
+        "revision": "4387aa3cfdf7cf10"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "dayPct": -0.6802721088435382,
+          "cumPct": 22.877213322174363,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6802721088435382,
+              "cumPct": 22.877213322174363
+            },
+            "0.5": {
+              "dayPct": -0.3401360544217691,
+              "cumPct": 11.041281226126376
+            },
+            "0.3": {
+              "dayPct": -0.20408163265306145,
+              "cumPct": 6.530745607045096
+            }
+          },
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 15,
+          "trades": 13,
+          "restatedBy": "POSTMARKET_CMP-235"
+        }
       }
     },
     {
@@ -329,7 +520,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-233"
+        "PREMARKET_CMP_ASTRA62-233",
+        "POSTMARKET_CMP-235"
       ],
       "premarket": {
         "status": "published",
@@ -384,10 +576,54 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "267270",
+            "name": "HD건설기계",
+            "status": "provisional",
+            "open": 88200,
+            "close": 87600,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-17T06:41:01.990289+00:00",
+        "revision": "0e5cee1feb1eed0f"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "267270",
+          "name": "HD건설기계",
+          "dayPct": -0.6802721088435382,
+          "cumPct": 12.059264623220557,
+          "exposures": {
+            "1.0": {
+              "dayPct": -0.6802721088435382,
+              "cumPct": 12.059264623220557
+            },
+            "0.5": {
+              "dayPct": -0.3401360544217691,
+              "cumPct": 6.125005792679761
+            },
+            "0.3": {
+              "dayPct": -0.20408163265306145,
+              "cumPct": 3.694860222328411
+            }
+          },
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 15,
+          "trades": 14,
+          "restatedBy": "POSTMARKET_CMP-235"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-16T23:32:23.396Z"
+  "updatedAt": "2026-12-17T06:41:19.670Z"
 }
