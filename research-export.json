@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-17T23:31:02.455198+00:00",
+ "exportedAt": "2026-12-18T06:41:02.720942+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -14047,11 +14047,11 @@
        {
         "ticker": "267270",
         "name": "HD건설기계",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 88200.0,
         "close": 87600.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        },
        {
         "ticker": "329180",
@@ -14065,7 +14065,7 @@
        }
       ],
       "publishedAt": "2026-12-17T06:40:54.174484+00:00",
-      "revision": "23d3f1079c778aa6"
+      "revision": "2b35c61dbd774993"
      },
      "strategy": {
       "base": {
@@ -14175,15 +14175,15 @@
        {
         "ticker": "267270",
         "name": "HD건설기계",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 88200.0,
         "close": 87600.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-17T06:41:01.990289+00:00",
-      "revision": "c741ca2e36970b0b"
+      "revision": "bb49be626c13ed04"
      },
      "strategy": {
       "base": {
@@ -14305,15 +14305,15 @@
        {
         "ticker": "267270",
         "name": "HD건설기계",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 88200.0,
         "close": 87600.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-17T06:41:01.990289+00:00",
-      "revision": "108f31b774d5e922"
+      "revision": "b224bf5b36b8f962"
      },
      "strategy": {
       "base": {
@@ -14421,15 +14421,15 @@
        {
         "ticker": "267270",
         "name": "HD건설기계",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 88200.0,
         "close": 87600.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-17T06:41:01.990289+00:00",
-      "revision": "4387aa3cfdf7cf10"
+      "revision": "126f7b15f8e17c0f"
      },
      "strategy": {
       "base": {
@@ -14532,15 +14532,15 @@
        {
         "ticker": "267270",
         "name": "HD건설기계",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 88200.0,
         "close": 87600.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-17T06:41:01.990289+00:00",
-      "revision": "0e5cee1feb1eed0f"
+      "revision": "6cca80de619e909f"
      },
      "strategy": {
       "base": {
@@ -14645,8 +14645,30 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "039490",
+        "name": "키움증권",
+        "status": "provisional",
+        "open": 235000.0,
+        "close": 236500.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       },
+       {
+        "ticker": "443060",
+        "name": "HD현대마린솔루션",
+        "status": "provisional",
+        "open": 195100.0,
+        "close": 195000.0,
+        "prevClose": 204500.0,
+        "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+        "closeStatus": "PROVISIONAL_UNCONFIRMED"
+       }
+      ],
+      "publishedAt": "2026-12-18T06:40:53.693215+00:00",
+      "revision": "fa3c6fe8fd13237b"
      }
     },
     {
@@ -14712,8 +14734,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "039490",
+        "name": "키움증권",
+        "status": "provisional",
+        "open": 235000.0,
+        "close": 236500.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "13430f7c79ab8adf"
      }
     },
     {
@@ -14782,8 +14815,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "039490",
+        "name": "키움증권",
+        "status": "provisional",
+        "open": 235000.0,
+        "close": 236500.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "13430f7c79ab8adf"
      }
     },
     {
@@ -14924,9 +14968,7 @@
    "role": "operating",
    "tradingDays": 30,
    "trades": 25,
-   "includesProvisional": [
-    "2026-12-17"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -14959,9 +15001,7 @@
    "role": "comparison",
    "tradingDays": 30,
    "trades": 27,
-   "includesProvisional": [
-    "2026-12-17"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -14994,9 +15034,7 @@
    "role": "comparison",
    "tradingDays": 30,
    "trades": 28,
-   "includesProvisional": [
-    "2026-12-17"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -15029,9 +15067,7 @@
    "role": "comparison",
    "tradingDays": 15,
    "trades": 13,
-   "includesProvisional": [
-    "2026-12-17"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-235)"
@@ -15062,9 +15098,7 @@
    "role": "comparison",
    "tradingDays": 15,
    "trades": 14,
-   "includesProvisional": [
-    "2026-12-17"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-235)"
