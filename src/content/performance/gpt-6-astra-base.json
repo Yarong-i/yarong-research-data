@@ -24,9 +24,7 @@
   "role": "comparison",
   "tradingDays": 30,
   "trades": 28,
-  "includesProvisional": [
-    "2026-12-17"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
