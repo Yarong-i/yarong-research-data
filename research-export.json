@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-21T06:42:02.255872+00:00",
+ "exportedAt": "2026-12-21T23:30:02.432815+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -15771,6 +15771,147 @@
        "trades": 16,
        "restatedBy": "POSTMARKET_CMP-249"
       }
+     }
+    }
+   ],
+   "corrections": []
+  },
+  {
+   "date": "2026-12-22",
+   "market": "open",
+   "models": [
+    {
+     "key": "sonnet",
+     "model": "claude-sonnet-5",
+     "label": "Claude Sonnet 5 (운영)",
+     "short": "Sonnet",
+     "role": "operating",
+     "runs": [
+      "PREMARKET-250"
+     ],
+     "premarket": {
+      "status": "published",
+      "picks": [
+       {
+        "order": 1,
+        "ticker": "012450",
+        "name": "한화에어로스페이스",
+        "reasons": [
+         "2026-12-22 접수된 기재정정 공시에서 폴란드 천무 다연장로켓 2차 실행계약 금액이 2,342,598,251,456원으로 증액(매출액대비 25.03%)되고 계약종료일이 2030-06-30으로 연장됨.",
+         "같은 날 1차 실행계약도 계약종료일이 2029-11-30으로 연장되는 정정이 이루어짐(계약금액 5,038,148,636,129원, 매출액대비 78.5%).",
+         "전일(12/21) 방위사업청과 30mm차륜형대공포 3차 양산 외 45항목 공급계약(861,169,700,000원, 매출액대비 3.23%)을 체결했다고 공시 및 보도되었고, 같은 날 정규장 종가는 직전 종가 대비 +11.48% 상승한 699,000원으로 마감함."
+        ],
+        "risks": [
+         "전일 이미 +11.48% 급등한 상태라 당일 추가 모멘텀이 제한적이고 차익실현 매물 출회 가능성이 있음.",
+         "보도에 따르면 한화에어로스페이스가 연초 최대 5000억원 규모 자금조달을 추진한다고 전해짐 - 조달 방식에 따라 지분 희석 우려가 있을 수 있음(해당 보도는 가격 자료 기준시각 이후 기사로, 전일 가격 변동의 원인은 아님).",
+         "정정 공시가 2건 추가로 나온 것은 기존에 이미 공시된 2022·2024년 계약의 금액·기간 조정으로, 완전히 새로운 수주가 아니라 행정적 정정 성격이 강함."
+        ],
+        "changeConditions": [
+         "당일 장중 추가 정정공시나 신규 방산 수주 공시가 나올 경우 재평가 필요.",
+         "보도된 자금조달(채권/주식) 계획이 구체적 공시로 확정될 경우 지분 희석 여부를 다시 확인할 필요."
+        ],
+        "score": 12,
+        "rank": 1,
+        "finalRank": 1
+       },
+       {
+        "order": 2,
+        "ticker": "006260",
+        "name": "LS",
+        "reasons": [
+         "보도에 따르면 오늘(12/22) 아침 수출입은행이 LS전선의 희토류 부품 국산화에 1500억원 규모 정책금융을 지원한다고 전해짐.",
+         "역시 오늘 아침 보도에 따르면 LS일렉트릭이 네이버클라우드와 공동으로 AI 데이터센터 냉각 최적화 기술검증을 완료해 실제 운영에 적용한다고 전해짐.",
+         "전일 LS전선이 미국 버지니아주에 희토류 영구자석·동 소재 생산단지 부지 확보를 완료했다는 보도가 다수 매체를 통해 전해졌고, 전일 정규장 종가는 직전 종가 대비 +2.03% 상승한 226,500원으로 마감함."
+        ],
+        "risks": [
+         "희토류 투자 및 수출입은행 지원 관련 보도는 모두 제목·요약만 확보되어 본문 세부 조건(투자 총규모, 지원 조건 등) 확인이 불가함.",
+         "전일 상승이 이미 희토류 투자 소식을 상당 부분 반영했을 가능성이 있어 당일 추가 뉴스가 모멘텀으로 추가 작용할지는 불확실함.",
+         "관련 뉴스는 자회사(LS전선, LS일렉트릭)에 관한 것으로, 지주회사인 LS 자체에 대한 직접적 재무·계약 영향은 공시로 확인되지 않음."
+        ],
+        "changeConditions": [
+         "수출입은행 지원의 구체적 금액·조건이 정식 공시로 확인될 경우 재평가.",
+         "LS전선 미국 투자 관련 정식 투자결정 공시가 나올 경우 영향 재확인 필요."
+        ],
+        "score": 6,
+        "rank": 2,
+        "finalRank": 2
+       }
+      ],
+      "excluded": [],
+      "publishedAt": "2026-12-21T23:29:40.256555+00:00",
+      "rankStatus": "모델 순위 확인"
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "opus",
+     "model": "claude-opus-5-5",
+     "label": "Claude Opus 5.5",
+     "short": "Opus",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra",
+     "model": "gpt-6-astra",
+     "label": "GPT-6 Astra",
+     "short": "Astra",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "fable",
+     "model": "claude-fable-5-2",
+     "label": "Claude Fable 5.2",
+     "short": "Fable",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra62",
+     "model": "gpt-6.2-astra",
+     "label": "GPT-6.2 Astra",
+     "short": "Astra 6.2",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
      }
     }
    ],
