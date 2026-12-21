@@ -10,7 +10,8 @@
       "PREMARKET_CMP_OPUS-244",
       "PREMARKET_CMP_ASTRA62-245",
       "PREMARKET_CMP_ASTRA-247",
-      "PREMARKET_CMP_FABLE-246"
+      "PREMARKET_CMP_FABLE-246",
+      "POSTMARKET_CMP-249"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -24,7 +25,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-243"
+        "PREMARKET-243",
+        "POSTMARKET_CMP-249"
       ],
       "premarket": {
         "status": "published",
@@ -101,8 +103,72 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81900,
+            "close": 84200,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "047040",
+            "name": "대우건설",
+            "status": "provisional",
+            "open": 11460,
+            "close": 11630,
+            "prevClose": 11340,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          },
+          {
+            "ticker": "028260",
+            "name": "삼성물산",
+            "status": "provisional",
+            "open": 300500,
+            "close": 316000,
+            "prevClose": 295500,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-21T06:41:35.909000+00:00",
+        "revision": "1b1aa87d47be2917"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": 2.8083028083027983,
+          "cumPct": 19.086610976060214,
+          "exposures": {
+            "1.0": {
+              "dayPct": 2.8083028083027983,
+              "cumPct": 19.086610976060214
+            },
+            "0.5": {
+              "dayPct": 1.4041514041513992,
+              "cumPct": 9.5740086182869
+            },
+            "0.3": {
+              "dayPct": 0.8424908424908395,
+              "cumPct": 5.744744234822896
+            }
+          },
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 32,
+          "trades": 27,
+          "restatedBy": "POSTMARKET_CMP-249"
+        }
       }
     },
     {
@@ -112,7 +178,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-244"
+        "PREMARKET_CMP_OPUS-244",
+        "POSTMARKET_CMP-249"
       ],
       "premarket": {
         "status": "published",
@@ -187,8 +254,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "047040",
+            "name": "대우건설",
+            "status": "provisional",
+            "open": 11460,
+            "close": 11630,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-21T06:41:48.805522+00:00",
+        "revision": "da0c82c8f29aa599"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "047040",
+          "name": "대우건설",
+          "dayPct": 1.4834205933682343,
+          "cumPct": 18.490065518605082,
+          "exposures": {
+            "1.0": {
+              "dayPct": 1.4834205933682343,
+              "cumPct": 18.490065518605082
+            },
+            "0.5": {
+              "dayPct": 0.7417102966841171,
+              "cumPct": 9.335161595102882
+            },
+            "0.3": {
+              "dayPct": 0.4450261780104703,
+              "cumPct": 5.614669635642366
+            }
+          },
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 32,
+          "trades": 29,
+          "restatedBy": "POSTMARKET_CMP-249"
+        }
       }
     },
     {
@@ -198,7 +309,8 @@
       "short": "Astra",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA-247"
+        "PREMARKET_CMP_ASTRA-247",
+        "POSTMARKET_CMP-249"
       ],
       "premarket": {
         "status": "published",
@@ -269,8 +381,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "047040",
+            "name": "대우건설",
+            "status": "provisional",
+            "open": 11460,
+            "close": 11630,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-21T06:41:48.805522+00:00",
+        "revision": "33b574e861837388"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "047040",
+          "name": "대우건설",
+          "dayPct": 1.4834205933682343,
+          "cumPct": 3.617678199324481,
+          "exposures": {
+            "1.0": {
+              "dayPct": 1.4834205933682343,
+              "cumPct": 3.617678199324481
+            },
+            "0.5": {
+              "dayPct": 0.7417102966841171,
+              "cumPct": 2.179251753765743
+            },
+            "0.3": {
+              "dayPct": 0.4450261780104703,
+              "cumPct": 1.3950686829571124
+            }
+          },
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 32,
+          "trades": 30,
+          "restatedBy": "POSTMARKET_CMP-249"
+        }
       }
     },
     {
@@ -280,7 +436,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-246"
+        "PREMARKET_CMP_FABLE-246",
+        "POSTMARKET_CMP-249"
       ],
       "premarket": {
         "status": "published",
@@ -340,8 +497,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "000720",
+            "name": "현대건설",
+            "status": "provisional",
+            "open": 81900,
+            "close": 84200,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-21T06:41:48.805522+00:00",
+        "revision": "cc9793d60ea09af5"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": 2.8083028083027983,
+          "cumPct": 23.577731308917784,
+          "exposures": {
+            "1.0": {
+              "dayPct": 2.8083028083027983,
+              "cumPct": 23.577731308917784
+            },
+            "0.5": {
+              "dayPct": 1.4041514041513992,
+              "cumPct": 11.374774426191546
+            },
+            "0.3": {
+              "dayPct": 0.8424908424908395,
+              "cumPct": 6.726621449659276
+            }
+          },
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 17,
+          "trades": 15,
+          "restatedBy": "POSTMARKET_CMP-249"
+        }
       }
     },
     {
@@ -351,7 +552,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-245"
+        "PREMARKET_CMP_ASTRA62-245",
+        "POSTMARKET_CMP-249"
       ],
       "premarket": {
         "status": "published",
@@ -416,10 +618,54 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "047040",
+            "name": "대우건설",
+            "status": "provisional",
+            "open": 11460,
+            "close": 11630,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-21T06:41:48.805522+00:00",
+        "revision": "9dd1612de3e94271"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "047040",
+          "name": "대우건설",
+          "dayPct": 1.4834205933682343,
+          "cumPct": 14.524315359640205,
+          "exposures": {
+            "1.0": {
+              "dayPct": 1.4834205933682343,
+              "cumPct": 14.524315359640205
+            },
+            "0.5": {
+              "dayPct": 0.7417102966841171,
+              "cumPct": 7.289482873487718
+            },
+            "0.3": {
+              "dayPct": 0.4450261780104703,
+              "cumPct": 4.376895840383277
+            }
+          },
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 17,
+          "trades": 16,
+          "restatedBy": "POSTMARKET_CMP-249"
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-20T23:32:24.244Z"
+  "updatedAt": "2026-12-21T06:42:31.820Z"
 }
