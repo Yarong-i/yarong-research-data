@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-22T06:41:03.405075+00:00",
+ "exportedAt": "2026-12-22T23:32:02.195133+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -16314,6 +16314,140 @@
        "trades": 17,
        "restatedBy": "POSTMARKET_CMP-256"
       }
+     }
+    }
+   ],
+   "corrections": []
+  },
+  {
+   "date": "2026-12-23",
+   "market": "open",
+   "models": [
+    {
+     "key": "sonnet",
+     "model": "claude-sonnet-5",
+     "label": "Claude Sonnet 5 (운영)",
+     "short": "Sonnet",
+     "role": "operating",
+     "runs": [
+      "PREMARKET-257"
+     ],
+     "premarket": {
+      "status": "published",
+      "picks": [
+       {
+        "order": 1,
+        "ticker": "012450",
+        "name": "한화에어로스페이스",
+        "reasons": [
+         "2026-12-22 접수된 두 건의 [기재정정]단일판매ㆍ공급계약체결 공시를 통해 폴란드 천무 다연장로켓 수출 1·2차 실행계약 금액이 각각 50,381억원(매출액대비 78.5%), 23,425억원(매출액대비 25.03%)으로 상향 정정되었음을 원문으로 확인함.",
+         "보도에 따르면 2026-12-22 방위사업청과 8,612억원 규모 '천호' 30mm 차륜형 대공포 3차 양산 계약이 체결된 것으로 전해졌으며, 이는 같은 날 공시(접수번호 20261221800290, 2026-12-21 원공시)의 후속 정정 대상과 연결됨.",
+         "해당 세션(2026-12-22) 종가는 직전 종가 대비 +3.86% 상승해, 공시된 수주 내용이 당일 가격에 긍정적으로 반영된 것으로 보임."
+        ],
+        "risks": [
+         "공시 내용은 완전히 새로운 수주가 아니라 기존 폴란드 천무 계약의 금액·기간 정정이 핵심이며, 상승폭 일부는 전일 이미 가격에 반영되었을 가능성이 있음.",
+         "보도에 따르면 한국항공우주가 6%대, 한화에어로스페이스가 3%대 오르며 방산주 전반이 강세를 보였다고 전해지나, 이 보도는 가격자료 기준시각 이후에 나와 그 가격 변동의 원인으로 볼 수 없음.",
+         "미 하원의 대중 반도체 수출통제 법안 가결 등 지정학적 긴장 고조 보도가 있으나, 이것이 방산주 수급에 실제 미치는 영향은 확인되지 않음."
+        ],
+        "changeConditions": [
+         "정정공시 외에 추가적인 신규 대형 수주 확정 공시가 나올 경우 긍정적 모멘텀이 강화될 수 있음.",
+         "미중 반도체 수출통제 관련 지정학적 긴장이 완화되거나 관련 법안 서명이 불확실해질 경우 방산 테마 전반의 관심이 약화될 수 있음."
+        ],
+        "score": 9,
+        "rank": 1,
+        "finalRank": 1
+       }
+      ],
+      "excluded": [
+       {
+        "ticker": "081660",
+        "name": "미스토홀딩스",
+        "reason": "확인된 추천 이유가 이 종목의 새 공시·뉴스(수집 구간 내)를 인용하지 않음",
+        "rank": 2,
+        "score": 7
+       },
+       {
+        "ticker": "336260",
+        "name": "두산퓨얼셀",
+        "reason": "확인된 추천 이유가 이 종목의 새 공시·뉴스(수집 구간 내)를 인용하지 않음",
+        "rank": 3,
+        "score": 9
+       }
+      ],
+      "publishedAt": "2026-12-22T23:31:14.492955+00:00",
+      "rankStatus": "모델 순위 확인"
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "opus",
+     "model": "claude-opus-5-5",
+     "label": "Claude Opus 5.5",
+     "short": "Opus",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra",
+     "model": "gpt-6-astra",
+     "label": "GPT-6 Astra",
+     "short": "Astra",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "fable",
+     "model": "claude-fable-5-2",
+     "label": "Claude Fable 5.2",
+     "short": "Fable",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
+     }
+    },
+    {
+     "key": "astra62",
+     "model": "gpt-6.2-astra",
+     "label": "GPT-6.2 Astra",
+     "short": "Astra 6.2",
+     "role": "comparison",
+     "runs": [],
+     "premarket": {
+      "status": "pending",
+      "picks": [],
+      "excluded": []
+     },
+     "postmarket": {
+      "status": "pending",
+      "results": []
      }
     }
    ],
