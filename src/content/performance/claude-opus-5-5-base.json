@@ -3,33 +3,33 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "base",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "startDate": "2026-11-06",
-  "cumulativePct": 18.490065518605082,
-  "dayPct": 1.4834205933682343,
+  "cumulativePct": 22.891125095010413,
+  "dayPct": 3.7142857142857144,
   "exposures": {
     "1.0": {
-      "cumulativePct": 18.490065518605082,
-      "dayPct": 1.4834205933682343
+      "cumulativePct": 22.891125095010413,
+      "dayPct": 3.7142857142857144
     },
     "0.5": {
-      "cumulativePct": 9.335161595102882,
-      "dayPct": 0.7417102966841171
+      "cumulativePct": 11.365671739011951,
+      "dayPct": 1.8571428571428572
     },
     "0.3": {
-      "cumulativePct": 5.614669635642366,
-      "dayPct": 0.4450261780104703
+      "cumulativePct": 6.791518811582353,
+      "dayPct": 1.1142857142857143
     }
   },
   "role": "comparison",
-  "tradingDays": 32,
-  "trades": 29,
+  "tradingDays": 33,
+  "trades": 30,
   "includesProvisional": [
-    "2026-12-21"
+    "2026-12-22"
   ],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-249)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-256)"
 }
