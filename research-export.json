@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-23T06:42:02.206630+00:00",
+ "exportedAt": "2026-12-23T14:45:26.717710+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -1165,7 +1165,32 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 5.144661663947802,
+        "cumPct": 5.144661663947803
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "251270",
+       "name": "넷마블",
+       "dayPct": 1.0204081632652962,
+       "cumPct": 1.0204081632652962,
+       "net": {
+        "dayPct": 0.7910285714285765,
+        "cumPct": 0.791028571428587
+       },
+       "open": 34300.0,
+       "close": 34650.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-06",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 1,
+       "trades": 1
       }
      }
     },
@@ -1293,7 +1318,32 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 5.144661663947802,
+        "cumPct": 5.144661663947803
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "282330",
+       "name": "BGF리테일",
+       "dayPct": -3.7583892617449655,
+       "cumPct": -3.7583892617449655,
+       "net": {
+        "dayPct": -3.9775613422818865,
+        "cumPct": -3.977561342281888
+       },
+       "open": 149000.0,
+       "close": 143400.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-06",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 1,
+       "trades": 1
       }
      }
     },
@@ -1419,7 +1469,32 @@
        "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 5.144661663947802,
+        "cumPct": 5.144661663947803
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "282330",
+       "name": "BGF리테일",
+       "dayPct": -3.7583892617449655,
+       "cumPct": -3.7583892617449655,
+       "net": {
+        "dayPct": -3.9775613422818865,
+        "cumPct": -3.977561342281888
+       },
+       "open": 149000.0,
+       "close": 143400.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-06",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 1,
+       "trades": 1
       }
      }
     }
@@ -1583,7 +1658,32 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.6783281437125714,
+        "cumPct": 3.379989215630408
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "112610",
+       "name": "씨에스윈드",
+       "dayPct": 0.3092783505154628,
+       "cumPct": 1.3328424153166374,
+       "net": {
+        "dayPct": 0.08141773195876367,
+        "cumPct": 0.8730903409093438
+       },
+       "open": 48500.0,
+       "close": 48650.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 2,
+       "trades": 2
       }
      }
     },
@@ -1692,7 +1792,32 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.6783281437125714,
+        "cumPct": 3.379989215630408
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "082740",
+       "name": "한화엔진",
+       "dayPct": 4.651162790697683,
+       "cumPct": 0.7179647260808553,
+       "net": {
+        "dayPct": 4.414027906976747,
+        "cumPct": 0.26089589702940064
+       },
+       "open": 23650.0,
+       "close": 24750.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 2,
+       "trades": 2
       }
      }
     },
@@ -1819,7 +1944,32 @@
        "final": true,
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.6783281437125714,
+        "cumPct": 3.379989215630408
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "082740",
+       "name": "한화엔진",
+       "dayPct": 4.651162790697683,
+       "cumPct": 0.7179647260808553,
+       "net": {
+        "dayPct": 4.414027906976747,
+        "cumPct": 0.26089589702940064
+       },
+       "open": 23650.0,
+       "close": 24750.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 2,
+       "trades": 2
       }
      }
     }
@@ -1954,7 +2104,32 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.973614678899074,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "285130",
+       "name": "SK케미칼",
+       "dayPct": -3.6830357142857095,
+       "cumPct": -2.3992823611403313,
+       "net": {
+        "dayPct": -3.902368750000002,
+        "cumPct": -3.063349613713573
+       },
+       "open": 44800.0,
+       "close": 43150.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 3,
+       "trades": 3
       }
      }
     },
@@ -2083,7 +2258,32 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.973614678899074,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "285130",
+       "name": "SK케미칼",
+       "dayPct": -3.6830357142857095,
+       "cumPct": -2.9915138854823886,
+       "net": {
+        "dayPct": -3.902368750000002,
+        "cumPct": -3.6516539729263164
+       },
+       "open": 44800.0,
+       "close": 43150.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 3,
+       "trades": 3
       }
      }
     },
@@ -2209,7 +2409,32 @@
        "closeStatus": "KRX_CONFIRMED",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.973614678899074,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "009540",
+       "name": "HD한국조선해양",
+       "dayPct": 1.6597510373443924,
+       "cumPct": 2.389632190414148,
+       "net": {
+        "dayPct": 1.4290058091286346,
+        "cumPct": 1.6936299236823604
+       },
+       "open": 241000.0,
+       "close": 245000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 3,
+       "trades": 3
       }
      }
     }
@@ -2274,7 +2499,27 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "KRX 코스피200 명단이 오래됨: 기준일 2026-10-27, 15일 경과 (한도 14일)",
+       "dayPct": 0.0,
+       "cumPct": -2.3992823611403313,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.063349613713573
+       },
+       "asOf": "2026-11-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 4,
+       "trades": 3
       }
      }
     },
@@ -2326,7 +2571,27 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": -2.9915138854823886,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.6516539729263164
+       },
+       "asOf": "2026-11-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 4,
+       "trades": 3
       }
      }
     },
@@ -2378,7 +2643,27 @@
        "final": true,
        "tradingDays": 4,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 0.3058666812701505
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": 2.389632190414148,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 1.6936299236823604
+       },
+       "asOf": "2026-11-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 4,
+       "trades": 3
       }
      }
     }
@@ -2477,7 +2762,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.0451213114754059,
+        "cumPct": -0.7424513080759088
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": -2.3992823611403313,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.063349613713573
+       },
+       "asOf": "2026-11-12",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 5,
+       "trades": 3
       }
      }
     },
@@ -2588,7 +2893,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.0451213114754059,
+        "cumPct": -0.7424513080759088
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "192080",
+       "name": "더블유게임즈",
+       "dayPct": -1.5306122448979553,
+       "cumPct": -4.4763376525413285,
+       "net": {
+        "dayPct": -1.754542857142852,
+        "cumPct": -5.342126996119612
+       },
+       "open": 58800.0,
+       "close": 57900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-12",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 5,
+       "trades": 4
       }
      }
     },
@@ -2714,7 +3044,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.0451213114754059,
+        "cumPct": -0.7424513080759088
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "192080",
+       "name": "더블유게임즈",
+       "dayPct": -1.5306122448979553,
+       "cumPct": 0.8224439426016916,
+       "net": {
+        "dayPct": -1.754542857142852,
+        "cumPct": -0.09062839631288622
+       },
+       "open": 58800.0,
+       "close": 57900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-12",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 5,
+       "trades": 4
       }
      }
     }
@@ -2823,7 +3178,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.9103440963855318,
+        "cumPct": -2.6386120297290705
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -2.3992823611403313,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.063349613713573
+       },
+       "asOf": "2026-11-13",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 6,
+       "trades": 3
       }
      }
     },
@@ -2954,7 +3329,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.9276051546391697,
+        "cumPct": -3.648320419949158
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006800",
+       "name": "미래에셋증권",
+       "dayPct": -3.828828828828834,
+       "cumPct": -8.133775174853941,
+       "net": {
+        "dayPct": -4.047850450450455,
+        "cumPct": -9.173736134894007
+       },
+       "open": 22200.0,
+       "close": 21350.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-13",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 6,
+       "trades": 5
       }
      }
     },
@@ -3080,7 +3480,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.9276051546391697,
+        "cumPct": -3.648320419949158
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "192080",
+       "name": "더블유게임즈",
+       "dayPct": 5.429071803852881,
+       "cumPct": 6.296166818644866,
+       "net": {
+        "dayPct": 5.1902753064798715,
+        "cumPct": 5.094943046892486
+       },
+       "open": 57100.0,
+       "close": 60200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-13",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 6,
+       "trades": 5
       }
      }
     }
@@ -3238,7 +3663,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 5.053974373259068,
+        "cumPct": 2.282007567737754
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "375500",
+       "name": "DL이앤씨",
+       "dayPct": -4.074074074074074,
+       "cumPct": -6.375607894575353,
+       "net": {
+        "dayPct": -4.29257185185185,
+        "cumPct": -7.224424982323341
+       },
+       "open": 54000.0,
+       "close": 51800.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 7,
+       "trades": 4
       }
      }
     },
@@ -3346,7 +3796,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.8903066666666615,
+        "cumPct": -5.469662642496164
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "375500",
+       "name": "DL이앤씨",
+       "dayPct": -4.074074074074074,
+       "cumPct": -11.87647322328582,
+       "net": {
+        "dayPct": -4.29257185185185,
+        "cumPct": -13.072518771656227
+       },
+       "open": 54000.0,
+       "close": 51800.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 7,
+       "trades": 6
       }
      }
     },
@@ -3446,7 +3921,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -4.29257185185185,
+        "cumPct": -7.7842854963888986
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": 6.296166818644866,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 5.094943046892486
+       },
+       "asOf": "2026-11-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 7,
+       "trades": 5
       }
      }
     }
@@ -3554,7 +4049,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -4.519088172043,
+        "cumPct": -2.3402065383840043
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -6.375607894575353,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.224424982323341
+       },
+       "asOf": "2026-11-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 8,
+       "trades": 4
       }
      }
     },
@@ -3664,7 +4179,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.5724875209848856,
+        "cumPct": -7.901443774562866
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006400",
+       "name": "삼성SDI",
+       "dayPct": -4.3010752688172005,
+       "cumPct": -15.666732439488573,
+       "net": {
+        "dayPct": -4.519088172043,
+        "cumPct": -17.0008482941012
+       },
+       "open": 465000.0,
+       "close": 445000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 8,
+       "trades": 7
       }
      }
     },
@@ -3791,7 +4331,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.5724875209848856,
+        "cumPct": -10.156523244381344
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": -2.0807833537331732,
+       "cumPct": 4.084373873826053,
+       "net": {
+        "dayPct": -2.3035388004895987,
+        "cumPct": 2.6740402564548793
+       },
+       "open": 16340.0,
+       "close": 16000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 8,
+       "trades": 6
       }
      }
     }
@@ -3851,7 +4416,27 @@
        "final": true,
        "tradingDays": 9,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -2.3402065383840043
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "추천 없음",
+       "dayPct": 0.0,
+       "cumPct": -6.375607894575353,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.224424982323341
+       },
+       "asOf": "2026-11-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 9,
+       "trades": 4
       }
      }
     },
@@ -3905,7 +4490,27 @@
        "final": true,
        "tradingDays": 9,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.901443774562866
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "추천 없음",
+       "dayPct": 0.0,
+       "cumPct": -15.666732439488573,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -17.0008482941012
+       },
+       "asOf": "2026-11-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 9,
+       "trades": 7
       }
      }
     },
@@ -3992,7 +4597,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 9,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.8220518628912062,
+        "cumPct": -10.895083218737135
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": 4.084373873826053,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 2.6740402564548793
+       },
+       "asOf": "2026-11-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 9,
+       "trades": 6
       }
      }
     }
@@ -4098,7 +4723,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.3701736363636385,
+        "cumPct": 4.8574898126511945
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -6.375607894575353,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.224424982323341
+       },
+       "asOf": "2026-11-19",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 10,
+       "trades": 4
       }
      }
     },
@@ -4197,7 +4842,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.3701736363636385,
+        "cumPct": -1.1136202641641613
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -15.666732439488573,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -17.0008482941012
+       },
+       "asOf": "2026-11-19",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 10,
+       "trades": 7
       }
      }
     },
@@ -4307,7 +4972,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.9702367999999939,
+        "cumPct": -10.030554525515956
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "352820",
+       "name": "하이브",
+       "dayPct": 7.613636363636367,
+       "cumPct": 12.008979611946913,
+       "net": {
+        "dayPct": 7.3701736363636385,
+        "cumPct": 10.241295302825492
+       },
+       "open": 176000.0,
+       "close": 189400.0,
+       "priceBasis": "10:00 분봉 시가(시가 단일가 포함) → 16:30 종가 단일가 분봉(KIS 원본 시각 163000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-19",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 10,
+       "trades": 7
       }
      }
     }
@@ -4465,7 +5155,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.2271999999999964,
+        "cumPct": 4.619253595796846
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "042660",
+       "name": "한화오션",
+       "dayPct": -2.4333719582850466,
+       "cumPct": -8.6538375981836,
+       "net": {
+        "dayPct": -2.655374275782159,
+        "cumPct": -9.687963735551708
+       },
+       "open": 43150.0,
+       "close": 42100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-20",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 11,
+       "trades": 5
       }
      }
     },
@@ -4597,7 +5312,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.2271999999999964,
+        "cumPct": -1.3382901189239793
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "042660",
+       "name": "한화오션",
+       "dayPct": -2.4333719582850466,
+       "cumPct": -17.718874523811557,
+       "net": {
+        "dayPct": -2.655374275782159,
+        "cumPct": -19.204786417617047
+       },
+       "open": 43150.0,
+       "close": 42100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-20",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 11,
+       "trades": 8
       }
      }
     },
@@ -4712,7 +5452,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 11,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.655374275782159,
+        "cumPct": -12.419580036709267
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "066570",
+       "name": "LG전자",
+       "dayPct": 0.15337423312884457,
+       "cumPct": 12.180772525462192,
+       "net": {
+        "dayPct": -0.07415337423312598,
+        "cumPct": 10.159547662560154
+       },
+       "open": 130400.0,
+       "close": 130600.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-20",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 11,
+       "trades": 8
       }
      }
     }
@@ -4869,7 +5634,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.781911303273613,
+        "cumPct": 3.8012238265308307
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000660",
+       "name": "SK하이닉스",
+       "dayPct": 0.5560704355885182,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": 0.32768266913809047,
+        "cumPct": -9.392026844567402
+       },
+       "open": 1079000.0,
+       "close": 1085000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 12,
+       "trades": 6
       }
      }
     },
@@ -4979,7 +5769,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.6971603960395947,
+        "cumPct": -3.9993546838918537
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000660",
+       "name": "SK하이닉스",
+       "dayPct": 0.5560704355885182,
+       "cumPct": -17.261333510968978,
+       "net": {
+        "dayPct": 0.32768266913809047,
+        "cumPct": -18.940034505214463
+       },
+       "open": 1079000.0,
+       "close": 1085000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 12,
+       "trades": 9
       }
      }
     },
@@ -5087,7 +5902,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.6971603960395947,
+        "cumPct": -14.781764438644307
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006260",
+       "name": "LS",
+       "dayPct": -0.5558987029030238,
+       "cumPct": 11.557161066086552,
+       "net": {
+        "dayPct": -0.781911303273613,
+        "cumPct": 9.298197707751509
+       },
+       "open": 161900.0,
+       "close": 161000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 12,
+       "trades": 9
       }
      }
     }
@@ -5190,7 +6030,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 6.163062068965508,
+        "cumPct": 10.19855767930573
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.392026844567402
+       },
+       "asOf": "2026-11-24",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 13,
+       "trades": 6
       }
      }
     },
@@ -5306,7 +6166,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 4.961692800000001,
+        "cumPct": 0.7639024227110269
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "042660",
+       "name": "한화오션",
+       "dayPct": 6.403940886699511,
+       "cumPct": -11.962798218567972,
+       "net": {
+        "dayPct": 6.163062068965508,
+        "cumPct": -13.944258518688812
+       },
+       "open": 40600.0,
+       "close": 43200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-24",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 13,
+       "trades": 10
       }
      }
     },
@@ -5434,7 +6319,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.639767597765368,
+        "cumPct": -12.532201068908277
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "042660",
+       "name": "한화오션",
+       "dayPct": 6.403940886699511,
+       "cumPct": 18.701215715638895,
+       "net": {
+        "dayPct": 6.163062068965508,
+        "cumPct": 16.03431347274087
+       },
+       "open": 40600.0,
+       "close": 43200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-24",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 13,
+       "trades": 10
       }
      }
     }
@@ -5517,7 +6427,27 @@
        "final": true,
        "tradingDays": 14,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 10.19855767930573
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 종목 모두 근거 점검 미통과",
+       "dayPct": 0.0,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.392026844567402
+       },
+       "asOf": "2026-11-25",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 14,
+       "trades": 6
       }
      }
     },
@@ -5647,7 +6577,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4375387634936203,
+        "cumPct": 2.212422579646378
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "030000",
+       "name": "제일기획",
+       "dayPct": 1.8392012611665898,
+       "cumPct": -10.343616893108099,
+       "net": {
+        "dayPct": 1.6080727272727315,
+        "cumPct": -12.560419609675522
+       },
+       "open": 19030.0,
+       "close": 19380.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-25",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 14,
+       "trades": 11
       }
      }
     },
@@ -5774,7 +6729,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4375387634936203,
+        "cumPct": -11.27481755369918
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "030000",
+       "name": "제일기획",
+       "dayPct": 1.8392012611665898,
+       "cumPct": 20.88436997210099,
+       "net": {
+        "dayPct": 1.6080727272727315,
+        "cumPct": 17.90022962197415
+       },
+       "open": 19030.0,
+       "close": 19380.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-25",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 14,
+       "trades": 11
       }
      }
     }
@@ -5902,7 +6882,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.15610243277849328,
+        "cumPct": 10.370580308729949
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 0.0,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": -0.22720000000000296,
+        "cumPct": -9.59788815957655
+       },
+       "open": 67000.0,
+       "close": 67000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-26",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 15,
+       "trades": 7
       }
      }
     },
@@ -6012,7 +7017,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.15610243277849328,
+        "cumPct": 2.3719786578950464
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 0.0,
+       "cumPct": -10.343616893108099,
+       "net": {
+        "dayPct": -0.22720000000000296,
+        "cumPct": -12.759082336322347
+       },
+       "open": 67000.0,
+       "close": 67000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-26",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 15,
+       "trades": 12
       }
      }
     },
@@ -6139,7 +7169,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.15610243277849328,
+        "cumPct": -11.136315385413342
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 0.0,
+       "cumPct": 20.88436997210099,
+       "net": {
+        "dayPct": -0.22720000000000296,
+        "cumPct": 17.63236030027302
+       },
+       "open": 67000.0,
+       "close": 67000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-26",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 15,
+       "trades": 12
       }
      }
     }
@@ -6198,7 +7253,27 @@
        "final": true,
        "tradingDays": 16,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 10.370580308729949
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "제한 시간 300초를 넘겼습니다 - 형식 검사 실패로 답변을 1번 다시 만들었습니다 - picks[0].risks[0].evidence_ids 항목 부족 (0 < 1)",
+       "dayPct": 0.0,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.59788815957655
+       },
+       "asOf": "2026-11-27",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 16,
+       "trades": 7
       }
      }
     },
@@ -6314,7 +7389,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -7.199852173913037,
+        "cumPct": -4.998652472983201
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "002380",
+       "name": "KCC",
+       "dayPct": 4.626865671641789,
+       "cumPct": -6.195336480699664,
+       "net": {
+        "dayPct": 4.389782686567163,
+        "cumPct": -8.929395637119919
+       },
+       "open": 335000.0,
+       "close": 350500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-27",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 16,
+       "trades": 13
       }
      }
     },
@@ -6429,7 +7529,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -7.199852173913037,
+        "cumPct": -17.534369313955878
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "002380",
+       "name": "KCC",
+       "dayPct": 4.626865671641789,
+       "cumPct": 26.477527388720578,
+       "net": {
+        "dayPct": 4.389782686567163,
+        "cumPct": 22.7961652865347
+       },
+       "open": 335000.0,
+       "close": 350500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-27",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 16,
+       "trades": 13
       }
      }
     },
@@ -6566,7 +7691,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 6.9848502369668175,
+        "cumPct": 6.984850236966822
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "278470",
+       "name": "에이피알",
+       "dayPct": -6.987577639751552,
+       "cumPct": -6.987577639751552,
+       "net": {
+        "dayPct": -7.199852173913037,
+        "cumPct": -7.199852173913035
+       },
+       "open": 322000.0,
+       "close": 299500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-27",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 1,
+       "trades": 1
       }
      }
     },
@@ -6676,7 +7826,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 1,
        "trades": 1,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -7.199852173913037,
+        "cumPct": -7.199852173913035
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "002380",
+       "name": "KCC",
+       "dayPct": 4.626865671641789,
+       "cumPct": 4.626865671641789,
+       "net": {
+        "dayPct": 4.389782686567163,
+        "cumPct": 4.389782686567156
+       },
+       "open": 335000.0,
+       "close": 350500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-27",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 1,
+       "trades": 1
       }
      }
     }
@@ -6778,7 +7953,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.8766318584070805,
+        "cumPct": 11.338123978025049
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -8.145888595022422,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.59788815957655
+       },
+       "asOf": "2026-11-30",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 17,
+       "trades": 7
       }
      }
     },
@@ -6881,7 +8076,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.897153802816924,
+        "cumPct": -4.1463442709172575
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -6.195336480699664,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -8.929395637119919
+       },
+       "asOf": "2026-11-30",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 17,
+       "trades": 13
       }
      }
     },
@@ -6995,7 +8210,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.4964982630273043,
+        "cumPct": -15.475616276284265
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "035720",
+       "name": "카카오",
+       "dayPct": 0.31847133757962887,
+       "cumPct": 26.88032206193307,
+       "net": {
+        "dayPct": 0.0905910828025565,
+        "cumPct": 22.90740766230779
+       },
+       "open": 31400.0,
+       "close": 31500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-30",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 17,
+       "trades": 14
       }
      }
     },
@@ -7128,7 +8368,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.6082605464480912,
+        "cumPct": 9.775293876374214
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "018260",
+       "name": "삼성에스디에스",
+       "dayPct": 2.7295285359801413,
+       "cumPct": -4.448777029422201,
+       "net": {
+        "dayPct": 2.4964982630273043,
+        "cumPct": -4.883098095347993
+       },
+       "open": 201500.0,
+       "close": 207000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-30",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 2,
+       "trades": 2
       }
      }
     },
@@ -7240,7 +8505,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 2,
        "trades": 2,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.897153802816924,
+        "cumPct": -6.367292118671575
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "375500",
+       "name": "DL이앤씨",
+       "dayPct": 1.106194690265494,
+       "cumPct": 5.784242504292703,
+       "net": {
+        "dayPct": 0.8766318584070805,
+        "cumPct": 5.304896778519508
+       },
+       "open": 45200.0,
+       "close": 45700.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-11-30",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 2,
+       "trades": 2
       }
      }
     }
@@ -7366,7 +8656,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9421486182190245,
+        "cumPct": 10.289153381415094
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 2.935545628589664,
+       "cumPct": -5.449469242993721,
+       "net": {
+        "dayPct": 2.7020753031270024,
+        "cumPct": -7.155155022031212
+       },
+       "open": 15670.0,
+       "close": 16130.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-01",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 18,
+       "trades": 8
       }
      }
     },
@@ -7474,7 +8789,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9421486182190245,
+        "cumPct": -5.049428163881231
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 2.935545628589664,
+       "cumPct": -3.4416577813455973,
+       "net": {
+        "dayPct": 2.7020753031270024,
+        "cumPct": -6.4685993282220355
+       },
+       "open": 15670.0,
+       "close": 16130.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-01",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 18,
+       "trades": 14
       }
      }
     },
@@ -7568,7 +8908,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9421486182190245,
+        "cumPct": -16.271961589595406
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": 26.88032206193307,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 22.90740766230779
+       },
+       "asOf": "2026-12-01",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 18,
+       "trades": 14
       }
      }
     },
@@ -7682,7 +9042,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.7020753031270024,
+        "cumPct": 12.741504981142814
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "034020",
+       "name": "두산에너빌리티",
+       "dayPct": -0.7164790174002067,
+       "cumPct": -5.133381492875677,
+       "net": {
+        "dayPct": -0.9421486182190245,
+        "cumPct": -5.779240672335417
+       },
+       "open": 48850.0,
+       "close": 48500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-01",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 3,
+       "trades": 3
       }
      }
     },
@@ -7774,7 +9159,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 3,
        "trades": 3,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9421486182190245,
+        "cumPct": -7.249451382176575
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": 5.784242504292703,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 5.304896778519508
+       },
+       "asOf": "2026-12-01",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 3,
+       "trades": 2
       }
      }
     }
@@ -7909,7 +9314,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.637499516908204,
+        "cumPct": 7.38027749377812
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 0.3095975232198178,
+       "cumPct": -5.1567431415788345,
+       "net": {
+        "dayPct": 0.08173622291022622,
+        "cumPct": -7.0792671525793605
+       },
+       "open": 16150.0,
+       "close": 16200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-02",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 19,
+       "trades": 9
       }
      }
     },
@@ -8027,7 +9457,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.4865147169811306,
+        "cumPct": -7.410388106444055
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 0.3095975232198178,
+       "cumPct": -3.1427155453745304,
+       "net": {
+        "dayPct": 0.08173622291022622,
+        "cumPct": -6.392150294077892
+       },
+       "open": 16150.0,
+       "close": 16200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-02",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 19,
+       "trades": 15
       }
      }
     },
@@ -8153,7 +9608,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 19,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.4865147169811306,
+        "cumPct": -18.353871586909733
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 0.3095975232198178,
+       "cumPct": 27.273140396490135,
+       "net": {
+        "dayPct": 0.08173622291022622,
+        "cumPct": 23.007867535007833
+       },
+       "open": 16150.0,
+       "close": 16200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-02",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 19,
+       "trades": 15
       }
      }
     },
@@ -8288,7 +9768,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.4865147169811306,
+        "cumPct": 9.938170867640682
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000270",
+       "name": "기아",
+       "dayPct": -0.8080808080808133,
+       "cumPct": -5.899980430306995,
+       "net": {
+        "dayPct": -1.0335547474747397,
+        "cumPct": -6.753063803473247
+       },
+       "open": 99000.0,
+       "close": 98200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-02",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 4,
+       "trades": 4
       }
      }
     },
@@ -8399,7 +9904,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.4865147169811306,
+        "cumPct": -9.555707423639493
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010140",
+       "name": "삼성중공업",
+       "dayPct": 0.3095975232198178,
+       "cumPct": 6.11174789904283,
+       "net": {
+        "dayPct": 0.08173622291022622,
+        "cumPct": 5.390969023685788
+       },
+       "open": 16150.0,
+       "close": 16200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-02",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 4,
+       "trades": 3
       }
      }
     }
@@ -8494,7 +10024,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 3.351939167862276,
+        "cumPct": 10.979599073651269
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": -5.1567431415788345,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.0792671525793605
+       },
+       "asOf": "2026-12-03",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 20,
+       "trades": 9
       }
      }
     },
@@ -8603,7 +10153,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5446444444444447,
+        "cumPct": -5.054311691262015
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.5868005738880937,
+       "cumPct": 0.3313620892964053,
+       "net": {
+        "dayPct": 3.351939167862276,
+        "cumPct": -3.2544721155914447
+       },
+       "open": 34850.0,
+       "close": 36100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-03",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 20,
+       "trades": 16
       }
      }
     },
@@ -8710,7 +10285,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 20,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5446444444444447,
+        "cumPct": -16.27626791614205
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.5868005738880937,
+       "cumPct": 31.838174126636854,
+       "net": {
+        "dayPct": 3.351939167862276,
+        "cumPct": 27.13101642646589
+       },
+       "open": 34850.0,
+       "close": 36100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-03",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 20,
+       "trades": 16
       }
      }
     },
@@ -8822,7 +10422,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5446444444444447,
+        "cumPct": 12.735706424947946
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.5868005738880937,
+       "cumPct": -2.524800388352433,
+       "net": {
+        "dayPct": 3.351939167862276,
+        "cumPct": -3.6274832262703227
+       },
+       "open": 34850.0,
+       "close": 36100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-03",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 5,
+       "trades": 5
       }
      }
     },
@@ -8933,7 +10558,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 5,
        "trades": 5,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5446444444444447,
+        "cumPct": -7.2542217572780565
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.5868005738880937,
+       "cumPct": 9.917764681648379,
+       "net": {
+        "dayPct": 3.351939167862276,
+        "cumPct": 8.923610193780295
+       },
+       "open": 34850.0,
+       "close": 36100.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-03",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 5,
+       "trades": 4
       }
      }
     }
@@ -9034,7 +10684,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -6.04,
+        "cumPct": 4.276431289602733
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -5.1567431415788345,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -7.0792671525793605
+       },
+       "asOf": "2026-12-04",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 21,
+       "trades": 9
       }
      }
     },
@@ -9164,7 +10834,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.993428746177373,
+        "cumPct": -4.111093930347032
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "009540",
+       "name": "HD한국조선해양",
+       "dayPct": -5.825242718446599,
+       "cumPct": -5.513183275128631,
+       "net": {
+        "dayPct": -6.04,
+        "cumPct": -9.097901999809721
+       },
+       "open": 257500.0,
+       "close": 242500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-04",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 21,
+       "trades": 17
       }
      }
     },
@@ -9290,7 +10985,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 21,
        "trades": 20,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.993428746177373,
+        "cumPct": -15.44453229424847
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "009540",
+       "name": "HD한국조선해양",
+       "dayPct": -5.825242718446599,
+       "cumPct": 24.158280488192,
+       "net": {
+        "dayPct": -6.04,
+        "cumPct": 19.452303034307363
+       },
+       "open": 257500.0,
+       "close": 242500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-04",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 21,
+       "trades": 17
       }
      }
     },
@@ -9424,7 +11144,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.993428746177373,
+        "cumPct": 13.855655339779528
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "009540",
+       "name": "HD한국조선해양",
+       "dayPct": -5.825242718446599,
+       "cumPct": -8.202967356021219,
+       "net": {
+        "dayPct": -6.04,
+        "cumPct": -9.4483832394036
+       },
+       "open": 257500.0,
+       "close": 242500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-04",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 6,
+       "trades": 6
       }
      }
     },
@@ -9544,7 +11289,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 6,
        "trades": 6,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.8641317365269496,
+        "cumPct": -5.525318270766566
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "009540",
+       "name": "HD한국조선해양",
+       "dayPct": -5.825242718446599,
+       "cumPct": 3.514788098251387,
+       "net": {
+        "dayPct": -6.04,
+        "cumPct": 2.344624138075968
+       },
+       "open": 257500.0,
+       "close": 242500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-04",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 6,
+       "trades": 5
       }
      }
     }
@@ -9677,7 +11447,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.5963235511713836,
+        "cumPct": 3.6546063715017896
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006260",
+       "name": "LS",
+       "dayPct": 1.1210762331838486,
+       "cumPct": -4.09347793016156,
+       "net": {
+        "dayPct": 0.8914816143497827,
+        "cumPct": -6.250895903325537
+       },
+       "open": 223000.0,
+       "close": 225500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-07",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 22,
+       "trades": 10
       }
      }
     },
@@ -9801,7 +11596,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 20,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.5963235511713836,
+        "cumPct": -4.682902060200977
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "036570",
+       "name": "NC",
+       "dayPct": 1.195002715915261,
+       "cumPct": -4.384063249084546,
+       "net": {
+        "dayPct": 0.9652501901140806,
+        "cumPct": -8.220469326045187
+       },
+       "open": 184100.0,
+       "close": 186300.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-07",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 22,
+       "trades": 18
       }
      }
     },
@@ -9929,7 +11749,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 22,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.5963235511713836,
+        "cumPct": -15.948756461980985
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010120",
+       "name": "LS ELECTRIC",
+       "dayPct": -4.49438202247191,
+       "cumPct": 18.57813305052045,
+       "net": {
+        "dayPct": -4.711982022471899,
+        "cumPct": 13.823731989902143
+       },
+       "open": 160200.0,
+       "close": 153000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-07",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 22,
+       "trades": 18
       }
      }
     },
@@ -10026,7 +11871,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.9652501901140806,
+        "cumPct": 14.954647269402388
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -8.202967356021219,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.4483832394036
+       },
+       "asOf": "2026-12-07",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 7,
+       "trades": 6
       }
      }
     },
@@ -10146,7 +12011,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 7,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.5963235511713836,
+        "cumPct": -6.0886930478122
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "010120",
+       "name": "LS ELECTRIC",
+       "dayPct": -4.49438202247191,
+       "cumPct": -1.1375619286363103,
+       "net": {
+        "dayPct": -4.711982022471899,
+        "cumPct": -2.4778361522766024
+       },
+       "open": 160200.0,
+       "close": 153000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-07",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 7,
+       "trades": 6
       }
      }
     }
@@ -10275,7 +12165,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 19,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 8.855300000000002,
+        "cumPct": 12.833532729517394
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 3.409090909090917,
+       "cumPct": -0.823937405053421,
+       "net": {
+        "dayPct": 3.174609090909107,
+        "cumPct": -3.2747283220266765
+       },
+       "open": 79200.0,
+       "close": 81900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-08",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 23,
+       "trades": 11
       }
      }
     },
@@ -10385,7 +12300,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 8.855300000000002,
+        "cumPct": 3.757712913662048
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 3.409090909090917,
+       "cumPct": -1.1244290416669633,
+       "net": {
+        "dayPct": 3.174609090909107,
+        "cumPct": -5.306828001676111
+       },
+       "open": 79200.0,
+       "close": 81900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-08",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 23,
+       "trades": 19
       }
      }
     },
@@ -10472,7 +12412,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 23,
        "trades": 22,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 8.855300000000002,
+        "cumPct": -8.505766692958783
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": 18.57813305052045,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 13.823731989902143
+       },
+       "asOf": "2026-12-08",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 23,
+       "trades": 18
       }
      }
     },
@@ -10535,7 +12495,27 @@
        "final": true,
        "tradingDays": 8,
        "trades": 7,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 14.954647269402388
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 종목 모두 근거 점검 미통과",
+       "dayPct": 0.0,
+       "cumPct": -8.202967356021219,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.4483832394036
+       },
+       "asOf": "2026-12-08",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 8,
+       "trades": 6
       }
      }
     },
@@ -10654,7 +12634,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 8,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 8.855300000000002,
+        "cumPct": 2.227434916724902
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 3.409090909090917,
+       "cumPct": 2.2327484601601943,
+       "net": {
+        "dayPct": 3.174609090909107,
+        "cumPct": 0.6181113268844962
+       },
+       "open": 79200.0,
+       "close": 81900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-08",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 8,
+       "trades": 7
       }
      }
     }
@@ -10751,7 +12756,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 24,
        "trades": 20,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4455509846827208,
+        "cumPct": 12.330801813388724
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": -0.823937405053421,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.2747283220266765
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 24,
+       "trades": 11
       }
      }
     },
@@ -10858,7 +12883,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 24,
        "trades": 22,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4455509846827208,
+        "cumPct": 3.295419402090949
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "dayPct": -1.4319809069212375,
+       "cumPct": -2.540308339399655,
+       "net": {
+        "dayPct": -1.6561221957040437,
+        "cumPct": -6.875062640956564
+       },
+       "open": 419000.0,
+       "close": 413000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 24,
+       "trades": 20
       }
      }
     },
@@ -10964,7 +13014,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 24,
        "trades": 23,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4455509846827208,
+        "cumPct": -8.913420150386209
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "dayPct": -1.4319809069212375,
+       "cumPct": 16.88011682545334,
+       "net": {
+        "dayPct": -1.6561221957040437,
+        "cumPct": 11.938671900438692
+       },
+       "open": 419000.0,
+       "close": 413000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 24,
+       "trades": 19
       }
      }
     },
@@ -11055,7 +13130,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 9,
        "trades": 8,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4455509846827208,
+        "cumPct": 14.44246570655503
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": -8.202967356021219,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.4483832394036
+       },
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 9,
+       "trades": 6
       }
      }
     },
@@ -11176,7 +13271,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 9,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4455509846827208,
+        "cumPct": 1.771959573837556
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "dayPct": -1.4319809069212375,
+       "cumPct": 0.7687950215898853,
+       "net": {
+        "dayPct": -1.6561221957040437,
+        "cumPct": -1.0482475476982445
+       },
+       "open": 419000.0,
+       "close": 413000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-09",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 9,
+       "trades": 8
       }
      }
     }
@@ -11307,7 +13427,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 25,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.1668082862523528,
+        "cumPct": 11.020116709816396
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "285130",
+       "name": "SK케미칼",
+       "dayPct": -3.1847133757961776,
+       "cumPct": -3.9824107361026706,
+       "net": {
+        "dayPct": -3.405110828025484,
+        "cumPct": -6.56833102137041
+       },
+       "open": 47100.0,
+       "close": 45600.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 25,
+       "trades": 12
       }
      }
     },
@@ -11415,7 +13560,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 25,
        "trades": 23,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.1668082862523528,
+        "cumPct": 2.0901598891882367
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "285130",
+       "name": "SK케미칼",
+       "dayPct": -3.1847133757961776,
+       "cumPct": -5.64412017572451,
+       "net": {
+        "dayPct": -3.405110828025484,
+        "cumPct": -10.0460699665613
+       },
+       "open": 47100.0,
+       "close": 45600.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 25,
+       "trades": 21
       }
      }
     },
@@ -11541,7 +13711,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 25,
        "trades": 24,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.1668082862523528,
+        "cumPct": -9.97622591173537
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "456040",
+       "name": "OCI",
+       "dayPct": -2.065404475043031,
+       "cumPct": 14.466069662104907,
+       "net": {
+        "dayPct": -2.2881927710843417,
+        "cumPct": 9.377299301965024
+       },
+       "open": 58100.0,
+       "close": 56900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-10",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 25,
+       "trades": 20
       }
      }
     },
@@ -11657,7 +13852,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.1668082862523528,
+        "cumPct": 13.10714153369943
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "285130",
+       "name": "SK케미칼",
+       "dayPct": -3.1847133757961776,
+       "cumPct": -11.126439733217996,
+       "net": {
+        "dayPct": -3.405110828025484,
+        "cumPct": -12.531766146670808
+       },
+       "open": 47100.0,
+       "close": 45600.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-10",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 10,
+       "trades": 7
       }
      }
     },
@@ -11776,7 +13996,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 10,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.1668082862523528,
+        "cumPct": 0.5844759164486346
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "456040",
+       "name": "OCI",
+       "dayPct": -2.065404475043031,
+       "cumPct": -1.3124881802329735,
+       "net": {
+        "dayPct": -2.2881927710843417,
+        "cumPct": -3.312454394173081
+       },
+       "open": 58100.0,
+       "close": 56900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-10",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 10,
+       "trades": 9
       }
      }
     }
@@ -11835,7 +14080,27 @@
        "final": true,
        "tradingDays": 26,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 11.020116709816396
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "KRX 코스피200 명단이 오래됨: 기준일 2026-11-26, 15일 경과 (한도 14일)",
+       "dayPct": 0.0,
+       "cumPct": -3.9824107361026706,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -6.56833102137041
+       },
+       "asOf": "2026-12-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 26,
+       "trades": 12
       }
      }
     },
@@ -11887,7 +14152,27 @@
        "final": true,
        "tradingDays": 26,
        "trades": 23,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 2.0901598891882367
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": -5.64412017572451,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -10.0460699665613
+       },
+       "asOf": "2026-12-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 26,
+       "trades": 21
       }
      }
     },
@@ -11939,7 +14224,27 @@
        "final": true,
        "tradingDays": 26,
        "trades": 24,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.97622591173537
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": 14.466069662104907,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 9.377299301965024
+       },
+       "asOf": "2026-12-11",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 26,
+       "trades": 20
       }
      }
     },
@@ -11991,7 +14296,27 @@
        "final": true,
        "tradingDays": 11,
        "trades": 9,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 13.10714153369943
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": -11.126439733217996,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -12.531766146670808
+       },
+       "asOf": "2026-12-11",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 11,
+       "trades": 7
       }
      }
     },
@@ -12043,7 +14368,27 @@
        "final": true,
        "tradingDays": 11,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 0.5844759164486346
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "RUN_FAILED",
+       "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+       "dayPct": 0.0,
+       "cumPct": -1.3124881802329735,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.312454394173081
+       },
+       "asOf": "2026-12-11",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 11,
+       "trades": 9
       }
      }
     }
@@ -12171,7 +14516,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 27,
        "trades": 22,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4964392350401006,
+        "cumPct": 12.68146529504941
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "047040",
+       "name": "대우건설",
+       "dayPct": -1.5280135823429575,
+       "cumPct": -5.449572541493297,
+       "net": {
+        "dayPct": -1.7519497453310544,
+        "cumPct": -8.20520690810006
+       },
+       "open": 11780.0,
+       "close": 11600.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-14",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 27,
+       "trades": 13
       }
      }
     },
@@ -12302,7 +14672,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 27,
        "trades": 24,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.8431507692307805,
+        "cumPct": 4.992737055386631
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "042700",
+       "name": "한미반도체",
+       "dayPct": 1.727328809376938,
+       "cumPct": -4.014283880178715,
+       "net": {
+        "dayPct": 1.4964392350401006,
+        "cumPct": -8.699964064080401
+       },
+       "open": 162100.0,
+       "close": 164900.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-14",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 27,
+       "trades": 22
       }
      }
     },
@@ -12417,7 +14812,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 27,
        "trades": 25,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4964392350401006,
+        "cumPct": -8.629074835414707
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.076923076923066,
+       "cumPct": 17.988102574785046,
+       "net": {
+        "dayPct": 2.8431507692307805,
+        "cumPct": 12.487060828432694
+       },
+       "open": 35750.0,
+       "close": 36850.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-14",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 27,
+       "trades": 21
       }
      }
     },
@@ -12530,7 +14950,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 10,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4964392350401006,
+        "cumPct": 14.799721177242041
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.076923076923066,
+       "cumPct": -8.391868648086254,
+       "net": {
+        "dayPct": 2.8431507692307805,
+        "cumPct": -10.044912383037296
+       },
+       "open": 35750.0,
+       "close": 36850.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-14",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 12,
+       "trades": 8
       }
      }
     },
@@ -12650,7 +15095,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 12,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4964392350401006,
+        "cumPct": 2.089661478421845
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "051600",
+       "name": "한전KPS",
+       "dayPct": 3.076923076923066,
+       "cumPct": 1.7240506449906157,
+       "net": {
+        "dayPct": 2.8431507692307805,
+        "cumPct": -0.5634816975306434
+       },
+       "open": 35750.0,
+       "close": 36850.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-14",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 12,
+       "trades": 10
       }
      }
     }
@@ -12785,7 +15255,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 28,
        "trades": 23,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.7945256544502513,
+        "cumPct": 10.659367492519301
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "dayPct": -1.7899761336515496,
+       "cumPct": -7.142002627266086,
+       "net": {
+        "dayPct": -2.0133527446300654,
+        "cumPct": -10.053359894243318
+       },
+       "open": 419000.0,
+       "close": 411500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-15",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 28,
+       "trades": 14
       }
      }
     },
@@ -12912,7 +15407,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 28,
        "trades": 25,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.0446452732003366,
+        "cumPct": 2.8460080199800064
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "336260",
+       "name": "두산퓨얼셀",
+       "dayPct": -1.5706806282722474,
+       "cumPct": -5.521912929181139,
+       "net": {
+        "dayPct": -1.7945256544502513,
+        "cumPct": -10.338366631472773
+       },
+       "open": 28650.0,
+       "close": 28200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-15",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 28,
+       "trades": 23
       }
      }
     },
@@ -13035,7 +15555,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 28,
        "trades": 26,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -1.7945256544502513,
+        "cumPct": -10.268749528201726
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "079550",
+       "name": "LIG디펜스앤에어로스페이스",
+       "dayPct": -1.7899761336515496,
+       "cumPct": 15.876143698148093,
+       "net": {
+        "dayPct": -2.0133527446300654,
+        "cumPct": 10.222299501889754
+       },
+       "open": 419000.0,
+       "close": 411500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-15",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 28,
+       "trades": 22
       }
      }
     },
@@ -13167,7 +15712,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 11,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.0446452732003366,
+        "cumPct": 12.452474104544397
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "336260",
+       "name": "두산퓨얼셀",
+       "dayPct": -1.5706806282722474,
+       "cumPct": -9.830739821152957,
+       "net": {
+        "dayPct": -1.7945256544502513,
+        "cumPct": -11.659179507806893
+       },
+       "open": 28650.0,
+       "close": 28200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-15",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 13,
+       "trades": 9
       }
      }
     },
@@ -13284,7 +15854,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 13,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.22364216867471584,
+        "cumPct": 2.317977011344863
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "336260",
+       "name": "두산퓨얼셀",
+       "dayPct": -1.5706806282722474,
+       "cumPct": 0.12629068721590198,
+       "net": {
+        "dayPct": -1.7945256544502513,
+        "cumPct": -2.3478955283605774
+       },
+       "open": 28650.0,
+       "close": 28200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-15",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 13,
+       "trades": 11
       }
      }
     }
@@ -13441,7 +16036,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 29,
        "trades": 24,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.8375143730886868,
+        "cumPct": 9.732579384600415
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "267260",
+       "name": "HD현대일렉트릭",
+       "dayPct": 7.302231237322521,
+       "cumPct": -0.3612969367621899,
+       "net": {
+        "dayPct": 7.059433671399601,
+        "cumPct": -3.7036364963249135
+       },
+       "open": 493000.0,
+       "close": 529000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 29,
+       "trades": 15
       }
      }
     },
@@ -13574,7 +16194,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 29,
        "trades": 26,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.059433671399601,
+        "cumPct": 10.10635373983282
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "028050",
+       "name": "삼성E&A",
+       "dayPct": -0.6116207951070374,
+       "cumPct": -6.099760556525602,
+       "net": {
+        "dayPct": -0.8375143730886868,
+        "cumPct": -11.08929569808027
+       },
+       "open": 65400.0,
+       "close": 65000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 29,
+       "trades": 24
       }
      }
     },
@@ -13701,7 +16346,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 29,
        "trades": 27,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.059433671399601,
+        "cumPct": -3.934231418627676
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "272210",
+       "name": "한화시스템",
+       "dayPct": 2.095808383233533,
+       "cumPct": 18.30468563194161,
+       "net": {
+        "dayPct": 1.8641317365269539,
+        "cumPct": 12.276988367634267
+       },
+       "open": 66800.0,
+       "close": 68200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-16",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 29,
+       "trades": 23
       }
      }
     },
@@ -13839,7 +16509,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 12,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.059433671399601,
+        "cumPct": 20.39098192580253
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "034730",
+       "name": "SK",
+       "dayPct": 2.425373134328357,
+       "cumPct": -7.643798809352564,
+       "net": {
+        "dayPct": 2.1929925373134442,
+        "cumPct": -9.721871907011636
+       },
+       "open": 536000.0,
+       "close": 549000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-16",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 14,
+       "trades": 10
       }
      }
     },
@@ -13958,7 +16653,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 14,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 7.059433671399601,
+        "cumPct": 9.541046732378655
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "034730",
+       "name": "SK",
+       "dayPct": 2.425373134328357,
+       "cumPct": 2.5547268419431557,
+       "net": {
+        "dayPct": 2.1929925373134442,
+        "cumPct": -0.20639216476799893
+       },
+       "open": 536000.0,
+       "close": 549000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-16",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 14,
+       "trades": 12
       }
      }
     }
@@ -14095,7 +16815,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 30,
        "trades": 25,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9060190476190331,
+        "cumPct": 8.738381313932253
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "329180",
+       "name": "HD현대중공업",
+       "dayPct": -3.3582089552238847,
+       "cumPct": -3.7073727859007755,
+       "net": {
+        "dayPct": -3.5782358208955194,
+        "cumPct": -7.149347469433165
+       },
+       "open": 268000.0,
+       "close": 259000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 30,
+       "trades": 16
       }
      }
     },
@@ -14212,7 +16957,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 30,
        "trades": 27,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9060190476190331,
+        "cumPct": 9.10876920231114
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 0.2855103497501732,
+       "cumPct": -5.831665654474283,
+       "net": {
+        "dayPct": 0.05770049964311765,
+        "cumPct": -11.037993777461852
+       },
+       "open": 1401000.0,
+       "close": 1405000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 30,
+       "trades": 25
       }
      }
     },
@@ -14341,7 +17111,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 30,
        "trades": 28,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9060190476190331,
+        "cumPct": -4.804605580216526
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "329180",
+       "name": "HD현대중공업",
+       "dayPct": -3.3582089552238847,
+       "cumPct": 14.331767084600289,
+       "net": {
+        "dayPct": -3.5782358208955194,
+        "cumPct": 8.259452951240887
+       },
+       "open": 268000.0,
+       "close": 259000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-17",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 30,
+       "trades": 24
       }
      }
     },
@@ -14456,7 +17251,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 13,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9060190476190331,
+        "cumPct": 19.300216697939177
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "329180",
+       "name": "HD현대중공업",
+       "dayPct": -3.3582089552238847,
+       "cumPct": -10.745313028441473,
+       "net": {
+        "dayPct": -3.5782358208955194,
+        "cumPct": -12.952236224868885
+       },
+       "open": 268000.0,
+       "close": 259000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-17",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 15,
+       "trades": 11
       }
      }
     },
@@ -14566,7 +17386,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 15,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.9060190476190331,
+        "cumPct": 8.548583984022029
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "329180",
+       "name": "HD현대중공업",
+       "dayPct": -3.3582089552238847,
+       "cumPct": -0.8892751788683761,
+       "net": {
+        "dayPct": -3.5782358208955194,
+        "cumPct": -3.7772427872922676
+       },
+       "open": 268000.0,
+       "close": 259000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-17",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 15,
+       "trades": 13
       }
      }
     }
@@ -14694,7 +17539,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 31,
        "trades": 26,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.40973446808510183,
+        "cumPct": 9.183919942213237
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "443060",
+       "name": "HD현대마린솔루션",
+       "dayPct": -0.05125576627370565,
+       "cumPct": -3.756728309844448,
+       "net": {
+        "dayPct": -0.27834628395695227,
+        "cumPct": -7.407793810381779
+       },
+       "open": 195100.0,
+       "close": 195000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 31,
+       "trades": 17
       }
      }
     },
@@ -14805,7 +17675,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 31,
        "trades": 28,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.40973446808510183,
+        "cumPct": 9.555825437436427
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "004370",
+       "name": "농심",
+       "dayPct": -2.1770682148040676,
+       "cumPct": -7.881774529921149,
+       "net": {
+        "dayPct": -2.3996179970972276,
+        "cumPct": -13.172742089356626
+       },
+       "open": 344500.0,
+       "close": 337000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 31,
+       "trades": 26
       }
      }
     },
@@ -14919,7 +17814,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 31,
        "trades": 29,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.40973446808510183,
+        "cumPct": -4.414557237249117
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "323410",
+       "name": "카카오뱅크",
+       "dayPct": 0.7058823529411784,
+       "cumPct": 15.1388148522563,
+       "net": {
+        "dayPct": 0.4771745882352972,
+        "cumPct": 8.776039550086768
+       },
+       "open": 21250.0,
+       "close": 21400.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-18",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 31,
+       "trades": 25
       }
      }
     },
@@ -15016,7 +17936,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 14,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -2.3996179970972276,
+        "cumPct": 16.43746722747943
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -10.745313028441473,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -12.952236224868885
+       },
+       "asOf": "2026-12-18",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 16,
+       "trades": 11
       }
      }
     },
@@ -15114,7 +18054,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 16,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 0.4771745882352972,
+        "cumPct": 9.066550242683036
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -0.8892751788683761,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.7772427872922676
+       },
+       "asOf": "2026-12-18",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 16,
+       "trades": 13
       }
      }
     }
@@ -15273,7 +18233,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 32,
        "trades": 27,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5751042735042726,
+        "cumPct": 11.995519730624649
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "047040",
+       "name": "대우건설",
+       "dayPct": 1.4834205933682343,
+       "cumPct": -2.329035797861345,
+       "net": {
+        "dayPct": 1.2530520069808113,
+        "cumPct": -6.2475653124149595
+       },
+       "open": 11460.0,
+       "close": 11630.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-21",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 32,
+       "trades": 18
       }
      }
     },
@@ -15403,7 +18388,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 32,
        "trades": 29,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.2530520069808113,
+        "cumPct": 10.928616906844614
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "028260",
+       "name": "삼성물산",
+       "dayPct": 5.15806988352745,
+       "cumPct": -3.1302520847090953,
+       "net": {
+        "dayPct": 4.919852246256245,
+        "cumPct": -8.900969290677141
+       },
+       "open": 300500.0,
+       "close": 316000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-21",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 32,
+       "trades": 27
       }
      }
     },
@@ -15529,7 +18539,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 32,
        "trades": 30,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.2530520069808113,
+        "cumPct": -3.2168219283289834
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "004800",
+       "name": "효성",
+       "dayPct": -0.13522650439485862,
+       "cumPct": 14.983116657729934,
+       "net": {
+        "dayPct": -0.36213766058147023,
+        "cumPct": 8.3821205451869
+       },
+       "open": 147900.0,
+       "close": 147700.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-21",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 32,
+       "trades": 26
       }
      }
     },
@@ -15644,7 +18679,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 15,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 2.5751042735042726,
+        "cumPct": 19.435853422014393
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "028260",
+       "name": "삼성물산",
+       "dayPct": 5.15806988352745,
+       "cumPct": -6.141493900124817,
+       "net": {
+        "dayPct": 4.919852246256245,
+        "cumPct": -8.669614863462272
+       },
+       "open": 300500.0,
+       "close": 316000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-21",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 17,
+       "trades": 12
       }
      }
     },
@@ -15764,7 +18824,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 17,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.2530520069808113,
+        "cumPct": 10.433210839443706
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "004800",
+       "name": "효성",
+       "dayPct": -0.13522650439485862,
+       "cumPct": -1.0232991475244035,
+       "net": {
+        "dayPct": -0.36213766058147023,
+        "cumPct": -4.125701629209355
+       },
+       "open": 147900.0,
+       "close": 147700.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-21",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 17,
+       "trades": 14
       }
      }
     }
@@ -15891,7 +18976,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 33,
        "trades": 28,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 3.479152000000002,
+        "cumPct": 15.892014095243056
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006260",
+       "name": "LS",
+       "dayPct": -0.4474272930648726,
+       "cumPct": -2.7660423491013386,
+       "net": {
+        "dayPct": -0.6736715883668851,
+        "cumPct": -6.8791488283074465
+       },
+       "open": 223500.0,
+       "close": 222500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-22",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 33,
+       "trades": 19
       }
      }
     },
@@ -15999,7 +19109,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 33,
        "trades": 30,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 3.479152000000002,
+        "cumPct": 14.787992100531433
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "006260",
+       "name": "LS",
+       "dayPct": -0.4474272930648726,
+       "cumPct": -3.5636737756052472,
+       "net": {
+        "dayPct": -0.6736715883668851,
+        "cumPct": -9.514677577843479
+       },
+       "open": 223500.0,
+       "close": 222500.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-22",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 33,
+       "trades": 28
       }
      }
     },
@@ -16106,7 +19241,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 33,
        "trades": 31,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.6736715883668851,
+        "cumPct": -3.8688227013163656
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "012450",
+       "name": "한화에어로스페이스",
+       "dayPct": 3.7142857142857144,
+       "cumPct": 19.253918133588478,
+       "net": {
+        "dayPct": 3.479152000000002,
+        "cumPct": 12.152899259777183
+       },
+       "open": 700000.0,
+       "close": 726000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-22",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 33,
+       "trades": 27
       }
      }
     },
@@ -16197,7 +19357,27 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 16,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 3.479152000000002,
+        "cumPct": 23.59120830506347
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "NO_SECOND",
+       "detail": "모델이 1종목만 추천",
+       "dayPct": 0.0,
+       "cumPct": -6.141493900124817,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -8.669614863462272
+       },
+       "asOf": "2026-12-22",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 18,
+       "trades": 12
       }
      }
     },
@@ -16307,7 +19487,32 @@
        "closeStatus": "KIS_AUCTION",
        "tradingDays": 18,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 3.479152000000002,
+        "cumPct": 14.275350103028428
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "000720",
+       "name": "현대건설",
+       "dayPct": 0.7177033492822948,
+       "cumPct": -0.3129400504970681,
+       "net": {
+        "dayPct": 0.488970334928235,
+        "cumPct": -3.656904751355605
+       },
+       "open": 83600.0,
+       "close": 84200.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
+       "asOf": "2026-12-22",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 18,
+       "trades": 15
       }
      }
     }
@@ -16418,7 +19623,27 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 34,
        "trades": 29,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 1.4131243835616545,
+        "cumPct": 17.529712405023634
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -2.7660423491013386,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -6.8791488283074465
+       },
+       "asOf": "2026-12-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 34,
+       "trades": 19
       }
      }
     },
@@ -16515,7 +19740,27 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 34,
        "trades": 31,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4028802816901333,
+        "cumPct": 14.325533914610356
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -3.5636737756052472,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -9.514677577843479
+       },
+       "asOf": "2026-12-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 34,
+       "trades": 28
       }
      }
     },
@@ -16617,7 +19862,27 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 34,
        "trades": 32,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4028802816901333,
+        "cumPct": -4.256116259209342
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": 19.253918133588478,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": 12.152899259777183
+       },
+       "asOf": "2026-12-23",
+       "startDate": "2026-11-06",
+       "final": true,
+       "tradingDays": 34,
+       "trades": 27
       }
      }
     },
@@ -16728,7 +19993,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 19,
        "trades": 17,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": 5.470229037520399,
+        "cumPct": 30.351930469589373
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "336260",
+       "name": "두산퓨얼셀",
+       "dayPct": -0.17605633802817433,
+       "cumPct": -6.3067377488922105,
+       "net": {
+        "dayPct": -0.4028802816901333,
+        "cumPct": -9.037566976369039
+       },
+       "open": 28400.0,
+       "close": 28350.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-23",
+       "startDate": "2026-11-27",
+       "final": false,
+       "tradingDays": 19,
+       "trades": 13
       }
      }
     },
@@ -16829,7 +20119,27 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 19,
        "trades": 18,
-       "restatedBy": "POSTMARKET_CMP-263"
+       "restatedBy": "POSTMARKET_CMP-263",
+       "net": {
+        "dayPct": -0.4028802816901333,
+        "cumPct": 13.814957250630954
+       }
+      },
+      "second": {
+       "executed": false,
+       "category": "EXCLUDED",
+       "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+       "dayPct": 0.0,
+       "cumPct": -0.3129400504970681,
+       "net": {
+        "dayPct": 0.0,
+        "cumPct": -3.656904751355605
+       },
+       "asOf": "2026-12-23",
+       "startDate": "2026-11-27",
+       "final": true,
+       "tradingDays": 19,
+       "trades": 15
       }
      }
     }
@@ -16871,7 +20181,35 @@
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+   "net": {
+    "dayPct": 1.4131243835616545,
+    "cumPct": 17.529712405023634
+   },
+   "stats": {
+    "days": 34,
+    "picks": 29,
+    "none": 2,
+    "failed": 3,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.8442931281767525,
+     "medianPct": -0.2188183807439792,
+     "winPct": 44.827586206896555,
+     "profitFactor": 1.9825230446170556,
+     "mddPct": -6.5552425110026675,
+     "exBest3Pct": 0.49051265425121837
+    },
+    "net": {
+     "meanPct": 0.6152897180549707,
+     "medianPct": -0.4455509846827208,
+     "winPct": 44.827586206896555,
+     "profitFactor": 1.626040391536885,
+     "mddPct": -7.402443044187013,
+     "exBest3Pct": -5.280149800635692
+    }
+   }
   },
   {
    "model": "claude-opus-5-5",
@@ -16906,7 +20244,35 @@
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+   "net": {
+    "dayPct": -0.4028802816901333,
+    "cumPct": 14.325533914610356
+   },
+   "stats": {
+    "days": 34,
+    "picks": 31,
+    "none": 1,
+    "failed": 2,
+    "open": 0,
+    "smallSample": false,
+    "gross": {
+     "meanPct": 0.7191442340055105,
+     "medianPct": -0.17605633802817433,
+     "winPct": 45.16129032258064,
+     "profitFactor": 1.7849584143854467,
+     "mddPct": -11.202703142152226,
+     "exBest3Pct": -2.625171936806503
+    },
+    "net": {
+     "meanPct": 0.49040814192168014,
+     "medianPct": -0.4028802816901333,
+     "winPct": 45.16129032258064,
+     "profitFactor": 1.4720944293381717,
+     "mddPct": -12.40776776685748,
+     "exBest3Pct": -8.633905295927491
+    }
+   }
   },
   {
    "model": "gpt-6-astra",
@@ -16941,7 +20307,35 @@
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+   "net": {
+    "dayPct": -0.4028802816901333,
+    "cumPct": -4.256116259209342
+   },
+   "stats": {
+    "days": 34,
+    "picks": 32,
+    "none": 0,
+    "failed": 2,
+    "open": 0,
+    "smallSample": false,
+    "gross": {
+     "meanPct": 0.1393172063502028,
+     "medianPct": -0.4086704899356419,
+     "winPct": 40.625,
+     "profitFactor": 1.1309891310406792,
+     "mddPct": -19.28491285471382,
+     "exBest3Pct": -16.53434777810432
+    },
+    "net": {
+     "meanPct": -0.08818037520255789,
+     "medianPct": -0.6349975697691344,
+     "winPct": 40.625,
+     "profitFactor": 0.926283321177596,
+     "mddPct": -22.34876491015878,
+     "exBest3Pct": -21.86433880580617
+    }
+   }
   },
   {
    "model": "claude-fable-5-2",
@@ -16974,7 +20368,35 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+   "net": {
+    "dayPct": 5.470229037520399,
+    "cumPct": 30.351930469589373
+   },
+   "stats": {
+    "days": 19,
+    "picks": 17,
+    "none": 1,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 1.8446526120327913,
+     "medianPct": 1.727328809376938,
+     "winPct": 64.70588235294117,
+     "profitFactor": 4.869933276332034,
+     "mddPct": -2.842530335791804,
+     "exBest3Pct": 11.39454228637582
+    },
+    "net": {
+     "meanPct": 1.613512434053493,
+     "medianPct": 1.4964392350401006,
+     "winPct": 64.70588235294117,
+     "profitFactor": 3.902874128770364,
+     "mddPct": -3.2838960485924718,
+     "exBest3Pct": 7.90469795970854
+    }
+   }
   },
   {
    "model": "gpt-6.2-astra",
@@ -17007,7 +20429,262 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+   "net": {
+    "dayPct": -0.4028802816901333,
+    "cumPct": 13.814957250630954
+   },
+   "stats": {
+    "days": 19,
+    "picks": 18,
+    "none": 0,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 1.0073531504176214,
+     "medianPct": 0.5788447909284233,
+     "winPct": 55.55555555555556,
+     "profitFactor": 2.4676261854288053,
+     "mddPct": -8.727885646522548,
+     "exBest3Pct": -2.3457397330033936
+    },
+    "net": {
+     "meanPct": 0.7780014440883352,
+     "medianPct": 0.35040837845500655,
+     "winPct": 55.55555555555556,
+     "profitFactor": 1.9899568297668977,
+     "mddPct": -9.555707423639493,
+     "exBest3Pct": -5.62174183135401
+    }
+   }
+  },
+  {
+   "model": "claude-sonnet-5",
+   "label": "Claude Sonnet 5 (운영)",
+   "short": "Sonnet",
+   "strategy": "second",
+   "asOf": "2026-12-23",
+   "startDate": "2026-11-06",
+   "cumulativePct": -2.7660423491013386,
+   "dayPct": 0.0,
+   "net": {
+    "dayPct": 0.0,
+    "cumPct": -6.8791488283074465
+   },
+   "role": "operating",
+   "tradingDays": 34,
+   "trades": 19,
+   "includesProvisional": [],
+   "unverifiedCorrections": [],
+   "stats": {
+    "days": 34,
+    "picks": 19,
+    "none": 12,
+    "failed": 3,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": -0.11070304099229991,
+     "medianPct": 0.0,
+     "winPct": 47.368421052631575,
+     "profitFactor": 0.8976472061929615,
+     "mddPct": -9.855324074074067,
+     "exBest3Pct": -14.869512758426461
+    },
+    "net": {
+     "meanPct": -0.33766657929673755,
+     "medianPct": -0.22720000000000296,
+     "winPct": 47.368421052631575,
+     "profitFactor": 0.7183416552757739,
+     "mddPct": -10.831878153257502,
+     "exBest3Pct": -17.91383925851249
+    }
+   },
+   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+   "source": "YATC ASK 2순위 연구 기록"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "label": "Claude Opus 5.5",
+   "short": "Opus",
+   "strategy": "second",
+   "asOf": "2026-12-23",
+   "startDate": "2026-11-06",
+   "cumulativePct": -3.5636737756052472,
+   "dayPct": 0.0,
+   "net": {
+    "dayPct": 0.0,
+    "cumPct": -9.514677577843479
+   },
+   "role": "comparison",
+   "tradingDays": 34,
+   "trades": 28,
+   "includesProvisional": [],
+   "unverifiedCorrections": [],
+   "stats": {
+    "days": 34,
+    "picks": 28,
+    "none": 4,
+    "failed": 2,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": -0.07764049443548646,
+     "medianPct": -0.2237136465324363,
+     "winPct": 46.42857142857143,
+     "profitFactor": 0.9440545818378169,
+     "mddPct": -18.305412842718216,
+     "exBest3Pct": -17.643803774799196
+    },
+    "net": {
+     "meanPct": -0.3046746543393711,
+     "medianPct": -0.450435794183444,
+     "winPct": 46.42857142857143,
+     "profitFactor": 0.7977653086472992,
+     "mddPct": -19.415029299796227,
+     "exBest3Pct": -22.19846206974899
+    }
+   },
+   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+   "source": "YATC ASK 2순위 연구 기록"
+  },
+  {
+   "model": "gpt-6-astra",
+   "label": "GPT-6 Astra",
+   "short": "Astra",
+   "strategy": "second",
+   "asOf": "2026-12-23",
+   "startDate": "2026-11-06",
+   "cumulativePct": 19.253918133588478,
+   "dayPct": 0.0,
+   "net": {
+    "dayPct": 0.0,
+    "cumPct": 12.152899259777183
+   },
+   "role": "comparison",
+   "tradingDays": 34,
+   "trades": 27,
+   "includesProvisional": [],
+   "unverifiedCorrections": [],
+   "stats": {
+    "days": 34,
+    "picks": 27,
+    "none": 5,
+    "failed": 2,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.7095802863261814,
+     "medianPct": 0.3095975232198178,
+     "winPct": 55.55555555555556,
+     "profitFactor": 1.7088948826595194,
+     "mddPct": -13.278708657798022,
+     "exBest3Pct": -1.2158530719203031
+    },
+    "net": {
+     "meanPct": 0.4808646228345914,
+     "medianPct": 0.08173622291022622,
+     "winPct": 51.85185185185185,
+     "profitFactor": 1.43613742338591,
+     "mddPct": -14.844185160857693,
+     "exBest3Pct": -6.464209410121091
+    }
+   },
+   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+   "source": "YATC ASK 2순위 연구 기록"
+  },
+  {
+   "model": "claude-fable-5-2",
+   "label": "Claude Fable 5.2",
+   "short": "Fable",
+   "strategy": "second",
+   "asOf": "2026-12-23",
+   "startDate": "2026-11-27",
+   "cumulativePct": -6.3067377488922105,
+   "dayPct": -0.17605633802817433,
+   "net": {
+    "dayPct": -0.4028802816901333,
+    "cumPct": -9.037566976369039
+   },
+   "role": "comparison",
+   "tradingDays": 19,
+   "trades": 13,
+   "includesProvisional": [
+    "2026-12-23"
+   ],
+   "unverifiedCorrections": [],
+   "stats": {
+    "days": 19,
+    "picks": 13,
+    "none": 5,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": -0.4346418674117345,
+     "medianPct": -0.7164790174002067,
+     "winPct": 38.46153846153847,
+     "profitFactor": 0.7502835366024244,
+     "mddPct": -11.126439733217996,
+     "exBest3Pct": -16.555082647894647
+    },
+    "net": {
+     "meanPct": -0.6609134723829336,
+     "medianPct": -0.9421486182190245,
+     "winPct": 38.46153846153847,
+     "profitFactor": 0.6478206826593359,
+     "mddPct": -12.952236224868885,
+     "exBest3Pct": -18.433769043057545
+    }
+   },
+   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+   "source": "YATC ASK 2순위 연구 기록"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "label": "GPT-6.2 Astra",
+   "short": "Astra 6.2",
+   "strategy": "second",
+   "asOf": "2026-12-23",
+   "startDate": "2026-11-27",
+   "cumulativePct": -0.3129400504970681,
+   "dayPct": 0.0,
+   "net": {
+    "dayPct": 0.0,
+    "cumPct": -3.656904751355605
+   },
+   "role": "comparison",
+   "tradingDays": 19,
+   "trades": 15,
+   "includesProvisional": [],
+   "unverifiedCorrections": [],
+   "stats": {
+    "days": 19,
+    "picks": 15,
+    "none": 3,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.025161514524404033,
+     "medianPct": 0.3095975232198178,
+     "winPct": 53.333333333333336,
+     "profitFactor": 1.0199894176678241,
+     "mddPct": -10.216958918703634,
+     "exBest3Pct": -11.052768993758733
+    },
+    "net": {
+     "meanPct": -0.2020922304706142,
+     "medianPct": 0.08173622291022622,
+     "winPct": 53.333333333333336,
+     "profitFactor": 0.8516296628701963,
+     "mddPct": -11.980241749033382,
+     "exBest3Pct": -13.449189382740956
+    }
+   },
+   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+   "source": "YATC ASK 2순위 연구 기록"
   }
  ]
 }
