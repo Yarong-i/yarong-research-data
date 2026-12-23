@@ -155,7 +155,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 24,
           "trades": 20,
-          "restatedBy": "POSTMARKET_CMP-200"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4455509846827208,
+            "cumPct": 12.330801813388724
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": -0.823937405053421,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.2747283220266765
+          },
+          "asOf": "2026-12-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 24,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -368,7 +388,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 24,
           "trades": 22,
-          "restatedBy": "POSTMARKET_CMP-200"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4455509846827208,
+            "cumPct": 3.295419402090949
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "dayPct": -1.4319809069212375,
+          "cumPct": -2.540308339399655,
+          "net": {
+            "dayPct": -1.6561221957040437,
+            "cumPct": -6.875062640956564
+          },
+          "open": 419000,
+          "close": 413000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 24,
+          "trades": 20
         }
       },
       "postmarketHistory": [
@@ -580,7 +625,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 24,
           "trades": 23,
-          "restatedBy": "POSTMARKET_CMP-200"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4455509846827208,
+            "cumPct": -8.913420150386209
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "dayPct": -1.4319809069212375,
+          "cumPct": 16.88011682545334,
+          "net": {
+            "dayPct": -1.6561221957040437,
+            "cumPct": 11.938671900438692
+          },
+          "open": 419000,
+          "close": 413000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 24,
+          "trades": 19
         }
       },
       "postmarketHistory": [
@@ -777,7 +847,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 9,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-200"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4455509846827208,
+            "cumPct": 14.44246570655503
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": -8.202967356021219,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.4483832394036
+          },
+          "asOf": "2026-12-09",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 9,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -1004,7 +1094,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 9,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-200"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4455509846827208,
+            "cumPct": 1.771959573837556
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "dayPct": -1.4319809069212375,
+          "cumPct": 0.7687950215898853,
+          "net": {
+            "dayPct": -1.6561221957040437,
+            "cumPct": -1.0482475476982445
+          },
+          "open": 419000,
+          "close": 413000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-09",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 9,
+          "trades": 8
         }
       },
       "postmarketHistory": [
@@ -1115,5 +1230,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T06:42:22.731Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

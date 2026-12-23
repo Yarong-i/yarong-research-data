@@ -162,7 +162,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-193"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 8.855300000000002,
+            "cumPct": 12.833532729517394
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": 3.409090909090917,
+          "cumPct": -0.823937405053421,
+          "net": {
+            "dayPct": 3.174609090909107,
+            "cumPct": -3.2747283220266765
+          },
+          "open": 79200,
+          "close": 81900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-08",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 23,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -336,7 +361,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-193"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 8.855300000000002,
+            "cumPct": 3.757712913662048
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": 3.409090909090917,
+          "cumPct": -1.1244290416669633,
+          "net": {
+            "dayPct": 3.174609090909107,
+            "cumPct": -5.306828001676111
+          },
+          "open": 79200,
+          "close": 81900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-08",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 23,
+          "trades": 19
         }
       },
       "postmarketHistory": [
@@ -477,7 +527,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 23,
           "trades": 22,
-          "restatedBy": "POSTMARKET_CMP-193"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 8.855300000000002,
+            "cumPct": -8.505766692958783
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": 18.57813305052045,
+          "net": {
+            "dayPct": 0,
+            "cumPct": 13.823731989902143
+          },
+          "asOf": "2026-12-08",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 23,
+          "trades": 18
         }
       },
       "postmarketHistory": [
@@ -604,7 +674,27 @@
           "final": true,
           "tradingDays": 8,
           "trades": 7,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 14.954647269402388
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 종목 모두 근거 점검 미통과",
+          "dayPct": 0,
+          "cumPct": -8.202967356021219,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.4483832394036
+          },
+          "asOf": "2026-12-08",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 8,
+          "trades": 6
         }
       }
     },
@@ -723,7 +813,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 8,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-193"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 8.855300000000002,
+            "cumPct": 2.227434916724902
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "000720",
+          "name": "현대건설",
+          "dayPct": 3.409090909090917,
+          "cumPct": 2.2327484601601943,
+          "net": {
+            "dayPct": 3.174609090909107,
+            "cumPct": 0.6181113268844962
+          },
+          "open": 79200,
+          "close": 81900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-08",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 8,
+          "trades": 7
         }
       },
       "postmarketHistory": [
@@ -782,5 +897,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T06:41:23.625Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

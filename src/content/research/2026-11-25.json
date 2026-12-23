@@ -156,7 +156,27 @@
           "final": true,
           "tradingDays": 14,
           "trades": 11,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 10.19855767930573
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 종목 모두 근거 점검 미통과",
+          "dayPct": 0,
+          "cumPct": -8.145888595022422,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.392026844567402
+          },
+          "asOf": "2026-11-25",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 14,
+          "trades": 6
         }
       }
     },
@@ -286,7 +306,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 14,
           "trades": 12,
-          "restatedBy": "POSTMARKET_CMP-129"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.4375387634936203,
+            "cumPct": 2.212422579646378
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "030000",
+          "name": "제일기획",
+          "dayPct": 1.8392012611665898,
+          "cumPct": -10.343616893108099,
+          "net": {
+            "dayPct": 1.6080727272727315,
+            "cumPct": -12.560419609675522
+          },
+          "open": 19030,
+          "close": 19380,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-25",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 14,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -467,7 +512,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 14,
           "trades": 13,
-          "restatedBy": "POSTMARKET_CMP-129"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.4375387634936203,
+            "cumPct": -11.27481755369918
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "030000",
+          "name": "제일기획",
+          "dayPct": 1.8392012611665898,
+          "cumPct": 20.88436997210099,
+          "net": {
+            "dayPct": 1.6080727272727315,
+            "cumPct": 17.90022962197415
+          },
+          "open": 19030,
+          "close": 19380,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-25",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 14,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -526,5 +596,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-26T06:42:25.288Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

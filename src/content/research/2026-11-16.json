@@ -184,7 +184,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 7,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 5.053974373259068,
+            "cumPct": 2.282007567737754
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "375500",
+          "name": "DL이앤씨",
+          "dayPct": -4.074074074074074,
+          "cumPct": -6.375607894575353,
+          "net": {
+            "dayPct": -4.29257185185185,
+            "cumPct": -7.224424982323341
+          },
+          "open": 54000,
+          "close": 51800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 7,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -403,7 +428,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 7,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.8903066666666615,
+            "cumPct": -5.469662642496164
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "375500",
+          "name": "DL이앤씨",
+          "dayPct": -4.074074074074074,
+          "cumPct": -11.87647322328582,
+          "net": {
+            "dayPct": -4.29257185185185,
+            "cumPct": -13.072518771656227
+          },
+          "open": 54000,
+          "close": 51800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 7,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -541,7 +591,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 7,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -4.29257185185185,
+            "cumPct": -7.7842854963888986
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": 6.296166818644866,
+          "net": {
+            "dayPct": 0,
+            "cumPct": 5.094943046892486
+          },
+          "asOf": "2026-11-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 7,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -584,5 +654,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

@@ -166,7 +166,32 @@
           "closeStatus": "KRX_CONFIRMED",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.973614678899074,
+            "cumPct": 0.3058666812701505
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "285130",
+          "name": "SK케미칼",
+          "dayPct": -3.6830357142857095,
+          "cumPct": -2.3992823611403313,
+          "net": {
+            "dayPct": -3.902368750000002,
+            "cumPct": -3.063349613713573
+          },
+          "open": 44800,
+          "close": 43150,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 3,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -385,7 +410,32 @@
           "closeStatus": "KRX_CONFIRMED",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.973614678899074,
+            "cumPct": 0.3058666812701505
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "285130",
+          "name": "SK케미칼",
+          "dayPct": -3.6830357142857095,
+          "cumPct": -2.9915138854823886,
+          "net": {
+            "dayPct": -3.902368750000002,
+            "cumPct": -3.6516539729263164
+          },
+          "open": 44800,
+          "close": 43150,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 3,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -548,7 +598,32 @@
           "closeStatus": "KRX_CONFIRMED",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.973614678899074,
+            "cumPct": 0.3058666812701505
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "dayPct": 1.6597510373443924,
+          "cumPct": 2.389632190414148,
+          "net": {
+            "dayPct": 1.4290058091286346,
+            "cumPct": 1.6936299236823604
+          },
+          "open": 241000,
+          "close": 245000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 3,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -590,5 +665,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

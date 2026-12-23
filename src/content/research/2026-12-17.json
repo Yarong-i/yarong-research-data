@@ -195,7 +195,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 30,
           "trades": 25,
-          "restatedBy": "POSTMARKET_CMP-242"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.9060190476190331,
+            "cumPct": 8.738381313932253
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "329180",
+          "name": "HD현대중공업",
+          "dayPct": -3.3582089552238847,
+          "cumPct": -3.7073727859007755,
+          "net": {
+            "dayPct": -3.5782358208955194,
+            "cumPct": -7.149347469433165
+          },
+          "open": 268000,
+          "close": 259000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 30,
+          "trades": 16
         }
       },
       "postmarketHistory": [
@@ -438,7 +463,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 30,
           "trades": 27,
-          "restatedBy": "POSTMARKET_CMP-242"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.9060190476190331,
+            "cumPct": 9.10876920231114
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 0.2855103497501732,
+          "cumPct": -5.831665654474283,
+          "net": {
+            "dayPct": 0.05770049964311765,
+            "cumPct": -11.037993777461852
+          },
+          "open": 1401000,
+          "close": 1405000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 30,
+          "trades": 25
         }
       },
       "postmarketHistory": [
@@ -673,7 +723,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 30,
           "trades": 28,
-          "restatedBy": "POSTMARKET_CMP-242"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.9060190476190331,
+            "cumPct": -4.804605580216526
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "329180",
+          "name": "HD현대중공업",
+          "dayPct": -3.3582089552238847,
+          "cumPct": 14.331767084600289,
+          "net": {
+            "dayPct": -3.5782358208955194,
+            "cumPct": 8.259452951240887
+          },
+          "open": 268000,
+          "close": 259000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 30,
+          "trades": 24
         }
       },
       "postmarketHistory": [
@@ -894,7 +969,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 15,
           "trades": 13,
-          "restatedBy": "POSTMARKET_CMP-242"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.9060190476190331,
+            "cumPct": 19.300216697939177
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "329180",
+          "name": "HD현대중공업",
+          "dayPct": -3.3582089552238847,
+          "cumPct": -10.745313028441473,
+          "net": {
+            "dayPct": -3.5782358208955194,
+            "cumPct": -12.952236224868885
+          },
+          "open": 268000,
+          "close": 259000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 15,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -1110,7 +1210,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 15,
           "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-242"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.9060190476190331,
+            "cumPct": 8.548583984022029
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "329180",
+          "name": "HD현대중공업",
+          "dayPct": -3.3582089552238847,
+          "cumPct": -0.8892751788683761,
+          "net": {
+            "dayPct": -3.5782358208955194,
+            "cumPct": -3.7772427872922676
+          },
+          "open": 268000,
+          "close": 259000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-17",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 15,
+          "trades": 13
         }
       },
       "postmarketHistory": [
@@ -1221,5 +1346,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T06:42:20.403Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

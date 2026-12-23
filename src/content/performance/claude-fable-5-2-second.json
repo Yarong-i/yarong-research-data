@@ -1,0 +1,47 @@
+{
+  "model": "claude-fable-5-2",
+  "label": "Claude Fable 5.2",
+  "short": "Fable",
+  "strategy": "second",
+  "asOf": "2026-12-23",
+  "startDate": "2026-11-27",
+  "cumulativePct": -6.3067377488922105,
+  "dayPct": -0.17605633802817433,
+  "net": {
+    "dayPct": -0.4028802816901333,
+    "cumPct": -9.037566976369039
+  },
+  "role": "comparison",
+  "tradingDays": 19,
+  "trades": 13,
+  "includesProvisional": [
+    "2026-12-23"
+  ],
+  "unverifiedCorrections": [],
+  "stats": {
+    "days": 19,
+    "picks": 13,
+    "none": 5,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+      "meanPct": -0.4346418674117345,
+      "medianPct": -0.7164790174002067,
+      "winPct": 38.46153846153847,
+      "profitFactor": 0.7502835366024244,
+      "mddPct": -11.126439733217996,
+      "exBest3Pct": -16.555082647894647
+    },
+    "net": {
+      "meanPct": -0.6609134723829336,
+      "medianPct": -0.9421486182190245,
+      "winPct": 38.46153846153847,
+      "profitFactor": 0.6478206826593359,
+      "mddPct": -12.952236224868885,
+      "exBest3Pct": -18.433769043057545
+    }
+  },
+  "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+  "source": "YATC ASK 2순위 연구 기록"
+}

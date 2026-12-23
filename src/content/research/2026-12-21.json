@@ -192,7 +192,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 32,
           "trades": 27,
-          "restatedBy": "POSTMARKET_CMP-256"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5751042735042726,
+            "cumPct": 11.995519730624649
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "047040",
+          "name": "대우건설",
+          "dayPct": 1.4834205933682343,
+          "cumPct": -2.329035797861345,
+          "net": {
+            "dayPct": 1.2530520069808113,
+            "cumPct": -6.2475653124149595
+          },
+          "open": 11460,
+          "close": 11630,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 32,
+          "trades": 18
         }
       },
       "postmarketHistory": [
@@ -396,7 +421,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 32,
           "trades": 29,
-          "restatedBy": "POSTMARKET_CMP-256"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.2530520069808113,
+            "cumPct": 10.928616906844614
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "028260",
+          "name": "삼성물산",
+          "dayPct": 5.15806988352745,
+          "cumPct": -3.1302520847090953,
+          "net": {
+            "dayPct": 4.919852246256245,
+            "cumPct": -8.900969290677141
+          },
+          "open": 300500,
+          "close": 316000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 32,
+          "trades": 27
         }
       },
       "postmarketHistory": [
@@ -576,7 +626,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 32,
           "trades": 30,
-          "restatedBy": "POSTMARKET_CMP-256"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.2530520069808113,
+            "cumPct": -3.2168219283289834
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "004800",
+          "name": "효성",
+          "dayPct": -0.13522650439485862,
+          "cumPct": 14.983116657729934,
+          "net": {
+            "dayPct": -0.36213766058147023,
+            "cumPct": 8.3821205451869
+          },
+          "open": 147900,
+          "close": 147700,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 32,
+          "trades": 26
         }
       },
       "postmarketHistory": [
@@ -745,7 +820,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 17,
           "trades": 15,
-          "restatedBy": "POSTMARKET_CMP-256"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5751042735042726,
+            "cumPct": 19.435853422014393
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "028260",
+          "name": "삼성물산",
+          "dayPct": 5.15806988352745,
+          "cumPct": -6.141493900124817,
+          "net": {
+            "dayPct": 4.919852246256245,
+            "cumPct": -8.669614863462272
+          },
+          "open": 300500,
+          "close": 316000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 17,
+          "trades": 12
         }
       },
       "postmarketHistory": [
@@ -919,7 +1019,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 17,
           "trades": 16,
-          "restatedBy": "POSTMARKET_CMP-256"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.2530520069808113,
+            "cumPct": 10.433210839443706
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "004800",
+          "name": "효성",
+          "dayPct": -0.13522650439485862,
+          "cumPct": -1.0232991475244035,
+          "net": {
+            "dayPct": -0.36213766058147023,
+            "cumPct": -4.125701629209355
+          },
+          "open": 147900,
+          "close": 147700,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-21",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 17,
+          "trades": 14
         }
       },
       "postmarketHistory": [
@@ -978,5 +1103,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T06:41:23.465Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

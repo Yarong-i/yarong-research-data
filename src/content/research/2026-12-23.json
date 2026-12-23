@@ -156,7 +156,27 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 34,
           "trades": 29,
-          "restatedBy": "POSTMARKET_CMP-263"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.4131243835616545,
+            "cumPct": 17.529712405023634
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -2.7660423491013386,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -6.8791488283074465
+          },
+          "asOf": "2026-12-23",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 34,
+          "trades": 19
         }
       }
     },
@@ -274,7 +294,27 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 34,
           "trades": 31,
-          "restatedBy": "POSTMARKET_CMP-263"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4028802816901333,
+            "cumPct": 14.325533914610356
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -3.5636737756052472,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.514677577843479
+          },
+          "asOf": "2026-12-23",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 34,
+          "trades": 28
         }
       }
     },
@@ -397,7 +437,27 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 34,
           "trades": 32,
-          "restatedBy": "POSTMARKET_CMP-263"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4028802816901333,
+            "cumPct": -4.256116259209342
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": 19.253918133588478,
+          "net": {
+            "dayPct": 0,
+            "cumPct": 12.152899259777183
+          },
+          "asOf": "2026-12-23",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 34,
+          "trades": 27
         }
       }
     },
@@ -508,7 +568,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 19,
           "trades": 17,
-          "restatedBy": "POSTMARKET_CMP-263"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 5.470229037520399,
+            "cumPct": 30.351930469589373
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "336260",
+          "name": "두산퓨얼셀",
+          "dayPct": -0.17605633802817433,
+          "cumPct": -6.3067377488922105,
+          "net": {
+            "dayPct": -0.4028802816901333,
+            "cumPct": -9.037566976369039
+          },
+          "open": 28400,
+          "close": 28350,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-23",
+          "startDate": "2026-11-27",
+          "final": false,
+          "tradingDays": 19,
+          "trades": 13
         }
       }
     },
@@ -609,10 +694,30 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 19,
           "trades": 18,
-          "restatedBy": "POSTMARKET_CMP-263"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.4028802816901333,
+            "cumPct": 13.814957250630954
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -0.3129400504970681,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.656904751355605
+          },
+          "asOf": "2026-12-23",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 19,
+          "trades": 15
         }
       }
     }
   ],
-  "updatedAt": "2026-12-23T06:42:23.801Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

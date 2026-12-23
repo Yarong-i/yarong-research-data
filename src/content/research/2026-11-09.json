@@ -184,7 +184,32 @@
           "final": true,
           "tradingDays": 2,
           "trades": 2,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.6783281437125714,
+            "cumPct": 3.379989215630408
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": 0.3092783505154628,
+          "cumPct": 1.3328424153166374,
+          "net": {
+            "dayPct": 0.08141773195876367,
+            "cumPct": 0.8730903409093438
+          },
+          "open": 48500,
+          "close": 48650,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 2,
+          "trades": 2
         }
       },
       "postmarketHistory": [
@@ -400,7 +425,32 @@
           "final": true,
           "tradingDays": 2,
           "trades": 2,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.6783281437125714,
+            "cumPct": 3.379989215630408
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "082740",
+          "name": "한화엔진",
+          "dayPct": 4.651162790697683,
+          "cumPct": 0.7179647260808553,
+          "net": {
+            "dayPct": 4.414027906976747,
+            "cumPct": 0.26089589702940064
+          },
+          "open": 23650,
+          "close": 24750,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 2,
+          "trades": 2
         }
       },
       "postmarketHistory": [
@@ -563,7 +613,32 @@
           "final": true,
           "tradingDays": 2,
           "trades": 2,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.6783281437125714,
+            "cumPct": 3.379989215630408
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "082740",
+          "name": "한화엔진",
+          "dayPct": 4.651162790697683,
+          "cumPct": 0.7179647260808553,
+          "net": {
+            "dayPct": 4.414027906976747,
+            "cumPct": 0.26089589702940064
+          },
+          "open": 23650,
+          "close": 24750,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-09",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 2,
+          "trades": 2
         }
       },
       "postmarketHistory": [
@@ -604,5 +679,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

@@ -128,7 +128,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 16,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 3.351939167862276,
+            "cumPct": 10.979599073651269
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": -5.1567431415788345,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -7.0792671525793605
+          },
+          "asOf": "2026-12-03",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 20,
+          "trades": 9
         }
       },
       "postmarketHistory": [
@@ -291,7 +311,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 18,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5446444444444447,
+            "cumPct": -5.054311691262015
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "051600",
+          "name": "한전KPS",
+          "dayPct": 3.5868005738880937,
+          "cumPct": 0.3313620892964053,
+          "net": {
+            "dayPct": 3.351939167862276,
+            "cumPct": -3.2544721155914447
+          },
+          "open": 34850,
+          "close": 36100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-03",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 20,
+          "trades": 16
         }
       },
       "postmarketHistory": [
@@ -452,7 +497,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 20,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5446444444444447,
+            "cumPct": -16.27626791614205
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "051600",
+          "name": "한전KPS",
+          "dayPct": 3.5868005738880937,
+          "cumPct": 31.838174126636854,
+          "net": {
+            "dayPct": 3.351939167862276,
+            "cumPct": 27.13101642646589
+          },
+          "open": 34850,
+          "close": 36100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-03",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 20,
+          "trades": 16
         }
       },
       "postmarketHistory": [
@@ -618,7 +688,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5446444444444447,
+            "cumPct": 12.735706424947946
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "051600",
+          "name": "한전KPS",
+          "dayPct": 3.5868005738880937,
+          "cumPct": -2.524800388352433,
+          "net": {
+            "dayPct": 3.351939167862276,
+            "cumPct": -3.6274832262703227
+          },
+          "open": 34850,
+          "close": 36100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-03",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 5,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -783,7 +878,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-172"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.5446444444444447,
+            "cumPct": -7.2542217572780565
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "051600",
+          "name": "한전KPS",
+          "dayPct": 3.5868005738880937,
+          "cumPct": 9.917764681648379,
+          "net": {
+            "dayPct": 3.351939167862276,
+            "cumPct": 8.923610193780295
+          },
+          "open": 34850,
+          "close": 36100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-03",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 5,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -842,5 +962,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T06:41:32.827Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

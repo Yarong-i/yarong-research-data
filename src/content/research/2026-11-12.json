@@ -120,7 +120,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.0451213114754059,
+            "cumPct": -0.7424513080759088
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": -2.3992823611403313,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.063349613713573
+          },
+          "asOf": "2026-11-12",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 5,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -269,7 +289,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.0451213114754059,
+            "cumPct": -0.7424513080759088
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "192080",
+          "name": "더블유게임즈",
+          "dayPct": -1.5306122448979553,
+          "cumPct": -4.4763376525413285,
+          "net": {
+            "dayPct": -1.754542857142852,
+            "cumPct": -5.342126996119612
+          },
+          "open": 58800,
+          "close": 57900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-12",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 5,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -433,7 +478,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 5,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.0451213114754059,
+            "cumPct": -0.7424513080759088
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "192080",
+          "name": "더블유게임즈",
+          "dayPct": -1.5306122448979553,
+          "cumPct": 0.8224439426016916,
+          "net": {
+            "dayPct": -1.754542857142852,
+            "cumPct": -0.09062839631288622
+          },
+          "open": 58800,
+          "close": 57900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-12",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 5,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -476,5 +546,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

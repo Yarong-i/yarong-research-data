@@ -1,0 +1,45 @@
+{
+  "model": "claude-sonnet-5",
+  "label": "Claude Sonnet 5 (운영)",
+  "short": "Sonnet",
+  "strategy": "second",
+  "asOf": "2026-12-23",
+  "startDate": "2026-11-06",
+  "cumulativePct": -2.7660423491013386,
+  "dayPct": 0,
+  "net": {
+    "dayPct": 0,
+    "cumPct": -6.8791488283074465
+  },
+  "role": "operating",
+  "tradingDays": 34,
+  "trades": 19,
+  "includesProvisional": [],
+  "unverifiedCorrections": [],
+  "stats": {
+    "days": 34,
+    "picks": 19,
+    "none": 12,
+    "failed": 3,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+      "meanPct": -0.11070304099229991,
+      "medianPct": 0,
+      "winPct": 47.368421052631575,
+      "profitFactor": 0.8976472061929615,
+      "mddPct": -9.855324074074067,
+      "exBest3Pct": -14.869512758426461
+    },
+    "net": {
+      "meanPct": -0.33766657929673755,
+      "medianPct": -0.22720000000000296,
+      "winPct": 47.368421052631575,
+      "profitFactor": 0.7183416552757739,
+      "mddPct": -10.831878153257502,
+      "exBest3Pct": -17.91383925851249
+    }
+  },
+  "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+  "source": "YATC ASK 2순위 연구 기록"
+}

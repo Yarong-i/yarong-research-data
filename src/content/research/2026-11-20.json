@@ -189,7 +189,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 11,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.2271999999999964,
+            "cumPct": 4.619253595796846
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "042660",
+          "name": "한화오션",
+          "dayPct": -2.4333719582850466,
+          "cumPct": -8.6538375981836,
+          "net": {
+            "dayPct": -2.655374275782159,
+            "cumPct": -9.687963735551708
+          },
+          "open": 43150,
+          "close": 42100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-20",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -439,7 +464,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 11,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.2271999999999964,
+            "cumPct": -1.3382901189239793
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "042660",
+          "name": "한화오션",
+          "dayPct": -2.4333719582850466,
+          "cumPct": -17.718874523811557,
+          "net": {
+            "dayPct": -2.655374275782159,
+            "cumPct": -19.204786417617047
+          },
+          "open": 43150,
+          "close": 42100,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-20",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 8
         }
       },
       "postmarketHistory": [
@@ -632,7 +682,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 11,
           "trades": 10,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.655374275782159,
+            "cumPct": -12.419580036709267
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "066570",
+          "name": "LG전자",
+          "dayPct": 0.15337423312884457,
+          "cumPct": 12.180772525462192,
+          "net": {
+            "dayPct": -0.07415337423312598,
+            "cumPct": 10.159547662560154
+          },
+          "open": 130400,
+          "close": 130600,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-20",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 8
         }
       },
       "postmarketHistory": [
@@ -715,5 +790,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

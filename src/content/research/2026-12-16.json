@@ -190,7 +190,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 29,
           "trades": 24,
-          "restatedBy": "POSTMARKET_CMP-235"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.8375143730886868,
+            "cumPct": 9.732579384600415
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "267260",
+          "name": "HD현대일렉트릭",
+          "dayPct": 7.302231237322521,
+          "cumPct": -0.3612969367621899,
+          "net": {
+            "dayPct": 7.059433671399601,
+            "cumPct": -3.7036364963249135
+          },
+          "open": 493000,
+          "close": 529000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 29,
+          "trades": 15
         }
       },
       "postmarketHistory": [
@@ -397,7 +422,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 29,
           "trades": 26,
-          "restatedBy": "POSTMARKET_CMP-235"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.059433671399601,
+            "cumPct": 10.10635373983282
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "028050",
+          "name": "삼성E&A",
+          "dayPct": -0.6116207951070374,
+          "cumPct": -6.099760556525602,
+          "net": {
+            "dayPct": -0.8375143730886868,
+            "cumPct": -11.08929569808027
+          },
+          "open": 65400,
+          "close": 65000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 29,
+          "trades": 24
         }
       },
       "postmarketHistory": [
@@ -578,7 +628,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 29,
           "trades": 27,
-          "restatedBy": "POSTMARKET_CMP-235"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.059433671399601,
+            "cumPct": -3.934231418627676
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "272210",
+          "name": "한화시스템",
+          "dayPct": 2.095808383233533,
+          "cumPct": 18.30468563194161,
+          "net": {
+            "dayPct": 1.8641317365269539,
+            "cumPct": 12.276988367634267
+          },
+          "open": 66800,
+          "close": 68200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 29,
+          "trades": 23
         }
       },
       "postmarketHistory": [
@@ -770,7 +845,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 14,
           "trades": 12,
-          "restatedBy": "POSTMARKET_CMP-235"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.059433671399601,
+            "cumPct": 20.39098192580253
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "034730",
+          "name": "SK",
+          "dayPct": 2.425373134328357,
+          "cumPct": -7.643798809352564,
+          "net": {
+            "dayPct": 2.1929925373134442,
+            "cumPct": -9.721871907011636
+          },
+          "open": 536000,
+          "close": 549000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 14,
+          "trades": 10
         }
       },
       "postmarketHistory": [
@@ -943,7 +1043,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 14,
           "trades": 13,
-          "restatedBy": "POSTMARKET_CMP-235"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.059433671399601,
+            "cumPct": 9.541046732378655
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "034730",
+          "name": "SK",
+          "dayPct": 2.425373134328357,
+          "cumPct": 2.5547268419431557,
+          "net": {
+            "dayPct": 2.1929925373134442,
+            "cumPct": -0.20639216476799893
+          },
+          "open": 536000,
+          "close": 549000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-16",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 14,
+          "trades": 12
         }
       },
       "postmarketHistory": [
@@ -1002,5 +1127,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T06:41:19.670Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

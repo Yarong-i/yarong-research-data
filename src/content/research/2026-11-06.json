@@ -192,7 +192,32 @@
           "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 5.144661663947802,
+            "cumPct": 5.144661663947803
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "251270",
+          "name": "넷마블",
+          "dayPct": 1.0204081632652962,
+          "cumPct": 1.0204081632652962,
+          "net": {
+            "dayPct": 0.7910285714285765,
+            "cumPct": 0.791028571428587
+          },
+          "open": 34300,
+          "close": 34650,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-06",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 1,
+          "trades": 1
         }
       },
       "postmarketHistory": [
@@ -429,7 +454,32 @@
           "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 5.144661663947802,
+            "cumPct": 5.144661663947803
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "282330",
+          "name": "BGF리테일",
+          "dayPct": -3.7583892617449655,
+          "cumPct": -3.7583892617449655,
+          "net": {
+            "dayPct": -3.9775613422818865,
+            "cumPct": -3.977561342281888
+          },
+          "open": 149000,
+          "close": 143400,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-06",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 1,
+          "trades": 1
         }
       },
       "postmarketHistory": [
@@ -592,7 +642,32 @@
           "closeStatus": "KIS_PATHS_AGREE_KRX_UNVERIFIED",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 5.144661663947802,
+            "cumPct": 5.144661663947803
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "282330",
+          "name": "BGF리테일",
+          "dayPct": -3.7583892617449655,
+          "cumPct": -3.7583892617449655,
+          "net": {
+            "dayPct": -3.9775613422818865,
+            "cumPct": -3.977561342281888
+          },
+          "open": 149000,
+          "close": 143400,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-06",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 1,
+          "trades": 1
         }
       },
       "postmarketHistory": [
@@ -634,5 +709,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

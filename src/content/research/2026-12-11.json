@@ -103,7 +103,27 @@
           "final": true,
           "tradingDays": 26,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 11.020116709816396
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "KRX 코스피200 명단이 오래됨: 기준일 2026-11-26, 15일 경과 (한도 14일)",
+          "dayPct": 0,
+          "cumPct": -3.9824107361026706,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -6.56833102137041
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 12
         }
       }
     },
@@ -166,7 +186,27 @@
           "final": true,
           "tradingDays": 26,
           "trades": 23,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 2.0901598891882367
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": -5.64412017572451,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -10.0460699665613
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 21
         }
       }
     },
@@ -229,7 +269,27 @@
           "final": true,
           "tradingDays": 26,
           "trades": 24,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.97622591173537
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": 14.466069662104907,
+          "net": {
+            "dayPct": 0,
+            "cumPct": 9.377299301965024
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 26,
+          "trades": 20
         }
       }
     },
@@ -292,7 +352,27 @@
           "final": true,
           "tradingDays": 11,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 13.10714153369943
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": -11.126439733217996,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -12.531766146670808
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 7
         }
       }
     },
@@ -355,10 +435,30 @@
           "final": true,
           "tradingDays": 11,
           "trades": 10,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 0.5844759164486346
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "운영 모델 실행이 근거 묶음 전에 끝남 (상태 UNIVERSE_UNAVAILABLE) - 같은 자료로 판단할 대상이 없어 모델 호출 없음",
+          "dayPct": 0,
+          "cumPct": -1.3124881802329735,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.312454394173081
+          },
+          "asOf": "2026-12-11",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 11,
+          "trades": 9
         }
       }
     }
   ],
-  "updatedAt": "2026-12-11T06:41:23.463Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

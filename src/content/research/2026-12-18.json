@@ -270,7 +270,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 31,
           "trades": 26,
-          "restatedBy": "POSTMARKET_CMP-249"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.40973446808510183,
+            "cumPct": 9.183919942213237
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "443060",
+          "name": "HD현대마린솔루션",
+          "dayPct": -0.05125576627370565,
+          "cumPct": -3.756728309844448,
+          "net": {
+            "dayPct": -0.27834628395695227,
+            "cumPct": -7.407793810381779
+          },
+          "open": 195100,
+          "close": 195000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 31,
+          "trades": 17
         }
       }
     },
@@ -454,7 +479,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 31,
           "trades": 28,
-          "restatedBy": "POSTMARKET_CMP-249"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.40973446808510183,
+            "cumPct": 9.555825437436427
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "004370",
+          "name": "농심",
+          "dayPct": -2.1770682148040676,
+          "cumPct": -7.881774529921149,
+          "net": {
+            "dayPct": -2.3996179970972276,
+            "cumPct": -13.172742089356626
+          },
+          "open": 344500,
+          "close": 337000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 31,
+          "trades": 26
         }
       }
     },
@@ -641,7 +691,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 31,
           "trades": 29,
-          "restatedBy": "POSTMARKET_CMP-249"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.40973446808510183,
+            "cumPct": -4.414557237249117
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "323410",
+          "name": "카카오뱅크",
+          "dayPct": 0.7058823529411784,
+          "cumPct": 15.1388148522563,
+          "net": {
+            "dayPct": 0.4771745882352972,
+            "cumPct": 8.776039550086768
+          },
+          "open": 21250,
+          "close": 21400,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 31,
+          "trades": 25
         }
       }
     },
@@ -738,7 +813,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-249"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.3996179970972276,
+            "cumPct": 16.43746722747943
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -10.745313028441473,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -12.952236224868885
+          },
+          "asOf": "2026-12-18",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 16,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -890,7 +985,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 15,
-          "restatedBy": "POSTMARKET_CMP-249"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.4771745882352972,
+            "cumPct": 9.066550242683036
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -0.8892751788683761,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.7772427872922676
+          },
+          "asOf": "2026-12-18",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 16,
+          "trades": 13
         }
       },
       "postmarketHistory": [
@@ -949,5 +1064,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T06:42:31.820Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

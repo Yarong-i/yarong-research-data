@@ -71,7 +71,27 @@
           "final": true,
           "tradingDays": 9,
           "trades": 7,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": -2.3402065383840043
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "추천 없음",
+          "dayPct": 0,
+          "cumPct": -6.375607894575353,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -7.224424982323341
+          },
+          "asOf": "2026-11-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 9,
+          "trades": 4
         }
       }
     },
@@ -125,7 +145,27 @@
           "final": true,
           "tradingDays": 9,
           "trades": 7,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": -7.901443774562866
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "추천 없음",
+          "dayPct": 0,
+          "cumPct": -15.666732439488573,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -17.0008482941012
+          },
+          "asOf": "2026-11-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 9,
+          "trades": 7
         }
       }
     },
@@ -212,7 +252,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 9,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.8220518628912062,
+            "cumPct": -10.895083218737135
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "NO_SECOND",
+          "detail": "모델이 1종목만 추천",
+          "dayPct": 0,
+          "cumPct": 4.084373873826053,
+          "net": {
+            "dayPct": 0,
+            "cumPct": 2.6740402564548793
+          },
+          "asOf": "2026-11-18",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 9,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -255,5 +315,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

@@ -168,7 +168,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 19,
           "trades": 15,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.637499516908204,
+            "cumPct": 7.38027749377812
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010140",
+          "name": "삼성중공업",
+          "dayPct": 0.3095975232198178,
+          "cumPct": -5.1567431415788345,
+          "net": {
+            "dayPct": 0.08173622291022622,
+            "cumPct": -7.0792671525793605
+          },
+          "open": 16150,
+          "close": 16200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 19,
+          "trades": 9
         }
       },
       "postmarketHistory": [
@@ -350,7 +375,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 19,
           "trades": 17,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.4865147169811306,
+            "cumPct": -7.410388106444055
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010140",
+          "name": "삼성중공업",
+          "dayPct": 0.3095975232198178,
+          "cumPct": -3.1427155453745304,
+          "net": {
+            "dayPct": 0.08173622291022622,
+            "cumPct": -6.392150294077892
+          },
+          "open": 16150,
+          "close": 16200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 19,
+          "trades": 15
         }
       },
       "postmarketHistory": [
@@ -530,7 +580,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 19,
           "trades": 18,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.4865147169811306,
+            "cumPct": -18.353871586909733
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010140",
+          "name": "삼성중공업",
+          "dayPct": 0.3095975232198178,
+          "cumPct": 27.273140396490135,
+          "net": {
+            "dayPct": 0.08173622291022622,
+            "cumPct": 23.007867535007833
+          },
+          "open": 16150,
+          "close": 16200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 19,
+          "trades": 15
         }
       },
       "postmarketHistory": [
@@ -719,7 +794,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 4,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.4865147169811306,
+            "cumPct": 9.938170867640682
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "000270",
+          "name": "기아",
+          "dayPct": -0.8080808080808133,
+          "cumPct": -5.899980430306995,
+          "net": {
+            "dayPct": -1.0335547474747397,
+            "cumPct": -6.753063803473247
+          },
+          "open": 99000,
+          "close": 98200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 4,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -884,7 +984,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 4,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-165"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.4865147169811306,
+            "cumPct": -9.555707423639493
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010140",
+          "name": "삼성중공업",
+          "dayPct": 0.3095975232198178,
+          "cumPct": 6.11174789904283,
+          "net": {
+            "dayPct": 0.08173622291022622,
+            "cumPct": 5.390969023685788
+          },
+          "open": 16150,
+          "close": 16200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-02",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 4,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -943,5 +1068,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T06:41:21.603Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

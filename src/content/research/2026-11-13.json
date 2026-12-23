@@ -130,7 +130,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.9103440963855318,
+            "cumPct": -2.6386120297290705
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 3종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -2.3992823611403313,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -3.063349613713573
+          },
+          "asOf": "2026-11-13",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 6,
+          "trades": 3
         }
       },
       "postmarketHistory": [
@@ -299,7 +319,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.9276051546391697,
+            "cumPct": -3.648320419949158
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "006800",
+          "name": "미래에셋증권",
+          "dayPct": -3.828828828828834,
+          "cumPct": -8.133775174853941,
+          "net": {
+            "dayPct": -4.047850450450455,
+            "cumPct": -9.173736134894007
+          },
+          "open": 22200,
+          "close": 21350,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-13",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 6,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -463,7 +508,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 5,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.9276051546391697,
+            "cumPct": -3.648320419949158
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "192080",
+          "name": "더블유게임즈",
+          "dayPct": 5.429071803852881,
+          "cumPct": 6.296166818644866,
+          "net": {
+            "dayPct": 5.1902753064798715,
+            "cumPct": 5.094943046892486
+          },
+          "open": 57100,
+          "close": 60200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-13",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 6,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -506,5 +576,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

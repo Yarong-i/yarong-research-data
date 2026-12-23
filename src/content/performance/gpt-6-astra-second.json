@@ -1,0 +1,45 @@
+{
+  "model": "gpt-6-astra",
+  "label": "GPT-6 Astra",
+  "short": "Astra",
+  "strategy": "second",
+  "asOf": "2026-12-23",
+  "startDate": "2026-11-06",
+  "cumulativePct": 19.253918133588478,
+  "dayPct": 0,
+  "net": {
+    "dayPct": 0,
+    "cumPct": 12.152899259777183
+  },
+  "role": "comparison",
+  "tradingDays": 34,
+  "trades": 27,
+  "includesProvisional": [],
+  "unverifiedCorrections": [],
+  "stats": {
+    "days": 34,
+    "picks": 27,
+    "none": 5,
+    "failed": 2,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+      "meanPct": 0.7095802863261814,
+      "medianPct": 0.3095975232198178,
+      "winPct": 55.55555555555556,
+      "profitFactor": 1.7088948826595194,
+      "mddPct": -13.278708657798022,
+      "exBest3Pct": -1.2158530719203031
+    },
+    "net": {
+      "meanPct": 0.4808646228345914,
+      "medianPct": 0.08173622291022622,
+      "winPct": 51.85185185185185,
+      "profitFactor": 1.43613742338591,
+      "mddPct": -14.844185160857693,
+      "exBest3Pct": -6.464209410121091
+    }
+  },
+  "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
+  "source": "YATC ASK 2순위 연구 기록"
+}

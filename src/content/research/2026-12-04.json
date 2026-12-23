@@ -134,7 +134,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 17,
-          "restatedBy": "POSTMARKET_CMP-179"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -6.04,
+            "cumPct": 4.276431289602733
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -5.1567431415788345,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -7.0792671525793605
+          },
+          "asOf": "2026-12-04",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 21,
+          "trades": 9
         }
       },
       "postmarketHistory": [
@@ -318,7 +338,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 19,
-          "restatedBy": "POSTMARKET_CMP-179"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.993428746177373,
+            "cumPct": -4.111093930347032
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "dayPct": -5.825242718446599,
+          "cumPct": -5.513183275128631,
+          "net": {
+            "dayPct": -6.04,
+            "cumPct": -9.097901999809721
+          },
+          "open": 257500,
+          "close": 242500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-04",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 21,
+          "trades": 17
         }
       },
       "postmarketHistory": [
@@ -498,7 +543,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 21,
           "trades": 20,
-          "restatedBy": "POSTMARKET_CMP-179"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.993428746177373,
+            "cumPct": -15.44453229424847
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "dayPct": -5.825242718446599,
+          "cumPct": 24.158280488192,
+          "net": {
+            "dayPct": -6.04,
+            "cumPct": 19.452303034307363
+          },
+          "open": 257500,
+          "close": 242500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-04",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 21,
+          "trades": 17
         }
       },
       "postmarketHistory": [
@@ -686,7 +756,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-179"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.993428746177373,
+            "cumPct": 13.855655339779528
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "dayPct": -5.825242718446599,
+          "cumPct": -8.202967356021219,
+          "net": {
+            "dayPct": -6.04,
+            "cumPct": -9.4483832394036
+          },
+          "open": 257500,
+          "close": 242500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-04",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 6,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -860,7 +955,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 6,
           "trades": 6,
-          "restatedBy": "POSTMARKET_CMP-179"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 1.8641317365269496,
+            "cumPct": -5.525318270766566
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "009540",
+          "name": "HD한국조선해양",
+          "dayPct": -5.825242718446599,
+          "cumPct": 3.514788098251387,
+          "net": {
+            "dayPct": -6.04,
+            "cumPct": 2.344624138075968
+          },
+          "open": 257500,
+          "close": 242500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-04",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 6,
+          "trades": 5
         }
       },
       "postmarketHistory": [
@@ -919,5 +1039,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T06:42:18.882Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

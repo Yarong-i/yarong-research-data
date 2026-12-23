@@ -264,7 +264,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 25,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.1668082862523528,
+            "cumPct": 11.020116709816396
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "285130",
+          "name": "SK케미칼",
+          "dayPct": -3.1847133757961776,
+          "cumPct": -3.9824107361026706,
+          "net": {
+            "dayPct": -3.405110828025484,
+            "cumPct": -6.56833102137041
+          },
+          "open": 47100,
+          "close": 45600,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 25,
+          "trades": 12
         }
       }
     },
@@ -372,7 +397,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 25,
           "trades": 23,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.1668082862523528,
+            "cumPct": 2.0901598891882367
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "285130",
+          "name": "SK케미칼",
+          "dayPct": -3.1847133757961776,
+          "cumPct": -5.64412017572451,
+          "net": {
+            "dayPct": -3.405110828025484,
+            "cumPct": -10.0460699665613
+          },
+          "open": 47100,
+          "close": 45600,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 25,
+          "trades": 21
         }
       },
       "postmarketHistory": [
@@ -552,7 +602,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 25,
           "trades": 24,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.1668082862523528,
+            "cumPct": -9.97622591173537
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "456040",
+          "name": "OCI",
+          "dayPct": -2.065404475043031,
+          "cumPct": 14.466069662104907,
+          "net": {
+            "dayPct": -2.2881927710843417,
+            "cumPct": 9.377299301965024
+          },
+          "open": 58100,
+          "close": 56900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-10",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 25,
+          "trades": 20
         }
       },
       "postmarketHistory": [
@@ -722,7 +797,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 10,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.1668082862523528,
+            "cumPct": 13.10714153369943
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "285130",
+          "name": "SK케미칼",
+          "dayPct": -3.1847133757961776,
+          "cumPct": -11.126439733217996,
+          "net": {
+            "dayPct": -3.405110828025484,
+            "cumPct": -12.531766146670808
+          },
+          "open": 47100,
+          "close": 45600,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-10",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 10,
+          "trades": 7
         }
       },
       "postmarketHistory": [
@@ -895,7 +995,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 10,
           "trades": 10,
-          "restatedBy": "POSTMARKET_CMP-207"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.1668082862523528,
+            "cumPct": 0.5844759164486346
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "456040",
+          "name": "OCI",
+          "dayPct": -2.065404475043031,
+          "cumPct": -1.3124881802329735,
+          "net": {
+            "dayPct": -2.2881927710843417,
+            "cumPct": -3.312454394173081
+          },
+          "open": 58100,
+          "close": 56900,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-10",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 10,
+          "trades": 9
         }
       },
       "postmarketHistory": [
@@ -954,5 +1079,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:41:23.463Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

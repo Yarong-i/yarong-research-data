@@ -103,7 +103,27 @@
           "final": true,
           "tradingDays": 16,
           "trades": 12,
-          "restatedBy": "POSTMARKET_CMP-137"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0,
+            "cumPct": 10.370580308729949
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "RUN_FAILED",
+          "detail": "제한 시간 300초를 넘겼습니다 - 형식 검사 실패로 답변을 1번 다시 만들었습니다 - picks[0].risks[0].evidence_ids 항목 부족 (0 < 1)",
+          "dayPct": 0,
+          "cumPct": -8.145888595022422,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.59788815957655
+          },
+          "asOf": "2026-11-27",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 16,
+          "trades": 7
         }
       }
     },
@@ -219,7 +239,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 14,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -7.199852173913037,
+            "cumPct": -4.998652472983201
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "002380",
+          "name": "KCC",
+          "dayPct": 4.626865671641789,
+          "cumPct": -6.195336480699664,
+          "net": {
+            "dayPct": 4.389782686567163,
+            "cumPct": -8.929395637119919
+          },
+          "open": 335000,
+          "close": 350500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-27",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 16,
+          "trades": 13
         }
       },
       "postmarketHistory": [
@@ -388,7 +433,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 16,
           "trades": 15,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -7.199852173913037,
+            "cumPct": -17.534369313955878
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "002380",
+          "name": "KCC",
+          "dayPct": 4.626865671641789,
+          "cumPct": 26.477527388720578,
+          "net": {
+            "dayPct": 4.389782686567163,
+            "cumPct": 22.7961652865347
+          },
+          "open": 335000,
+          "close": 350500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-27",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 16,
+          "trades": 13
         }
       },
       "postmarketHistory": [
@@ -579,7 +649,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 6.9848502369668175,
+            "cumPct": 6.984850236966822
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "278470",
+          "name": "에이피알",
+          "dayPct": -6.987577639751552,
+          "cumPct": -6.987577639751552,
+          "net": {
+            "dayPct": -7.199852173913037,
+            "cumPct": -7.199852173913035
+          },
+          "open": 322000,
+          "close": 299500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-27",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 1,
+          "trades": 1
         }
       },
       "postmarketHistory": [
@@ -743,7 +838,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 1,
           "trades": 1,
-          "restatedBy": "POSTMARKET_CMP-144"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -7.199852173913037,
+            "cumPct": -7.199852173913035
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "002380",
+          "name": "KCC",
+          "dayPct": 4.626865671641789,
+          "cumPct": 4.626865671641789,
+          "net": {
+            "dayPct": 4.389782686567163,
+            "cumPct": 4.389782686567156
+          },
+          "open": 335000,
+          "close": 350500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-27",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 1,
+          "trades": 1
         }
       },
       "postmarketHistory": [
@@ -802,5 +922,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T06:41:17.196Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

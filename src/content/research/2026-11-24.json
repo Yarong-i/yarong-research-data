@@ -189,7 +189,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 13,
           "trades": 11,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 6.163062068965508,
+            "cumPct": 10.19855767930573
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -8.145888595022422,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.392026844567402
+          },
+          "asOf": "2026-11-24",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 13,
+          "trades": 6
         }
       }
     },
@@ -305,7 +325,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 13,
           "trades": 11,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 4.961692800000001,
+            "cumPct": 0.7639024227110269
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "042660",
+          "name": "한화오션",
+          "dayPct": 6.403940886699511,
+          "cumPct": -11.962798218567972,
+          "net": {
+            "dayPct": 6.163062068965508,
+            "cumPct": -13.944258518688812
+          },
+          "open": 40600,
+          "close": 43200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-24",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 13,
+          "trades": 10
         }
       },
       "postmarketHistory": [
@@ -473,7 +518,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 13,
           "trades": 12,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 2.639767597765368,
+            "cumPct": -12.532201068908277
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "042660",
+          "name": "한화오션",
+          "dayPct": 6.403940886699511,
+          "cumPct": 18.701215715638895,
+          "net": {
+            "dayPct": 6.163062068965508,
+            "cumPct": 16.03431347274087
+          },
+          "open": 40600,
+          "close": 43200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-24",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 13,
+          "trades": 10
         }
       },
       "postmarketHistory": [
@@ -518,5 +588,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

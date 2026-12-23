@@ -132,7 +132,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 10,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.3701736363636385,
+            "cumPct": 4.8574898126511945
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -6.375607894575353,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -7.224424982323341
+          },
+          "asOf": "2026-11-19",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 10,
+          "trades": 4
         }
       },
       "postmarketHistory": [
@@ -270,7 +290,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 10,
           "trades": 8,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 7.3701736363636385,
+            "cumPct": -1.1136202641641613
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -15.666732439488573,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -17.0008482941012
+          },
+          "asOf": "2026-11-19",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 10,
+          "trades": 7
         }
       },
       "postmarketHistory": [
@@ -419,7 +459,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 10,
           "trades": 9,
-          "restatedBy": "POSTMARKET_CMP-122"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.9702367999999939,
+            "cumPct": -10.030554525515956
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "352820",
+          "name": "하이브",
+          "dayPct": 7.613636363636367,
+          "cumPct": 12.008979611946913,
+          "net": {
+            "dayPct": 7.3701736363636385,
+            "cumPct": 10.241295302825492
+          },
+          "open": 176000,
+          "close": 189400,
+          "priceBasis": "10:00 분봉 시가(시가 단일가 포함) → 16:30 종가 단일가 분봉(KIS 원본 시각 163000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-11-19",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 10,
+          "trades": 7
         }
       },
       "postmarketHistory": [
@@ -463,5 +528,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-25T21:35:46.519Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

@@ -282,7 +282,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 28,
           "trades": 23,
-          "restatedBy": "POSTMARKET_CMP-228"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.7945256544502513,
+            "cumPct": 10.659367492519301
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "dayPct": -1.7899761336515496,
+          "cumPct": -7.142002627266086,
+          "net": {
+            "dayPct": -2.0133527446300654,
+            "cumPct": -10.053359894243318
+          },
+          "open": 419000,
+          "close": 411500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-15",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 28,
+          "trades": 14
         }
       }
     },
@@ -482,7 +507,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 28,
           "trades": 25,
-          "restatedBy": "POSTMARKET_CMP-228"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.0446452732003366,
+            "cumPct": 2.8460080199800064
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "336260",
+          "name": "두산퓨얼셀",
+          "dayPct": -1.5706806282722474,
+          "cumPct": -5.521912929181139,
+          "net": {
+            "dayPct": -1.7945256544502513,
+            "cumPct": -10.338366631472773
+          },
+          "open": 28650,
+          "close": 28200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-15",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 28,
+          "trades": 23
         }
       }
     },
@@ -678,7 +728,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 28,
           "trades": 26,
-          "restatedBy": "POSTMARKET_CMP-228"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -1.7945256544502513,
+            "cumPct": -10.268749528201726
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "dayPct": -1.7899761336515496,
+          "cumPct": 15.876143698148093,
+          "net": {
+            "dayPct": -2.0133527446300654,
+            "cumPct": 10.222299501889754
+          },
+          "open": 419000,
+          "close": 411500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-15",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 28,
+          "trades": 22
         }
       }
     },
@@ -883,7 +958,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 13,
           "trades": 11,
-          "restatedBy": "POSTMARKET_CMP-228"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -2.0446452732003366,
+            "cumPct": 12.452474104544397
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "336260",
+          "name": "두산퓨얼셀",
+          "dayPct": -1.5706806282722474,
+          "cumPct": -9.830739821152957,
+          "net": {
+            "dayPct": -1.7945256544502513,
+            "cumPct": -11.659179507806893
+          },
+          "open": 28650,
+          "close": 28200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-15",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 13,
+          "trades": 9
         }
       }
     },
@@ -1000,7 +1100,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 13,
           "trades": 12,
-          "restatedBy": "POSTMARKET_CMP-228"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.22364216867471584,
+            "cumPct": 2.317977011344863
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "336260",
+          "name": "두산퓨얼셀",
+          "dayPct": -1.5706806282722474,
+          "cumPct": 0.12629068721590198,
+          "net": {
+            "dayPct": -1.7945256544502513,
+            "cumPct": -2.3478955283605774
+          },
+          "open": 28650,
+          "close": 28200,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-15",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 13,
+          "trades": 11
         }
       },
       "postmarketHistory": [
@@ -1059,5 +1184,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T06:41:23.509Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }

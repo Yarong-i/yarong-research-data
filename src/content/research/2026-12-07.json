@@ -166,7 +166,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 22,
           "trades": 18,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.5963235511713836,
+            "cumPct": 3.6546063715017896
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "006260",
+          "name": "LS",
+          "dayPct": 1.1210762331838486,
+          "cumPct": -4.09347793016156,
+          "net": {
+            "dayPct": 0.8914816143497827,
+            "cumPct": -6.250895903325537
+          },
+          "open": 223000,
+          "close": 225500,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 22,
+          "trades": 10
         }
       },
       "postmarketHistory": [
@@ -354,7 +379,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 22,
           "trades": 20,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.5963235511713836,
+            "cumPct": -4.682902060200977
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "036570",
+          "name": "NC",
+          "dayPct": 1.195002715915261,
+          "cumPct": -4.384063249084546,
+          "net": {
+            "dayPct": 0.9652501901140806,
+            "cumPct": -8.220469326045187
+          },
+          "open": 184100,
+          "close": 186300,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 22,
+          "trades": 18
         }
       },
       "postmarketHistory": [
@@ -536,7 +586,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 22,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.5963235511713836,
+            "cumPct": -15.948756461980985
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010120",
+          "name": "LS ELECTRIC",
+          "dayPct": -4.49438202247191,
+          "cumPct": 18.57813305052045,
+          "net": {
+            "dayPct": -4.711982022471899,
+            "cumPct": 13.823731989902143
+          },
+          "open": 160200,
+          "close": 153000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 22,
+          "trades": 18
         }
       },
       "postmarketHistory": [
@@ -687,7 +762,27 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 7,
           "trades": 7,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": 0.9652501901140806,
+            "cumPct": 14.954647269402388
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -8.202967356021219,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -9.4483832394036
+          },
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 7,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -861,7 +956,32 @@
           "closeStatus": "KIS_AUCTION",
           "tradingDays": 7,
           "trades": 7,
-          "restatedBy": "POSTMARKET_CMP-186"
+          "restatedBy": "POSTMARKET_CMP-263",
+          "net": {
+            "dayPct": -0.5963235511713836,
+            "cumPct": -6.0886930478122
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "010120",
+          "name": "LS ELECTRIC",
+          "dayPct": -4.49438202247191,
+          "cumPct": -1.1375619286363103,
+          "net": {
+            "dayPct": -4.711982022471899,
+            "cumPct": -2.4778361522766024
+          },
+          "open": 160200,
+          "close": 153000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+          "closeStatus": "KIS_AUCTION",
+          "asOf": "2026-12-07",
+          "startDate": "2026-11-27",
+          "final": true,
+          "tradingDays": 7,
+          "trades": 6
         }
       },
       "postmarketHistory": [
@@ -920,5 +1040,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T06:41:18.281Z"
+  "updatedAt": "2026-12-23T14:45:49.317Z"
 }
