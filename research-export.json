@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-22T23:33:04.196810+00:00",
+ "exportedAt": "2026-12-23T06:41:02.505118+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -15843,25 +15843,25 @@
        {
         "ticker": "012450",
         "name": "한화에어로스페이스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 700000.0,
         "close": 726000.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        },
        {
         "ticker": "006260",
         "name": "LS",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 223500.0,
         "close": 222500.0,
         "prevClose": 226500.0,
-        "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
-        "closeStatus": "PROVISIONAL_UNCONFIRMED"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-22T06:40:27.241617+00:00",
-      "revision": "f1810fa97361ff95"
+      "revision": "f056f64f7d81bdcd"
      },
      "strategy": {
       "base": {
@@ -15962,15 +15962,15 @@
        {
         "ticker": "012450",
         "name": "한화에어로스페이스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 700000.0,
         "close": 726000.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-      "revision": "f4b6f3528d2e2b97"
+      "revision": "9132a720d80bd6ba"
      },
      "strategy": {
       "base": {
@@ -16070,15 +16070,15 @@
        {
         "ticker": "006260",
         "name": "LS",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 223500.0,
         "close": 222500.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-      "revision": "3f812817f6e2bb2f"
+      "revision": "883b08dd6142f5f4"
      },
      "strategy": {
       "base": {
@@ -16162,15 +16162,15 @@
        {
         "ticker": "012450",
         "name": "한화에어로스페이스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 700000.0,
         "close": 726000.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-      "revision": "677ad62fa08436a4"
+      "revision": "2a956e87742134ad"
      },
      "strategy": {
       "base": {
@@ -16273,15 +16273,15 @@
        {
         "ticker": "012450",
         "name": "한화에어로스페이스",
-        "status": "provisional",
+        "status": "confirmed",
         "open": 700000.0,
         "close": 726000.0,
-        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-        "closeStatus": "PROVISIONAL"
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+        "closeStatus": "KIS_AUCTION"
        }
       ],
       "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-      "revision": "718030180c332475"
+      "revision": "d39fbe7753bfeab5"
      },
      "strategy": {
       "base": {
@@ -16378,8 +16378,20 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "012450",
+        "name": "한화에어로스페이스",
+        "status": "provisional",
+        "open": 730000.0,
+        "close": 742000.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "publishedAt": "2026-12-23T06:40:47.901930+00:00",
+      "revision": "3de5b70fff603990"
      }
     },
     {
@@ -16430,8 +16442,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "336260",
+        "name": "두산퓨얼셀",
+        "status": "provisional",
+        "open": 28400.0,
+        "close": 28350.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "9e72b2a0af472d99"
      }
     },
     {
@@ -16487,8 +16510,19 @@
       "rankStatus": "모델 순위 확인"
      },
      "postmarket": {
-      "status": "pending",
-      "results": []
+      "status": "reviewed",
+      "results": [
+       {
+        "ticker": "336260",
+        "name": "두산퓨얼셀",
+        "status": "provisional",
+        "open": 28400.0,
+        "close": 28350.0,
+        "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+        "closeStatus": "PROVISIONAL"
+       }
+      ],
+      "revision": "9e72b2a0af472d99"
      }
     },
     {
@@ -16644,9 +16678,7 @@
    "role": "operating",
    "tradingDays": 33,
    "trades": 28,
-   "includesProvisional": [
-    "2026-12-22"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -16679,9 +16711,7 @@
    "role": "comparison",
    "tradingDays": 33,
    "trades": 30,
-   "includesProvisional": [
-    "2026-12-22"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -16714,9 +16744,7 @@
    "role": "comparison",
    "tradingDays": 33,
    "trades": 31,
-   "includesProvisional": [
-    "2026-12-22"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [
     "2026-11-06"
    ],
@@ -16749,9 +16777,7 @@
    "role": "comparison",
    "tradingDays": 18,
    "trades": 16,
-   "includesProvisional": [
-    "2026-12-22"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-256)"
@@ -16782,9 +16808,7 @@
    "role": "comparison",
    "tradingDays": 18,
    "trades": 17,
-   "includesProvisional": [
-    "2026-12-22"
-   ],
+   "includesProvisional": [],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
    "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-256)"
