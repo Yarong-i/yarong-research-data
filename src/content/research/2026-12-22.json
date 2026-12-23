@@ -2,7 +2,33 @@
   "date": "2026-12-22",
   "market": "open",
   "registeredAt": "2026-12-21T23:30:19.332Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-23T06:41:02.505118+00:00",
+      "ticker": "claude-sonnet-5:012450",
+      "note": "Sonnet 장후 값 갱신: 012450 종가 726,000원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 006260 종가 222,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL_UNCONFIRMED → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-23T06:41:02.505118+00:00",
+      "ticker": "claude-opus-5-5:012450",
+      "note": "Opus 장후 값 갱신: 012450 종가 726,000원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-23T06:41:02.505118+00:00",
+      "ticker": "gpt-6-astra:006260",
+      "note": "Astra 장후 값 갱신: 006260 종가 222,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-23T06:41:02.505118+00:00",
+      "ticker": "claude-fable-5-2:012450",
+      "note": "Fable 장후 값 갱신: 012450 종가 726,000원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    },
+    {
+      "at": "2026-12-23T06:41:02.505118+00:00",
+      "ticker": "gpt-6.2-astra:012450",
+      "note": "Astra 6.2 장후 값 갱신: 012450 종가 726,000원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -86,25 +112,25 @@
           {
             "ticker": "012450",
             "name": "한화에어로스페이스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 700000,
             "close": 726000,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           },
           {
             "ticker": "006260",
             "name": "LS",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 223500,
             "close": 222500,
             "prevClose": 226500,
-            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
-            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-22T06:40:27.241617+00:00",
-        "revision": "f1810fa97361ff95"
+        "revision": "f056f64f7d81bdcd"
       },
       "strategy": {
         "base": {
@@ -137,7 +163,71 @@
           "trades": 28,
           "restatedBy": "POSTMARKET_CMP-256"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-23T06:41:02.505118+00:00",
+          "revision": "f1810fa97361ff95",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "012450",
+                "name": "한화에어로스페이스",
+                "status": "provisional",
+                "open": 700000,
+                "close": 726000,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              },
+              {
+                "ticker": "006260",
+                "name": "LS",
+                "status": "provisional",
+                "open": 223500,
+                "close": 222500,
+                "prevClose": 226500,
+                "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+                "closeStatus": "PROVISIONAL_UNCONFIRMED"
+              }
+            ],
+            "publishedAt": "2026-12-22T06:40:27.241617+00:00",
+            "revision": "f1810fa97361ff95"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "012450",
+              "name": "한화에어로스페이스",
+              "dayPct": 3.7142857142857144,
+              "cumPct": 23.509827955171026,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.7142857142857144,
+                  "cumPct": 23.509827955171026
+                },
+                "0.5": {
+                  "dayPct": 1.8571428571428572,
+                  "cumPct": 11.608954492626534
+                },
+                "0.3": {
+                  "dayPct": 1.1142857142857143,
+                  "cumPct": 6.923042813439495
+                }
+              },
+              "asOf": "2026-12-22",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 33,
+              "trades": 28,
+              "restatedBy": "POSTMARKET_CMP-256"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -205,15 +295,15 @@
           {
             "ticker": "012450",
             "name": "한화에어로스페이스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 700000,
             "close": 726000,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-        "revision": "f4b6f3528d2e2b97"
+        "revision": "9132a720d80bd6ba"
       },
       "strategy": {
         "base": {
@@ -246,7 +336,61 @@
           "trades": 30,
           "restatedBy": "POSTMARKET_CMP-256"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-23T06:41:02.505118+00:00",
+          "revision": "f4b6f3528d2e2b97",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "012450",
+                "name": "한화에어로스페이스",
+                "status": "provisional",
+                "open": 700000,
+                "close": 726000,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-22T06:40:38.813695+00:00",
+            "revision": "f4b6f3528d2e2b97"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "012450",
+              "name": "한화에어로스페이스",
+              "dayPct": 3.7142857142857144,
+              "cumPct": 22.891125095010413,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.7142857142857144,
+                  "cumPct": 22.891125095010413
+                },
+                "0.5": {
+                  "dayPct": 1.8571428571428572,
+                  "cumPct": 11.365671739011951
+                },
+                "0.3": {
+                  "dayPct": 1.1142857142857143,
+                  "cumPct": 6.791518811582353
+                }
+              },
+              "asOf": "2026-12-22",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 33,
+              "trades": 30,
+              "restatedBy": "POSTMARKET_CMP-256"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra",
@@ -313,15 +457,15 @@
           {
             "ticker": "006260",
             "name": "LS",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 223500,
             "close": 222500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-        "revision": "3f812817f6e2bb2f"
+        "revision": "883b08dd6142f5f4"
       },
       "strategy": {
         "base": {
@@ -354,7 +498,61 @@
           "trades": 31,
           "restatedBy": "POSTMARKET_CMP-256"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-23T06:41:02.505118+00:00",
+          "revision": "3f812817f6e2bb2f",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "006260",
+                "name": "LS",
+                "status": "provisional",
+                "open": 223500,
+                "close": 222500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-22T06:40:38.813695+00:00",
+            "revision": "3f812817f6e2bb2f"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "006260",
+              "name": "LS",
+              "dayPct": -0.4474272930648726,
+              "cumPct": 3.154064426620562,
+              "exposures": {
+                "1.0": {
+                  "dayPct": -0.4474272930648726,
+                  "cumPct": 3.154064426620562
+                },
+                "0.5": {
+                  "dayPct": -0.2237136465324363,
+                  "cumPct": 1.9506628236678258
+                },
+                "0.3": {
+                  "dayPct": -0.13422818791946178,
+                  "cumPct": 1.2589679196242987
+                }
+              },
+              "asOf": "2026-12-22",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 33,
+              "trades": 31,
+              "restatedBy": "POSTMARKET_CMP-256"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -405,15 +603,15 @@
           {
             "ticker": "012450",
             "name": "한화에어로스페이스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 700000,
             "close": 726000,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-        "revision": "677ad62fa08436a4"
+        "revision": "2a956e87742134ad"
       },
       "strategy": {
         "base": {
@@ -446,7 +644,61 @@
           "trades": 16,
           "restatedBy": "POSTMARKET_CMP-256"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-23T06:41:02.505118+00:00",
+          "revision": "677ad62fa08436a4",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "012450",
+                "name": "한화에어로스페이스",
+                "status": "provisional",
+                "open": 700000,
+                "close": 726000,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-22T06:40:38.813695+00:00",
+            "revision": "677ad62fa08436a4"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "012450",
+              "name": "한화에어로스페이스",
+              "dayPct": 3.7142857142857144,
+              "cumPct": 28.16776132896328,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.7142857142857144,
+                  "cumPct": 28.16776132896328
+                },
+                "0.5": {
+                  "dayPct": 1.8571428571428572,
+                  "cumPct": 13.44316309410656
+                },
+                "0.3": {
+                  "dayPct": 1.1142857142857143,
+                  "cumPct": 7.915860945812625
+                }
+              },
+              "asOf": "2026-12-22",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 18,
+              "trades": 16,
+              "restatedBy": "POSTMARKET_CMP-256"
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -516,15 +768,15 @@
           {
             "ticker": "012450",
             "name": "한화에어로스페이스",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 700000,
             "close": 726000,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-22T06:40:38.813695+00:00",
-        "revision": "718030180c332475"
+        "revision": "d39fbe7753bfeab5"
       },
       "strategy": {
         "base": {
@@ -557,8 +809,62 @@
           "trades": 17,
           "restatedBy": "POSTMARKET_CMP-256"
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-23T06:41:02.505118+00:00",
+          "revision": "718030180c332475",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "012450",
+                "name": "한화에어로스페이스",
+                "status": "provisional",
+                "open": 700000,
+                "close": 726000,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-22T06:40:38.813695+00:00",
+            "revision": "718030180c332475"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "012450",
+              "name": "한화에어로스페이스",
+              "dayPct": 3.7142857142857144,
+              "cumPct": 18.77807564442684,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 3.7142857142857144,
+                  "cumPct": 18.77807564442684
+                },
+                "0.5": {
+                  "dayPct": 1.8571428571428572,
+                  "cumPct": 9.282001841138232
+                },
+                "0.3": {
+                  "dayPct": 1.1142857142857143,
+                  "cumPct": 5.539952679747562
+                }
+              },
+              "asOf": "2026-12-22",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 18,
+              "trades": 17,
+              "restatedBy": "POSTMARKET_CMP-256"
+            }
+          }
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-22T06:41:23.465Z"
+  "updatedAt": "2026-12-23T06:41:35.221Z"
 }
