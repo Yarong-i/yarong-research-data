@@ -3,59 +3,59 @@
   "label": "GPT-6.2 Astra",
   "short": "Astra 6.2",
   "strategy": "base",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "startDate": "2026-11-27",
-  "cumulativePct": 18.568959314066923,
-  "dayPct": -0.17605633802817433,
+  "cumulativePct": 16.239926184683462,
+  "dayPct": -1.9642857142857184,
   "exposures": {
     "1.0": {
-      "cumulativePct": 18.568959314066923,
-      "dayPct": -0.17605633802817433
+      "cumulativePct": 16.239926184683462,
+      "dayPct": -1.9642857142857184
     },
     "0.5": {
-      "cumulativePct": 9.185802895855533,
-      "dayPct": -0.08802816901408717
+      "cumulativePct": 8.113442331699794,
+      "dayPct": -0.9821428571428592
     },
     "0.3": {
-      "cumulativePct": 5.484209746994173,
-      "dayPct": -0.05281690140845229
+      "cumulativePct": 4.862606368127964,
+      "dayPct": -0.5892857142857155
     }
   },
   "role": "comparison",
-  "tradingDays": 19,
-  "trades": 18,
+  "tradingDays": 20,
+  "trades": 19,
   "includesProvisional": [
-    "2026-12-23"
+    "2026-12-24"
   ],
   "unverifiedCorrections": [],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-273)",
   "net": {
-    "dayPct": -0.4028802816901333,
-    "cumPct": 13.814957250630954
+    "dayPct": -2.187289999999991,
+    "cumPct": 11.32549407218364
   },
   "stats": {
-    "days": 19,
-    "picks": 18,
+    "days": 20,
+    "picks": 19,
     "none": 0,
     "failed": 1,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": 1.0073531504176214,
-      "medianPct": 0.5788447909284233,
-      "winPct": 55.55555555555556,
-      "profitFactor": 2.4676261854288053,
+      "meanPct": 0.8509511049069193,
+      "medianPct": 0.45180722891566827,
+      "winPct": 52.63157894736842,
+      "profitFactor": 2.129120412520377,
       "mddPct": -8.727885646522548,
-      "exBest3Pct": -2.3457397330033936
+      "exBest3Pct": -4.2639484168194075
     },
     "net": {
-      "meanPct": 0.7780014440883352,
-      "medianPct": 0.35040837845500655,
-      "winPct": 55.55555555555556,
-      "profitFactor": 1.9899568297668977,
+      "meanPct": 0.6219334733468443,
+      "medianPct": 0.22364216867471584,
+      "winPct": 52.63157894736842,
+      "profitFactor": 1.7234712258833063,
       "mddPct": -9.555707423639493,
-      "exBest3Pct": -5.62174183135401
+      "exBest3Pct": -7.686068034450977
     }
   }
 }

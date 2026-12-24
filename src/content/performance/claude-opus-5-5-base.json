@@ -3,61 +3,61 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "base",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "startDate": "2026-11-06",
-  "cumulativePct": 22.67476748040651,
-  "dayPct": -0.17605633802817433,
+  "cumulativePct": 20.265084547755663,
+  "dayPct": -1.9642857142857184,
   "exposures": {
     "1.0": {
-      "cumulativePct": 22.67476748040651,
-      "dayPct": -0.17605633802817433
+      "cumulativePct": 20.265084547755663,
+      "dayPct": -1.9642857142857184
     },
     "0.5": {
-      "cumulativePct": 11.267638577269846,
-      "dayPct": -0.08802816901408717
+      "cumulativePct": 10.174831412671658,
+      "dayPct": -0.9821428571428592
     },
     "0.3": {
-      "cumulativePct": 6.735114840379075,
-      "dayPct": -0.05281690140845229
+      "cumulativePct": 6.106140056498255,
+      "dayPct": -0.5892857142857155
     }
   },
   "role": "comparison",
-  "tradingDays": 34,
-  "trades": 31,
+  "tradingDays": 35,
+  "trades": 32,
   "includesProvisional": [
-    "2026-12-23"
+    "2026-12-24"
   ],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-263)",
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-273)",
   "net": {
-    "dayPct": -0.4028802816901333,
-    "cumPct": 14.325533914610356
+    "dayPct": -2.187289999999991,
+    "cumPct": 11.82490294384948
   },
   "stats": {
-    "days": 34,
-    "picks": 31,
+    "days": 35,
+    "picks": 32,
     "none": 1,
     "failed": 2,
     "open": 0,
     "smallSample": false,
     "gross": {
-      "meanPct": 0.7191442340055105,
-      "medianPct": -0.17605633802817433,
-      "winPct": 45.16129032258064,
-      "profitFactor": 1.7849584143854467,
+      "meanPct": 0.6352870481214097,
+      "medianPct": -0.19743735938607676,
+      "winPct": 43.75,
+      "profitFactor": 1.6694914346553262,
       "mddPct": -11.202703142152226,
-      "exBest3Pct": -2.625171936806503
+      "exBest3Pct": -4.537891773762093
     },
     "net": {
-      "meanPct": 0.49040814192168014,
-      "medianPct": -0.4028802816901333,
-      "winPct": 45.16129032258064,
-      "profitFactor": 1.4720944293381717,
+      "meanPct": 0.40673007498662794,
+      "medianPct": -0.4242156331864271,
+      "winPct": 43.75,
+      "profitFactor": 1.3784651524703604,
       "mddPct": -12.40776776685748,
-      "exBest3Pct": -8.633905295927491
+      "exBest3Pct": -10.632346748780197
     }
   }
 }

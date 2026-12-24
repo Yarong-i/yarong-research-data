@@ -11,7 +11,8 @@
       "PREMARKET_CMP_FABLE-268",
       "PREMARKET_CMP_ASTRA62-267",
       "PREMARKET_CMP_OPUS-270",
-      "PREMARKET_CMP_SONNET56-271"
+      "PREMARKET_CMP_SONNET56-271",
+      "POSTMARKET_CMP-273"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -25,7 +26,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-266"
+        "PREMARKET-266",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -66,8 +68,72 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "112610",
+            "name": "씨에스윈드",
+            "status": "provisional",
+            "open": 43500,
+            "close": 42800,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:25.065251+00:00",
+        "revision": "39b9ee8c60dd1da1"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": 23.519940553271578,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.6091954022988464,
+              "cumPct": 23.519940553271578
+            },
+            "0.5": {
+              "dayPct": -0.8045977011494232,
+              "cumPct": 11.620904435793733
+            },
+            "0.3": {
+              "dayPct": -0.4827586206896539,
+              "cumPct": 6.931608778513243
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 35,
+          "trades": 30,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": 15.375441949990499
+          }
+        },
+        "second": {
+          "executed": false,
+          "category": "EXCLUDED",
+          "detail": "제안 2종목 중 1종목만 근거 점검 통과",
+          "dayPct": 0,
+          "cumPct": -2.7660423491013386,
+          "net": {
+            "dayPct": 0,
+            "cumPct": -6.8791488283074465
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-06",
+          "final": true,
+          "tradingDays": 35,
+          "trades": 19
+        }
       }
     },
     {
@@ -77,7 +143,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-270"
+        "PREMARKET_CMP_OPUS-270",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -130,8 +197,77 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 56000,
+            "close": 54900,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:38.525677+00:00",
+        "revision": "5f76db2f1e52ea30"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "034020",
+          "name": "두산에너빌리티",
+          "dayPct": -1.9642857142857184,
+          "cumPct": 20.265084547755663,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.9642857142857184,
+              "cumPct": 20.265084547755663
+            },
+            "0.5": {
+              "dayPct": -0.9821428571428592,
+              "cumPct": 10.174831412671658
+            },
+            "0.3": {
+              "dayPct": -0.5892857142857155,
+              "cumPct": 6.106140056498255
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 35,
+          "trades": 32,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -2.187289999999991,
+            "cumPct": 11.82490294384948
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": -5.1155227033541255,
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": -11.173235679614745
+          },
+          "open": 43500,
+          "close": 42800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-06",
+          "final": false,
+          "tradingDays": 35,
+          "trades": 29
+        }
       }
     },
     {
@@ -141,7 +277,8 @@
       "short": "Astra 6.3",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA63-269"
+        "PREMARKET_CMP_ASTRA63-269",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -198,8 +335,77 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 56000,
+            "close": 54900,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:38.525677+00:00",
+        "revision": "ca2a8242df4e5edb"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "034020",
+          "name": "두산에너빌리티",
+          "dayPct": -1.9642857142857184,
+          "cumPct": -1.9642857142857184,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.9642857142857184,
+              "cumPct": -1.9642857142857184
+            },
+            "0.5": {
+              "dayPct": -0.9821428571428592,
+              "cumPct": -0.9821428571428648
+            },
+            "0.3": {
+              "dayPct": -0.5892857142857155,
+              "cumPct": -0.5892857142857033
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-12-24",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 1,
+          "trades": 1,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -2.187289999999991,
+            "cumPct": -2.187289999999986
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": -1.6091954022988464,
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": -1.832958160919529
+          },
+          "open": 43500,
+          "close": 42800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-24",
+          "startDate": "2026-12-24",
+          "final": false,
+          "tradingDays": 1,
+          "trades": 1
+        }
       }
     },
     {
@@ -209,7 +415,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-268"
+        "PREMARKET_CMP_FABLE-268",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -267,8 +474,77 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 56000,
+            "close": 54900,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:38.525677+00:00",
+        "revision": "5dba2bca20c54981"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "034020",
+          "name": "두산에너빌리티",
+          "dayPct": -1.9642857142857184,
+          "cumPct": 32.82433415375596,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.9642857142857184,
+              "cumPct": 32.82433415375596
+            },
+            "0.5": {
+              "dayPct": -0.9821428571428592,
+              "cumPct": 15.535771080306326
+            },
+            "0.3": {
+              "dayPct": -0.5892857142857155,
+              "cumPct": 9.117512608223265
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 20,
+          "trades": 18,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -2.187289999999991,
+            "cumPct": 27.50075572962112
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": -7.814445417300842,
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": -10.704870315846637
+          },
+          "open": 43500,
+          "close": 42800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-27",
+          "final": false,
+          "tradingDays": 20,
+          "trades": 14
+        }
       }
     },
     {
@@ -278,7 +554,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-267"
+        "PREMARKET_CMP_ASTRA62-267",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -328,8 +605,77 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 56000,
+            "close": 54900,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:38.525677+00:00",
+        "revision": "9b8af758689c9592"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "034020",
+          "name": "두산에너빌리티",
+          "dayPct": -1.9642857142857184,
+          "cumPct": 16.239926184683462,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.9642857142857184,
+              "cumPct": 16.239926184683462
+            },
+            "0.5": {
+              "dayPct": -0.9821428571428592,
+              "cumPct": 8.113442331699794
+            },
+            "0.3": {
+              "dayPct": -0.5892857142857155,
+              "cumPct": 4.862606368127964
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 20,
+          "trades": 19,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -2.187289999999991,
+            "cumPct": 11.32549407218364
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": -1.9170996358913617,
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": -5.422833378198111
+          },
+          "open": 43500,
+          "close": 42800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-24",
+          "startDate": "2026-11-27",
+          "final": false,
+          "tradingDays": 20,
+          "trades": 16
+        }
       }
     },
     {
@@ -339,7 +685,8 @@
       "short": "Sonnet 5.6",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_SONNET56-271"
+        "PREMARKET_CMP_SONNET56-271",
+        "POSTMARKET_CMP-273"
       ],
       "premarket": {
         "status": "published",
@@ -393,10 +740,79 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "034020",
+            "name": "두산에너빌리티",
+            "status": "provisional",
+            "open": 56000,
+            "close": 54900,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-24T06:40:38.525677+00:00",
+        "revision": "ca2a8242df4e5edb"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "034020",
+          "name": "두산에너빌리티",
+          "dayPct": -1.9642857142857184,
+          "cumPct": -1.9642857142857184,
+          "exposures": {
+            "1.0": {
+              "dayPct": -1.9642857142857184,
+              "cumPct": -1.9642857142857184
+            },
+            "0.5": {
+              "dayPct": -0.9821428571428592,
+              "cumPct": -0.9821428571428648
+            },
+            "0.3": {
+              "dayPct": -0.5892857142857155,
+              "cumPct": -0.5892857142857033
+            }
+          },
+          "asOf": "2026-12-24",
+          "startDate": "2026-12-24",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 1,
+          "trades": 1,
+          "restatedBy": "POSTMARKET_CMP-273",
+          "net": {
+            "dayPct": -2.187289999999991,
+            "cumPct": -2.187289999999986
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "dayPct": -1.6091954022988464,
+          "cumPct": -1.6091954022988464,
+          "net": {
+            "dayPct": -1.832958160919534,
+            "cumPct": -1.832958160919529
+          },
+          "open": 43500,
+          "close": 42800,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-24",
+          "startDate": "2026-12-24",
+          "final": false,
+          "tradingDays": 1,
+          "trades": 1
+        }
       }
     }
   ],
-  "updatedAt": "2026-12-23T23:32:27.133Z"
+  "updatedAt": "2026-12-24T06:41:30.210Z"
 }

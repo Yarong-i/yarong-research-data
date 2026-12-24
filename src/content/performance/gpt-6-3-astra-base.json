@@ -1,0 +1,61 @@
+{
+  "model": "gpt-6.3-astra",
+  "label": "GPT-6.3 Astra",
+  "short": "Astra 6.3",
+  "strategy": "base",
+  "asOf": "2026-12-24",
+  "startDate": "2026-12-24",
+  "cumulativePct": -1.9642857142857184,
+  "dayPct": -1.9642857142857184,
+  "exposures": {
+    "1.0": {
+      "cumulativePct": -1.9642857142857184,
+      "dayPct": -1.9642857142857184
+    },
+    "0.5": {
+      "cumulativePct": -0.9821428571428648,
+      "dayPct": -0.9821428571428592
+    },
+    "0.3": {
+      "cumulativePct": -0.5892857142857033,
+      "dayPct": -0.5892857142857155
+    }
+  },
+  "role": "comparison",
+  "tradingDays": 1,
+  "trades": 1,
+  "includesProvisional": [
+    "2026-12-24"
+  ],
+  "unverifiedCorrections": [],
+  "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-273)",
+  "net": {
+    "dayPct": -2.187289999999991,
+    "cumPct": -2.187289999999986
+  },
+  "stats": {
+    "days": 1,
+    "picks": 1,
+    "none": 0,
+    "failed": 0,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+      "meanPct": -1.9642857142857184,
+      "medianPct": -1.9642857142857184,
+      "winPct": 0,
+      "profitFactor": 0,
+      "mddPct": -1.9642857142857184,
+      "exBest3Pct": null
+    },
+    "net": {
+      "meanPct": -2.187289999999991,
+      "medianPct": -2.187289999999991,
+      "winPct": 0,
+      "profitFactor": 0,
+      "mddPct": -2.187289999999986,
+      "exBest3Pct": null
+    }
+  }
+}
