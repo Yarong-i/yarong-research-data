@@ -3,43 +3,43 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "second",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "startDate": "2026-11-06",
-  "cumulativePct": -5.1155227033541255,
-  "dayPct": -1.6091954022988464,
+  "cumulativePct": -5.883373964714266,
+  "dayPct": -0.8092485549133,
   "net": {
-    "dayPct": -1.832958160919534,
-    "cumPct": -11.173235679614745
+    "dayPct": -1.034719999999984,
+    "cumPct": -12.09234397539063
   },
   "role": "comparison",
-  "tradingDays": 35,
-  "trades": 29,
+  "tradingDays": 36,
+  "trades": 30,
   "includesProvisional": [
-    "2026-12-24"
+    "2026-12-28"
   ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 35,
-    "picks": 29,
+    "days": 36,
+    "picks": 30,
     "none": 4,
     "failed": 2,
     "open": 0,
-    "smallSample": true,
+    "smallSample": false,
     "gross": {
-      "meanPct": -0.13045273263767126,
-      "medianPct": -0.4474272930648726,
-      "winPct": 44.827586206896555,
-      "profitFactor": 0.9065139585142182,
+      "meanPct": -0.1530792600468589,
+      "medianPct": -0.529524044085955,
+      "winPct": 43.333333333333336,
+      "profitFactor": 0.888741280321132,
       "mddPct": -18.305412842718216,
-      "exBest3Pct": -18.96907589796335
+      "exBest3Pct": -19.624817480291966
     },
     "net": {
-      "meanPct": -0.357374085600756,
-      "medianPct": -0.6736715883668851,
-      "winPct": 44.827586206896555,
-      "profitFactor": 0.7645440294486893,
+      "meanPct": -0.37995228274739695,
+      "medianPct": -0.7555929807277859,
+      "winPct": 43.333333333333336,
+      "profitFactor": 0.7469840965609242,
       "mddPct": -19.415029299796227,
-      "exBest3Pct": -23.624531708562436
+      "exBest3Pct": -24.414803954067576
     }
   },
   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",

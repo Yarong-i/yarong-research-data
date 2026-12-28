@@ -3,42 +3,42 @@
   "label": "GPT-6.3 Astra",
   "short": "Astra 6.3",
   "strategy": "second",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "startDate": "2026-12-24",
-  "cumulativePct": -1.6091954022988464,
-  "dayPct": -1.6091954022988464,
+  "cumulativePct": -2.405421566673316,
+  "dayPct": -0.8092485549133,
   "net": {
-    "dayPct": -1.832958160919534,
-    "cumPct": -1.832958160919529
+    "dayPct": -1.034719999999984,
+    "cumPct": -2.848712176236856
   },
   "role": "comparison",
-  "tradingDays": 1,
-  "trades": 1,
+  "tradingDays": 2,
+  "trades": 2,
   "includesProvisional": [
-    "2026-12-24"
+    "2026-12-28"
   ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 1,
-    "picks": 1,
+    "days": 2,
+    "picks": 2,
     "none": 0,
     "failed": 0,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -1.6091954022988464,
-      "medianPct": -1.6091954022988464,
+      "meanPct": -1.2092219786060732,
+      "medianPct": -1.2092219786060732,
       "winPct": 0,
       "profitFactor": 0,
-      "mddPct": -1.6091954022988464,
+      "mddPct": -2.405421566673316,
       "exBest3Pct": null
     },
     "net": {
-      "meanPct": -1.832958160919534,
-      "medianPct": -1.832958160919534,
+      "meanPct": -1.4338390804597592,
+      "medianPct": -1.4338390804597592,
       "winPct": 0,
       "profitFactor": 0,
-      "mddPct": -1.832958160919529,
+      "mddPct": -2.848712176236856,
       "exBest3Pct": null
     }
   },
