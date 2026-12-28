@@ -1113,5 +1113,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T06:41:30.210Z"
+  "updatedAt": "2026-12-24T06:41:30.210Z",
+  "strategyVersion": "V1"
 }
