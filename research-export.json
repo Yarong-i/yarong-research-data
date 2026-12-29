@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-28T23:25:03.315237+00:00",
+ "exportedAt": "2026-12-29T00:05:02.789565+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -22962,5 +22962,53 @@
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
    "source": "YATC ASK 2순위 연구 기록"
   }
- ]
+ ],
+ "v2": {
+  "strategy": "V2_CF_NO_NEWS_V1",
+  "firstDay": "2026-12-30",
+  "startDate": null,
+  "news": false,
+  "orders": false,
+  "models": [
+   {
+    "key": "gpt_oss_120b",
+    "label": "GPT-OSS-120B",
+    "model": "@cf/openai/gpt-oss-120b",
+    "days": []
+   },
+   {
+    "key": "qwen38_27b",
+    "label": "Qwen3.8-27B",
+    "model": "@cf/qwen/qwen3.8-27b",
+    "days": []
+   }
+  ],
+  "candidates": {
+   "date": "2026-12-29",
+   "status": "SELECTED",
+   "list": []
+  },
+  "groups": [],
+  "pretest": {
+   "date": "2026-12-29",
+   "at": "07:53~07:55",
+   "note": "개인 PC에서 한 사전 시험입니다. 공시 설명을 손으로 정리했고 근거 번호와 자동 검증이 없어 정식 조건과 다릅니다. 성과에 넣지 않습니다.",
+   "models": [
+    {
+     "label": "GPT-OSS-120B",
+     "picks": [
+      "LIG디펜스앤에어로스페이스",
+      "효성티앤씨"
+     ]
+    },
+    {
+     "label": "Qwen3.8-27B",
+     "picks": [
+      "LIG디펜스앤에어로스페이스",
+      "농심"
+     ]
+    }
+   ]
+  }
+ }
 }
