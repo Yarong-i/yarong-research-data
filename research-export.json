@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-29T06:41:02.865409+00:00",
+ "exportedAt": "2026-12-29T10:36:56.028507+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -23412,6 +23412,16 @@
      ]
     }
    ]
+  },
+  "compare": {
+   "start": "2026-12-30",
+   "plannedDays": 20,
+   "plannedEnd": "2027-01-28",
+   "through": null,
+   "elapsed": 0,
+   "rows": [],
+   "fills": [],
+   "days": []
   }
  }
 }
