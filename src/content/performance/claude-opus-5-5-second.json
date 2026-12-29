@@ -3,25 +3,23 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "second",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-11-06",
   "cumulativePct": -5.883373964714266,
-  "dayPct": -0.8092485549133,
+  "dayPct": 0,
   "net": {
-    "dayPct": -1.034719999999984,
+    "dayPct": 0,
     "cumPct": -12.09234397539063
   },
   "role": "comparison",
-  "tradingDays": 36,
+  "tradingDays": 37,
   "trades": 30,
-  "includesProvisional": [
-    "2026-12-28"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 36,
+    "days": 37,
     "picks": 30,
-    "none": 4,
+    "none": 5,
     "failed": 2,
     "open": 0,
     "smallSample": false,

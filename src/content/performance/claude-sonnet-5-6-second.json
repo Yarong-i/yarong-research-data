@@ -3,25 +3,23 @@
   "label": "Claude Sonnet 5.6",
   "short": "Sonnet 5.6",
   "strategy": "second",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-12-24",
   "cumulativePct": -2.405421566673316,
-  "dayPct": -0.8092485549133,
+  "dayPct": 0,
   "net": {
-    "dayPct": -1.034719999999984,
+    "dayPct": 0,
     "cumPct": -2.848712176236856
   },
   "role": "comparison",
-  "tradingDays": 2,
+  "tradingDays": 3,
   "trades": 2,
-  "includesProvisional": [
-    "2026-12-28"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 2,
+    "days": 3,
     "picks": 2,
-    "none": 0,
+    "none": 1,
     "failed": 0,
     "open": 0,
     "smallSample": true,

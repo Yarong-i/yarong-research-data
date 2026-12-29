@@ -3,25 +3,23 @@
   "label": "Claude Fable 5.2",
   "short": "Fable",
   "strategy": "second",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-11-27",
   "cumulativePct": -8.560455685600143,
-  "dayPct": -0.8092485549133,
+  "dayPct": 0,
   "net": {
-    "dayPct": -1.034719999999984,
+    "dayPct": 0,
     "cumPct": -11.628824881714495
   },
   "role": "comparison",
-  "tradingDays": 21,
+  "tradingDays": 22,
   "trades": 15,
-  "includesProvisional": [
-    "2026-12-28"
-  ],
+  "includesProvisional": [],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 21,
+    "days": 22,
     "picks": 15,
-    "none": 5,
+    "none": 6,
     "failed": 1,
     "open": 0,
     "smallSample": true,

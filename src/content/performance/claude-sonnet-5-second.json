@@ -3,43 +3,43 @@
   "label": "Claude Sonnet 5 (운영)",
   "short": "Sonnet",
   "strategy": "second",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-11-06",
-  "cumulativePct": -4.13768125013283,
-  "dayPct": -1.4106583072100332,
+  "cumulativePct": -0.4431902638296292,
+  "dayPct": 3.8539553752535483,
   "net": {
-    "dayPct": -1.6348451410658178,
-    "cumPct": -8.401530539006997
+    "dayPct": 3.6185233265720242,
+    "cumPct": -5.087018554778011
   },
   "role": "operating",
-  "tradingDays": 36,
-  "trades": 20,
+  "tradingDays": 37,
+  "trades": 21,
   "includesProvisional": [
-    "2026-12-28"
+    "2026-12-29"
   ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 36,
-    "picks": 20,
+    "days": 37,
+    "picks": 21,
     "none": 13,
     "failed": 3,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -0.17570080430318658,
-      "medianPct": -0.025627883136852825,
-      "winPct": 45,
-      "profitFactor": 0.8399864093606944,
+      "meanPct": 0.016187585199515082,
+      "medianPct": 0,
+      "winPct": 47.61904761904761,
+      "profitFactor": 1.0154794129936857,
       "mddPct": -9.855324074074067,
-      "exBest3Pct": -16.070413048668087
+      "exBest3Pct": -13.606621727824898
     },
     "net": {
-      "meanPct": -0.4025255073851915,
-      "medianPct": -0.2527731419784776,
-      "winPct": 45,
-      "profitFactor": 0.67023711816474,
+      "meanPct": -0.21104699148246697,
+      "medianPct": -0.22720000000000296,
+      "winPct": 47.61904761904761,
+      "profitFactor": 0.8184581200970017,
       "mddPct": -10.831878153257502,
-      "exBest3Pct": -19.25582086888218
+      "exBest3Pct": -17.074052345867663
     }
   },
   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",

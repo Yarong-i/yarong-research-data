@@ -3,43 +3,43 @@
   "label": "GPT-6.2 Astra",
   "short": "Astra 6.2",
   "strategy": "second",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-11-27",
-  "cumulativePct": -2.710834089704961,
-  "dayPct": -0.8092485549133,
+  "cumulativePct": 1.0386469494342077,
+  "dayPct": 3.8539553752535483,
   "net": {
-    "dayPct": -1.034719999999984,
-    "cumPct": -6.40144223666721
+    "dayPct": 3.6185233265720242,
+    "cumPct": -3.0145565906660288
   },
   "role": "comparison",
-  "tradingDays": 21,
-  "trades": 17,
+  "tradingDays": 22,
+  "trades": 18,
   "includesProvisional": [
-    "2026-12-28"
+    "2026-12-29"
   ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 21,
-    "picks": 17,
+    "days": 22,
+    "picks": 18,
     "none": 3,
     "failed": 1,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -0.12006007290271094,
-      "medianPct": -0.13522650439485862,
-      "winPct": 47.05882352941176,
-      "profitFactor": 0.904175472873447,
+      "meanPct": 0.10071856310597013,
+      "medianPct": 0.0871855094124796,
+      "winPct": 50,
+      "profitFactor": 1.0851159963139714,
       "mddPct": -11.48913354263451,
-      "exBest3Pct": -13.192324871341587
+      "exBest3Pct": -10.232972310137301
     },
     "net": {
-      "meanPct": -0.34700362458698414,
-      "medianPct": -0.36213766058147023,
-      "winPct": 47.05882352941176,
-      "profitFactor": 0.7468091571490086,
+      "meanPct": -0.12669657174481705,
+      "medianPct": -0.14020071883562202,
+      "winPct": 50,
+      "profitFactor": 0.9021180910544432,
       "mddPct": -14.069541399870522,
-      "exBest3Pct": -15.914772863426519
+      "exBest3Pct": -13.245395598637245
     }
   },
   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",

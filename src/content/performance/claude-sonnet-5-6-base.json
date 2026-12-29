@@ -3,57 +3,57 @@
   "label": "Claude Sonnet 5.6",
   "short": "Sonnet 5.6",
   "strategy": "base",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "startDate": "2026-12-24",
-  "cumulativePct": -3.347234661889842,
-  "dayPct": -1.4106583072100332,
+  "cumulativePct": 2.489940772855559,
+  "dayPct": 6.039325842696619,
   "exposures": {
     "1.0": {
-      "cumulativePct": -3.347234661889842,
-      "dayPct": -1.4106583072100332
+      "cumulativePct": 2.489940772855559,
+      "dayPct": 6.039325842696619
     },
     "0.5": {
-      "cumulativePct": -1.6805446708464067,
-      "dayPct": -0.7053291536050166
+      "cumulativePct": 1.288371466199667,
+      "dayPct": 3.0196629213483095
     },
     "0.3": {
-      "cumulativePct": -1.009989364084174,
-      "dayPct": -0.4231974921630099
+      "cumulativePct": 0.7835094241227081,
+      "dayPct": 1.8117977528089857
     }
   },
   "role": "comparison",
-  "tradingDays": 2,
-  "trades": 2,
+  "tradingDays": 3,
+  "trades": 3,
   "includesProvisional": [
-    "2026-12-28"
+    "2026-12-29"
   ],
   "unverifiedCorrections": [],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-281)",
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-289)",
   "net": {
-    "dayPct": -1.6348451410658178,
-    "cumPct": -3.7863763367797842
+    "dayPct": 5.799225842696635,
+    "cumPct": 1.7932689908925603
   },
   "stats": {
-    "days": 2,
-    "picks": 2,
+    "days": 3,
+    "picks": 3,
     "none": 0,
     "failed": 0,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -1.6874720107478758,
-      "medianPct": -1.6874720107478758,
-      "winPct": 0,
-      "profitFactor": 0,
+      "meanPct": 0.8881272737336224,
+      "medianPct": -1.4106583072100332,
+      "winPct": 33.33333333333333,
+      "profitFactor": 1.789459559693684,
       "mddPct": -3.347234661889842,
       "exBest3Pct": null
     },
     "net": {
-      "meanPct": -1.9110675705329045,
-      "medianPct": -1.9110675705329045,
-      "winPct": 0,
-      "profitFactor": 0,
+      "meanPct": 0.659030233876942,
+      "medianPct": -1.6348451410658178,
+      "winPct": 33.33333333333333,
+      "profitFactor": 1.5172738871497649,
       "mddPct": -3.7863763367797842,
       "exBest3Pct": null
     }
