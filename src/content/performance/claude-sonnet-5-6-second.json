@@ -3,39 +3,41 @@
   "label": "Claude Sonnet 5.6",
   "short": "Sonnet 5.6",
   "strategy": "second",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "startDate": "2026-12-24",
-  "cumulativePct": -2.405421566673316,
-  "dayPct": 0,
+  "cumulativePct": 4.843331726821587,
+  "dayPct": 7.427413909520597,
   "net": {
-    "dayPct": 0,
-    "cumPct": -2.848712176236856
+    "dayPct": 7.184348953409865,
+    "cumPct": 4.130975353753885
   },
   "role": "comparison",
-  "tradingDays": 3,
-  "trades": 2,
-  "includesProvisional": [],
+  "tradingDays": 4,
+  "trades": 3,
+  "includesProvisional": [
+    "2026-12-30"
+  ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 3,
-    "picks": 2,
+    "days": 4,
+    "picks": 3,
     "none": 1,
     "failed": 0,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -1.2092219786060732,
-      "medianPct": -1.2092219786060732,
-      "winPct": 0,
-      "profitFactor": 0,
+      "meanPct": 1.6696566507694837,
+      "medianPct": -0.8092485549133,
+      "winPct": 33.33333333333333,
+      "profitFactor": 3.071154031653694,
       "mddPct": -2.405421566673316,
       "exBest3Pct": null
     },
     "net": {
-      "meanPct": -1.4338390804597592,
-      "medianPct": -1.4338390804597592,
-      "winPct": 0,
-      "profitFactor": 0,
+      "meanPct": 1.438890264163449,
+      "medianPct": -1.034719999999984,
+      "winPct": 33.33333333333333,
+      "profitFactor": 2.5052842579469274,
       "mddPct": -2.848712176236856,
       "exBest3Pct": null
     }

@@ -31,5 +31,33 @@
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+  "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 21.233242686492538
+  },
+  "stats": {
+    "days": 38,
+    "picks": 33,
+    "none": 2,
+    "failed": 3,
+    "open": 0,
+    "smallSample": false,
+    "gross": {
+      "meanPct": 0.8693863865013945,
+      "medianPct": -0.2188183807439792,
+      "winPct": 45.45454545454545,
+      "profitFactor": 2.049427778457108,
+      "mddPct": -6.5552425110026675,
+      "exBest3Pct": 4.603978880643589
+    },
+    "net": {
+      "meanPct": 0.6403293771798318,
+      "medianPct": -0.4455509846827208,
+      "winPct": 45.45454545454545,
+      "profitFactor": 1.673608153138122,
+      "mddPct": -7.402443044187013,
+      "exBest3Pct": -2.2953910848086734
+    }
+  }
 }

@@ -166,7 +166,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 38,
           "trades": 33,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 21.233242686492538
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": 6.951306070389651,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": 1.7318612343318884
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "tradingDays": 38,
+          "trades": 22
         }
       }
     },
@@ -299,7 +324,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 38,
           "trades": 35,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 16.789902580224727
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": 1.107057408602019,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": -5.776751209819453
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "tradingDays": 38,
+          "trades": 31
         }
       }
     },
@@ -425,7 +475,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 4,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 2.1555715344002024
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": 8.88394694550232,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": 7.898978987116423
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-12-24",
+          "final": false,
+          "tradingDays": 4,
+          "trades": 4
         }
       }
     },
@@ -539,7 +614,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 23,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 33.16175957733301
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": -1.7688622523901576,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": -5.279931286987949
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "tradingDays": 23,
+          "trades": 16
         }
       }
     },
@@ -660,7 +760,32 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 23,
           "trades": 22,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 16.268320071015307
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": 8.543205466947889,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": 3.9532160978723807
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "tradingDays": 23,
+          "trades": 19
         }
       }
     },
@@ -789,11 +914,36 @@
           "closeStatus": "PROVISIONAL",
           "tradingDays": 4,
           "trades": 4,
-          "restatedBy": "POSTMARKET_CMP-297"
+          "restatedBy": "POSTMARKET_CMP-297",
+          "net": {
+            "dayPct": 0.355919941563186,
+            "cumPct": 2.1555715344002024
+          }
+        },
+        "second": {
+          "executed": true,
+          "category": "PICK",
+          "ticker": "207940",
+          "name": "삼성바이오로직스",
+          "dayPct": 7.427413909520597,
+          "cumPct": 4.843331726821587,
+          "net": {
+            "dayPct": 7.184348953409865,
+            "cumPct": 4.130975353753885
+          },
+          "open": 1481000,
+          "close": 1591000,
+          "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+          "closeStatus": "PROVISIONAL",
+          "asOf": "2026-12-30",
+          "startDate": "2026-12-24",
+          "final": false,
+          "tradingDays": 4,
+          "trades": 3
         }
       }
     }
   ],
   "strategyVersion": "V1",
-  "updatedAt": "2026-12-30T06:41:20.849Z"
+  "updatedAt": "2026-12-30T06:42:25.071Z"
 }

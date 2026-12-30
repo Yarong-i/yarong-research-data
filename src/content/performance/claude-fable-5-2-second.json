@@ -3,41 +3,43 @@
   "label": "Claude Fable 5.2",
   "short": "Fable",
   "strategy": "second",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "startDate": "2026-11-27",
-  "cumulativePct": -8.560455685600143,
-  "dayPct": 0,
+  "cumulativePct": -1.7688622523901576,
+  "dayPct": 7.427413909520597,
   "net": {
-    "dayPct": 0,
-    "cumPct": -11.628824881714495
+    "dayPct": 7.184348953409865,
+    "cumPct": -5.279931286987949
   },
   "role": "comparison",
-  "tradingDays": 22,
-  "trades": 15,
-  "includesProvisional": [],
+  "tradingDays": 23,
+  "trades": 16,
+  "includesProvisional": [
+    "2026-12-30"
+  ],
   "unverifiedCorrections": [],
   "stats": {
-    "days": 22,
-    "picks": 15,
+    "days": 23,
+    "picks": 16,
     "none": 6,
     "failed": 1,
     "open": 0,
     "smallSample": true,
     "gross": {
-      "meanPct": -0.5379192155709797,
-      "medianPct": -0.8080808080808133,
-      "winPct": 33.33333333333333,
-      "profitFactor": 0.6778345982631673,
+      "meanPct": -0.040085895252756076,
+      "medianPct": -0.76227991274051,
+      "winPct": 37.5,
+      "profitFactor": 0.9743916173298713,
       "mddPct": -11.126439733217996,
-      "exBest3Pct": -18.562284686174912
+      "exBest3Pct": -16.056508830364933
     },
     "net": {
-      "meanPct": -0.7639702201265104,
-      "medianPct": -1.0335547474747397,
-      "winPct": 33.33333333333333,
-      "profitFactor": 0.5796816657014163,
+      "meanPct": -0.26720027178048694,
+      "medianPct": -0.9878516828468822,
+      "winPct": 37.5,
+      "profitFactor": 0.843192249889454,
       "mddPct": -12.952236224868885,
-      "exBest3Pct": -20.757356196025434
+      "exBest3Pct": -18.504368359153954
     }
   },
   "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
