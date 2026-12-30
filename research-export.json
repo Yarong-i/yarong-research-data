@@ -1,6 +1,6 @@
 {
  "exportVersion": "YARONG-PUBLIC-EXPORT-V1",
- "exportedAt": "2026-12-30T06:41:02.422894+00:00",
+ "exportedAt": "2026-12-30T06:42:02.642380+00:00",
  "system": "YATC ASK",
  "ledgerStart": "2026-11-06",
  "costs": {
@@ -22001,11 +22001,11 @@
        },
        "open": 49300.0,
        "close": 51200.0,
-       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-       "closeStatus": "PROVISIONAL",
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
        "asOf": "2026-12-29",
        "startDate": "2026-11-06",
-       "final": false,
+       "final": true,
        "tradingDays": 37,
        "trades": 21
       }
@@ -22243,11 +22243,11 @@
        },
        "open": 49300.0,
        "close": 51200.0,
-       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-       "closeStatus": "PROVISIONAL",
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
        "asOf": "2026-12-29",
        "startDate": "2026-12-24",
-       "final": false,
+       "final": true,
        "tradingDays": 3,
        "trades": 3
       }
@@ -22481,11 +22481,11 @@
        },
        "open": 49300.0,
        "close": 51200.0,
-       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-       "closeStatus": "PROVISIONAL",
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+       "closeStatus": "KIS_AUCTION",
        "asOf": "2026-12-29",
        "startDate": "2026-11-27",
-       "final": false,
+       "final": true,
        "tradingDays": 22,
        "trades": 18
       }
@@ -22756,7 +22756,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 38,
        "trades": 33,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 21.233242686492538
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": 6.951306070389651,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": 1.7318612343318884
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-11-06",
+       "final": false,
+       "tradingDays": 38,
+       "trades": 22
       }
      }
     },
@@ -22889,7 +22914,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 38,
        "trades": 35,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 16.789902580224727
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": 1.107057408602019,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": -5.776751209819453
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-11-06",
+       "final": false,
+       "tradingDays": 38,
+       "trades": 31
       }
      }
     },
@@ -23015,7 +23065,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 2.1555715344002024
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": 8.88394694550232,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": 7.898978987116423
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-12-24",
+       "final": false,
+       "tradingDays": 4,
+       "trades": 4
       }
      }
     },
@@ -23129,7 +23204,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 23,
        "trades": 21,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 33.16175957733301
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": -1.7688622523901576,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": -5.279931286987949
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-11-27",
+       "final": false,
+       "tradingDays": 23,
+       "trades": 16
       }
      }
     },
@@ -23250,7 +23350,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 23,
        "trades": 22,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 16.268320071015307
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": 8.543205466947889,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": 3.9532160978723807
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-11-27",
+       "final": false,
+       "tradingDays": 23,
+       "trades": 19
       }
      }
     },
@@ -23379,7 +23504,32 @@
        "closeStatus": "PROVISIONAL",
        "tradingDays": 4,
        "trades": 4,
-       "restatedBy": "POSTMARKET_CMP-297"
+       "restatedBy": "POSTMARKET_CMP-297",
+       "net": {
+        "dayPct": 0.355919941563186,
+        "cumPct": 2.1555715344002024
+       }
+      },
+      "second": {
+       "executed": true,
+       "category": "PICK",
+       "ticker": "207940",
+       "name": "삼성바이오로직스",
+       "dayPct": 7.427413909520597,
+       "cumPct": 4.843331726821587,
+       "net": {
+        "dayPct": 7.184348953409865,
+        "cumPct": 4.130975353753885
+       },
+       "open": 1481000.0,
+       "close": 1591000.0,
+       "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:41 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+       "closeStatus": "PROVISIONAL",
+       "asOf": "2026-12-30",
+       "startDate": "2026-12-24",
+       "final": false,
+       "tradingDays": 4,
+       "trades": 3
       }
      }
     }
@@ -23422,7 +23572,35 @@
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 21.233242686492538
+   },
+   "stats": {
+    "days": 38,
+    "picks": 33,
+    "none": 2,
+    "failed": 3,
+    "open": 0,
+    "smallSample": false,
+    "gross": {
+     "meanPct": 0.8693863865013945,
+     "medianPct": -0.2188183807439792,
+     "winPct": 45.45454545454545,
+     "profitFactor": 2.049427778457108,
+     "mddPct": -6.5552425110026675,
+     "exBest3Pct": 4.603978880643589
+    },
+    "net": {
+     "meanPct": 0.6403293771798318,
+     "medianPct": -0.4455509846827208,
+     "winPct": 45.45454545454545,
+     "profitFactor": 1.673608153138122,
+     "mddPct": -7.402443044187013,
+     "exBest3Pct": -2.2953910848086734
+    }
+   }
   },
   {
    "model": "claude-opus-5-5",
@@ -23457,7 +23635,35 @@
     "2026-11-06"
    ],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 16.789902580224727
+   },
+   "stats": {
+    "days": 38,
+    "picks": 35,
+    "none": 1,
+    "failed": 2,
+    "open": 0,
+    "smallSample": false,
+    "gross": {
+     "meanPct": 0.7297777493516404,
+     "medianPct": -0.17605633802817433,
+     "winPct": 45.714285714285715,
+     "profitFactor": 1.8038268531673252,
+     "mddPct": -11.202703142152226,
+     "exBest3Pct": 0.3825995401534943
+    },
+    "net": {
+     "meanPct": 0.5010189440790314,
+     "medianPct": -0.4028802816901333,
+     "winPct": 45.714285714285715,
+     "profitFactor": 1.486767748098553,
+     "mddPct": -12.40776776685748,
+     "exBest3Pct": -6.664443766393413
+    }
+   }
   },
   {
    "model": "gpt-6-astra",
@@ -23551,7 +23757,35 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 2.1555715344002024
+   },
+   "stats": {
+    "days": 4,
+    "picks": 4,
+    "none": 0,
+    "failed": 0,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.8121874932841472,
+     "medianPct": -0.4131450776371559,
+     "winPct": 50.0,
+     "profitFactor": 1.9626085506736095,
+     "mddPct": -3.347234661889842,
+     "exBest3Pct": -1.9642857142857184
+    },
+    "net": {
+     "meanPct": 0.583252660798503,
+     "medianPct": -0.6394625997513159,
+     "winPct": 50.0,
+     "profitFactor": 1.6103945980684105,
+     "mddPct": -3.7863763367797842,
+     "exBest3Pct": -2.187289999999986
+    }
+   }
   },
   {
    "model": "claude-fable-5-2",
@@ -23584,7 +23818,35 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 33.16175957733301
+   },
+   "stats": {
+    "days": 23,
+    "picks": 21,
+    "none": 1,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 1.647992589414002,
+     "medianPct": 1.2232415902140747,
+     "winPct": 61.904761904761905,
+     "profitFactor": 4.015091002076373,
+     "mddPct": -3.347234661889853,
+     "exBest3Pct": 14.478313034438628
+    },
+    "net": {
+     "meanPct": 1.417272477243019,
+     "medianPct": 0.993428746177373,
+     "winPct": 61.904761904761905,
+     "profitFactor": 3.2426394704080352,
+     "mddPct": -3.786376336779773,
+     "exBest3Pct": 9.887883969577317
+    }
+   }
   },
   {
    "model": "gpt-6.2-astra",
@@ -23617,7 +23879,35 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 16.268320071015307
+   },
+   "stats": {
+    "days": 23,
+    "picks": 22,
+    "none": 0,
+    "failed": 1,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.9718684854842624,
+     "medianPct": 0.5180876904256948,
+     "winPct": 54.54545454545454,
+     "profitFactor": 2.3592711643915134,
+     "mddPct": -8.727885646522548,
+     "exBest3Pct": -1.536662708224945
+    },
+    "net": {
+     "meanPct": 0.7425925743992747,
+     "medianPct": 0.2897810551189509,
+     "winPct": 54.54545454545454,
+     "profitFactor": 1.9092177743452983,
+     "mddPct": -9.555707423639493,
+     "exBest3Pct": -5.701586331142705
+    }
+   }
   },
   {
    "model": "claude-sonnet-5-6",
@@ -23650,50 +23940,78 @@
    ],
    "unverifiedCorrections": [],
    "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
+   "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)",
+   "net": {
+    "dayPct": 0.355919941563186,
+    "cumPct": 2.1555715344002024
+   },
+   "stats": {
+    "days": 4,
+    "picks": 4,
+    "none": 0,
+    "failed": 0,
+    "open": 0,
+    "smallSample": true,
+    "gross": {
+     "meanPct": 0.8121874932841472,
+     "medianPct": -0.4131450776371559,
+     "winPct": 50.0,
+     "profitFactor": 1.9626085506736095,
+     "mddPct": -3.347234661889842,
+     "exBest3Pct": -1.9642857142857184
+    },
+    "net": {
+     "meanPct": 0.583252660798503,
+     "medianPct": -0.6394625997513159,
+     "winPct": 50.0,
+     "profitFactor": 1.6103945980684105,
+     "mddPct": -3.7863763367797842,
+     "exBest3Pct": -2.187289999999986
+    }
+   }
   },
   {
    "model": "claude-sonnet-5",
    "label": "Claude Sonnet 5 (운영)",
    "short": "Sonnet",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-11-06",
-   "cumulativePct": -0.4431902638296292,
-   "dayPct": 3.8539553752535483,
+   "cumulativePct": 6.951306070389651,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 3.6185233265720242,
-    "cumPct": -5.087018554778011
+    "dayPct": 7.184348953409865,
+    "cumPct": 1.7318612343318884
    },
    "role": "operating",
-   "tradingDays": 37,
-   "trades": 21,
+   "tradingDays": 38,
+   "trades": 22,
    "includesProvisional": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 37,
-    "picks": 21,
+    "days": 38,
+    "picks": 22,
     "none": 13,
     "failed": 3,
     "open": 0,
     "smallSample": true,
     "gross": {
-     "meanPct": 0.016187585199515082,
-     "medianPct": 0.0,
-     "winPct": 47.61904761904761,
-     "profitFactor": 1.0154794129936857,
+     "meanPct": 0.35306150903229155,
+     "medianPct": 0.1546391752577314,
+     "winPct": 50.0,
+     "profitFactor": 1.3536927676621935,
      "mddPct": -9.855324074074067,
-     "exBest3Pct": -13.606621727824898
+     "exBest3Pct": -10.661392923091661
     },
     "net": {
-     "meanPct": -0.21104699148246697,
-     "medianPct": -0.22720000000000296,
-     "winPct": 47.61904761904761,
-     "profitFactor": 0.8184581200970017,
+     "meanPct": 0.12510736964900263,
+     "medianPct": -0.07289113402061964,
+     "winPct": 50.0,
+     "profitFactor": 1.1127415346284766,
      "mddPct": -10.831878153257502,
-     "exBest3Pct": -17.074052345867663
+     "exBest3Pct": -14.441477672917024
     }
    },
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
@@ -23704,41 +24022,43 @@
    "label": "Claude Opus 5.5",
    "short": "Opus",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-11-06",
-   "cumulativePct": -5.883373964714266,
-   "dayPct": 0.0,
+   "cumulativePct": 1.107057408602019,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 0.0,
-    "cumPct": -12.09234397539063
+    "dayPct": 7.184348953409865,
+    "cumPct": -5.776751209819453
    },
    "role": "comparison",
-   "tradingDays": 37,
-   "trades": 30,
-   "includesProvisional": [],
+   "tradingDays": 38,
+   "trades": 31,
+   "includesProvisional": [
+    "2026-12-30"
+   ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 37,
-    "picks": 30,
+    "days": 38,
+    "picks": 31,
     "none": 5,
     "failed": 2,
     "open": 0,
     "smallSample": false,
     "gross": {
-     "meanPct": -0.1530792600468589,
-     "medianPct": -0.529524044085955,
-     "winPct": 43.333333333333336,
-     "profitFactor": 0.888741280321132,
+     "meanPct": 0.09145277768112355,
+     "medianPct": -0.4474272930648726,
+     "winPct": 45.16129032258064,
+     "profitFactor": 1.0686839152335557,
      "mddPct": -18.305412842718216,
-     "exBest3Pct": -19.624817480291966
+     "exBest3Pct": -15.886436897979905
     },
     "net": {
-     "meanPct": -0.37995228274739695,
-     "medianPct": -0.7555929807277859,
-     "winPct": 43.333333333333336,
-     "profitFactor": 0.7469840965609242,
+     "meanPct": -0.13594256545200142,
+     "medianPct": -0.6736715883668851,
+     "winPct": 45.16129032258064,
+     "profitFactor": 0.9064562744814931,
      "mddPct": -19.415029299796227,
-     "exBest3Pct": -24.414803954067576
+     "exBest3Pct": -21.07845230705707
     }
    },
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
@@ -23794,43 +24114,43 @@
    "label": "GPT-6.3 Astra",
    "short": "Astra 6.3",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-12-24",
-   "cumulativePct": 1.3558299348139125,
-   "dayPct": 3.8539553752535483,
+   "cumulativePct": 8.88394694550232,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 3.6185233265720242,
-    "cumPct": 0.666729835731128
+    "dayPct": 7.184348953409865,
+    "cumPct": 7.898978987116423
    },
    "role": "comparison",
-   "tradingDays": 3,
-   "trades": 3,
+   "tradingDays": 4,
+   "trades": 4,
    "includesProvisional": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 3,
-    "picks": 3,
+    "days": 4,
+    "picks": 4,
     "none": 0,
     "failed": 0,
     "open": 0,
     "smallSample": true,
     "gross": {
-     "meanPct": 0.47850380601380066,
-     "medianPct": -0.8092485549133,
-     "winPct": 33.33333333333333,
-     "profitFactor": 1.5935681965093718,
+     "meanPct": 2.2157313318905,
+     "medianPct": 1.5223534101701242,
+     "winPct": 50.0,
+     "profitFactor": 4.664722228163066,
      "mddPct": -2.405421566673316,
-     "exBest3Pct": null
+     "exBest3Pct": -1.6091954022988464
     },
     "net": {
-     "meanPct": 0.25028172188416864,
-     "medianPct": -1.034719999999984,
-     "winPct": 33.33333333333333,
-     "profitFactor": 1.2618303461960836,
+     "meanPct": 1.9837985297655927,
+     "medianPct": 1.29190166328602,
+     "winPct": 50.0,
+     "profitFactor": 3.7671146041430115,
      "mddPct": -2.848712176236856,
-     "exBest3Pct": null
+     "exBest3Pct": -1.832958160919529
     }
    },
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
@@ -23841,41 +24161,43 @@
    "label": "Claude Fable 5.2",
    "short": "Fable",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-11-27",
-   "cumulativePct": -8.560455685600143,
-   "dayPct": 0.0,
+   "cumulativePct": -1.7688622523901576,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 0.0,
-    "cumPct": -11.628824881714495
+    "dayPct": 7.184348953409865,
+    "cumPct": -5.279931286987949
    },
    "role": "comparison",
-   "tradingDays": 22,
-   "trades": 15,
-   "includesProvisional": [],
+   "tradingDays": 23,
+   "trades": 16,
+   "includesProvisional": [
+    "2026-12-30"
+   ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 22,
-    "picks": 15,
+    "days": 23,
+    "picks": 16,
     "none": 6,
     "failed": 1,
     "open": 0,
     "smallSample": true,
     "gross": {
-     "meanPct": -0.5379192155709797,
-     "medianPct": -0.8080808080808133,
-     "winPct": 33.33333333333333,
-     "profitFactor": 0.6778345982631673,
+     "meanPct": -0.040085895252756076,
+     "medianPct": -0.76227991274051,
+     "winPct": 37.5,
+     "profitFactor": 0.9743916173298713,
      "mddPct": -11.126439733217996,
-     "exBest3Pct": -18.562284686174912
+     "exBest3Pct": -16.056508830364933
     },
     "net": {
-     "meanPct": -0.7639702201265104,
-     "medianPct": -1.0335547474747397,
-     "winPct": 33.33333333333333,
-     "profitFactor": 0.5796816657014163,
+     "meanPct": -0.26720027178048694,
+     "medianPct": -0.9878516828468822,
+     "winPct": 37.5,
+     "profitFactor": 0.843192249889454,
      "mddPct": -12.952236224868885,
-     "exBest3Pct": -20.757356196025434
+     "exBest3Pct": -18.504368359153954
     }
    },
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
@@ -23886,43 +24208,43 @@
    "label": "GPT-6.2 Astra",
    "short": "Astra 6.2",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-11-27",
-   "cumulativePct": 1.0386469494342077,
-   "dayPct": 3.8539553752535483,
+   "cumulativePct": 8.543205466947889,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 3.6185233265720242,
-    "cumPct": -3.0145565906660288
+    "dayPct": 7.184348953409865,
+    "cumPct": 3.9532160978723807
    },
    "role": "comparison",
-   "tradingDays": 22,
-   "trades": 18,
+   "tradingDays": 23,
+   "trades": 19,
    "includesProvisional": [
-    "2026-12-29"
+    "2026-12-30"
    ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 22,
-    "picks": 18,
+    "days": 23,
+    "picks": 19,
     "none": 3,
     "failed": 1,
     "open": 0,
     "smallSample": true,
     "gross": {
-     "meanPct": 0.10071856310597013,
-     "medianPct": 0.0871855094124796,
-     "winPct": 50.0,
-     "profitFactor": 1.0851159963139714,
+     "meanPct": 0.48633410765410834,
+     "medianPct": 0.3095975232198178,
+     "winPct": 52.63157894736842,
+     "profitFactor": 1.4338279116691595,
      "mddPct": -11.48913354263451,
-     "exBest3Pct": -10.232972310137301
+     "exBest3Pct": -7.013208045795061
     },
     "net": {
-     "meanPct": -0.12669657174481705,
-     "medianPct": -0.14020071883562202,
-     "winPct": 50.0,
-     "profitFactor": 0.9021180910544432,
+     "meanPct": 0.25809529800016623,
+     "medianPct": 0.08173622291022622,
+     "winPct": 52.63157894736842,
+     "profitFactor": 1.2104741457370438,
      "mddPct": -14.069541399870522,
-     "exBest3Pct": -13.245395598637245
+     "exBest3Pct": -10.337434033784
     }
    },
    "basis": "그날 점검 후 확정된 최종 2순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 실제 주문 아님",
@@ -23933,39 +24255,41 @@
    "label": "Claude Sonnet 5.6",
    "short": "Sonnet 5.6",
    "strategy": "second",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "startDate": "2026-12-24",
-   "cumulativePct": -2.405421566673316,
-   "dayPct": 0.0,
+   "cumulativePct": 4.843331726821587,
+   "dayPct": 7.427413909520597,
    "net": {
-    "dayPct": 0.0,
-    "cumPct": -2.848712176236856
+    "dayPct": 7.184348953409865,
+    "cumPct": 4.130975353753885
    },
    "role": "comparison",
-   "tradingDays": 3,
-   "trades": 2,
-   "includesProvisional": [],
+   "tradingDays": 4,
+   "trades": 3,
+   "includesProvisional": [
+    "2026-12-30"
+   ],
    "unverifiedCorrections": [],
    "stats": {
-    "days": 3,
-    "picks": 2,
+    "days": 4,
+    "picks": 3,
     "none": 1,
     "failed": 0,
     "open": 0,
     "smallSample": true,
     "gross": {
-     "meanPct": -1.2092219786060732,
-     "medianPct": -1.2092219786060732,
-     "winPct": 0.0,
-     "profitFactor": 0.0,
+     "meanPct": 1.6696566507694837,
+     "medianPct": -0.8092485549133,
+     "winPct": 33.33333333333333,
+     "profitFactor": 3.071154031653694,
      "mddPct": -2.405421566673316,
      "exBest3Pct": null
     },
     "net": {
-     "meanPct": -1.4338390804597592,
-     "medianPct": -1.4338390804597592,
-     "winPct": 0.0,
-     "profitFactor": 0.0,
+     "meanPct": 1.438890264163449,
+     "medianPct": -1.034719999999984,
+     "winPct": 33.33333333333333,
+     "profitFactor": 2.5052842579469274,
      "mddPct": -2.848712176236856,
      "exBest3Pct": null
     }
