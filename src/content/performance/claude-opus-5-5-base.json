@@ -3,61 +3,33 @@
   "label": "Claude Opus 5.5",
   "short": "Opus",
   "strategy": "base",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "startDate": "2026-11-06",
-  "cumulativePct": 25.72929653390692,
-  "dayPct": 6.039325842696619,
+  "cumulativePct": 26.464018500503904,
+  "dayPct": 0.5843681519357213,
   "exposures": {
     "1.0": {
-      "cumulativePct": 25.72929653390692,
-      "dayPct": 6.039325842696619
+      "cumulativePct": 26.464018500503904,
+      "dayPct": 0.5843681519357213
     },
     "0.5": {
-      "cumulativePct": 12.701179083813564,
-      "dayPct": 3.0196629213483095
+      "cumulativePct": 13.030473982524482,
+      "dayPct": 0.29218407596786067
     },
     "0.3": {
-      "cumulativePct": 7.571394524001618,
-      "dayPct": 1.8117977528089857
+      "cumulativePct": 7.759978415059043,
+      "dayPct": 0.1753104455807164
     }
   },
   "role": "comparison",
-  "tradingDays": 37,
-  "trades": 34,
+  "tradingDays": 38,
+  "trades": 35,
   "includesProvisional": [
-    "2026-12-29"
+    "2026-12-30"
   ],
   "unverifiedCorrections": [
     "2026-11-06"
   ],
   "basis": "최종 1순위를 정규장 시가에 시작 자산 100%로 매수, 당일 종가 매도, 일별 복리 · 비용 전 · 실제 주문 아님",
-  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-289)",
-  "net": {
-    "dayPct": 5.799225842696635,
-    "cumPct": 16.375698262973405
-  },
-  "stats": {
-    "days": 37,
-    "picks": 34,
-    "none": 1,
-    "failed": 2,
-    "open": 0,
-    "smallSample": false,
-    "gross": {
-      "meanPct": 0.7340545022168146,
-      "medianPct": -0.19743735938607676,
-      "winPct": 44.11764705882353,
-      "profitFactor": 1.7854364865472325,
-      "mddPct": -11.202703142152226,
-      "exBest3Pct": -0.2005963903629615
-    },
-    "net": {
-      "meanPct": 0.5052865618000857,
-      "medianPct": -0.4242156331864271,
-      "winPct": 44.11764705882353,
-      "profitFactor": 1.476887862288957,
-      "mddPct": -12.40776776685748,
-      "exBest3Pct": -6.995465451409865
-    }
-  }
+  "source": "YATC ASK 비교 장부 ASK-CMP-V1 (POSTMARKET_CMP-297)"
 }

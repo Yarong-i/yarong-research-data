@@ -2,7 +2,38 @@
   "date": "2026-12-29",
   "market": "open",
   "registeredAt": "2026-12-28T23:25:27.548Z",
-  "corrections": [],
+  "corrections": [
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "claude-sonnet-5:064350",
+      "note": "Sonnet 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "claude-opus-5-5:064350",
+      "note": "Opus 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "gpt-6.3-astra:064350",
+      "note": "Astra 6.3 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "claude-fable-5-2:064350",
+      "note": "Fable 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "gpt-6.2-astra:064350",
+      "note": "Astra 6.2 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    },
+    {
+      "at": "2026-12-30T06:41:02.422894+00:00",
+      "ticker": "claude-sonnet-5-6:064350",
+      "note": "Sonnet 5.6 장후 값 갱신: 064350 종가 75,500원 그대로, 잠정 → 확정, 근거 PROVISIONAL → KIS_AUCTION · 성과 확정"
+    }
+  ],
   "source": {
     "system": "YATC ASK",
     "runs": [
@@ -85,11 +116,11 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           },
           {
             "ticker": "375500",
@@ -103,13 +134,12 @@
           }
         ],
         "publishedAt": "2026-12-29T06:40:45.812847+00:00",
-        "revision": "2158883dfd74df90"
+        "revision": "42f0035d120565d7"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -130,11 +160,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 37,
           "trades": 32,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 20.803279723892842
@@ -161,7 +191,96 @@
           "tradingDays": 37,
           "trades": 21
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "2158883dfd74df90",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              },
+              {
+                "ticker": "375500",
+                "name": "DL이앤씨",
+                "status": "provisional",
+                "open": 49300,
+                "close": 51200,
+                "prevClose": 49850,
+                "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+                "closeStatus": "PROVISIONAL_UNCONFIRMED"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:45.812847+00:00",
+            "revision": "2158883dfd74df90"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 29.919760815424734,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 29.919760815424734
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 14.526196056453422
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 8.604687036985004
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 37,
+              "trades": 32,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 20.803279723892842
+              }
+            },
+            "second": {
+              "executed": true,
+              "category": "PICK",
+              "ticker": "375500",
+              "name": "DL이앤씨",
+              "dayPct": 3.8539553752535483,
+              "cumPct": -0.4431902638296292,
+              "net": {
+                "dayPct": 3.6185233265720242,
+                "cumPct": -5.087018554778011
+              },
+              "open": 49300,
+              "close": 51200,
+              "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+              "closeStatus": "PROVISIONAL",
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-06",
+              "final": false,
+              "tradingDays": 37,
+              "trades": 21
+            }
+          }
+        }
+      ]
     },
     {
       "key": "opus",
@@ -210,21 +329,20 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-29T06:40:54.189733+00:00",
-        "revision": "146183e56a07e7c6"
+        "revision": "b9db350d49833095"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -245,11 +363,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-11-06",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 37,
           "trades": 34,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 16.375698262973405
@@ -271,7 +389,81 @@
           "tradingDays": 37,
           "trades": 30
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "146183e56a07e7c6",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:54.189733+00:00",
+            "revision": "146183e56a07e7c6"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 25.72929653390692,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 25.72929653390692
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 12.701179083813564
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 7.571394524001618
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-06",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 37,
+              "trades": 34,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 16.375698262973405
+              }
+            },
+            "second": {
+              "executed": false,
+              "category": "NO_SECOND",
+              "detail": "모델이 1종목만 추천",
+              "dayPct": 0,
+              "cumPct": -5.883373964714266,
+              "net": {
+                "dayPct": 0,
+                "cumPct": -12.09234397539063
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-06",
+              "final": true,
+              "tradingDays": 37,
+              "trades": 30
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra63",
@@ -339,21 +531,20 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-29T06:40:54.189733+00:00",
-        "revision": "8c6a8a5cfd58aa95"
+        "revision": "f160f9142a2b9e2e"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -374,11 +565,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-12-24",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 1.7932689908925603
@@ -405,7 +596,86 @@
           "tradingDays": 3,
           "trades": 3
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "8c6a8a5cfd58aa95",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:54.189733+00:00",
+            "revision": "8c6a8a5cfd58aa95"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 2.489940772855559,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 2.489940772855559
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 1.288371466199667
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 0.7835094241227081
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-12-24",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 3,
+              "trades": 3,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 1.7932689908925603
+              }
+            },
+            "second": {
+              "executed": true,
+              "category": "PICK",
+              "ticker": "375500",
+              "name": "DL이앤씨",
+              "dayPct": 3.8539553752535483,
+              "cumPct": 1.3558299348139125,
+              "net": {
+                "dayPct": 3.6185233265720242,
+                "cumPct": 0.666729835731128
+              },
+              "open": 49300,
+              "close": 51200,
+              "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+              "closeStatus": "PROVISIONAL",
+              "asOf": "2026-12-29",
+              "startDate": "2026-12-24",
+              "final": false,
+              "tradingDays": 3,
+              "trades": 3
+            }
+          }
+        }
+      ]
     },
     {
       "key": "fable",
@@ -454,21 +724,20 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-29T06:40:54.189733+00:00",
-        "revision": "4492a4cbd9df1865"
+        "revision": "b54601cdb96009d1"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -489,11 +758,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 22,
           "trades": 20,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 32.68949121773037
@@ -515,7 +784,81 @@
           "tradingDays": 22,
           "trades": 15
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "4492a4cbd9df1865",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:54.189733+00:00",
+            "revision": "4492a4cbd9df1865"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 38.85917229039999,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 38.85917229039999
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 18.18504698533616
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 10.62435210636088
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 22,
+              "trades": 20,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 32.68949121773037
+              }
+            },
+            "second": {
+              "executed": false,
+              "category": "NO_SECOND",
+              "detail": "모델이 1종목만 추천",
+              "dayPct": 0,
+              "cumPct": -8.560455685600143,
+              "net": {
+                "dayPct": 0,
+                "cumPct": -11.628824881714495
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-27",
+              "final": true,
+              "tradingDays": 22,
+              "trades": 15
+            }
+          }
+        }
+      ]
     },
     {
       "key": "astra62",
@@ -579,21 +922,20 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-29T06:40:54.189733+00:00",
-        "revision": "c34df31361d572ea"
+        "revision": "9f1b9607a49b8b4a"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -614,11 +956,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-11-27",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 22,
           "trades": 21,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 15.855965586004128
@@ -645,7 +987,86 @@
           "tradingDays": 22,
           "trades": 18
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "c34df31361d572ea",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:54.189733+00:00",
+            "revision": "c34df31361d572ea"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 21.521256175978397,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 21.521256175978397
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 10.592521625506745
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 6.310688471323211
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-27",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 22,
+              "trades": 21,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 15.855965586004128
+              }
+            },
+            "second": {
+              "executed": true,
+              "category": "PICK",
+              "ticker": "375500",
+              "name": "DL이앤씨",
+              "dayPct": 3.8539553752535483,
+              "cumPct": 1.0386469494342077,
+              "net": {
+                "dayPct": 3.6185233265720242,
+                "cumPct": -3.0145565906660288
+              },
+              "open": 49300,
+              "close": 51200,
+              "priceBasis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+              "closeStatus": "PROVISIONAL",
+              "asOf": "2026-12-29",
+              "startDate": "2026-11-27",
+              "final": false,
+              "tradingDays": 22,
+              "trades": 18
+            }
+          }
+        }
+      ]
     },
     {
       "key": "sonnet56",
@@ -695,21 +1116,20 @@
           {
             "ticker": "064350",
             "name": "현대로템",
-            "status": "provisional",
+            "status": "confirmed",
             "open": 71200,
             "close": 75500,
-            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
-            "closeStatus": "PROVISIONAL"
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → 15:30 종가 단일가 분봉(KIS 원본 시각 153000)",
+            "closeStatus": "KIS_AUCTION"
           }
         ],
         "publishedAt": "2026-12-29T06:40:54.189733+00:00",
-        "revision": "8c6a8a5cfd58aa95"
+        "revision": "f160f9142a2b9e2e"
       },
       "strategy": {
         "base": {
           "executed": true,
           "category": "PICK",
-          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
           "ticker": "064350",
           "name": "현대로템",
           "dayPct": 6.039325842696619,
@@ -730,11 +1150,11 @@
           },
           "asOf": "2026-12-29",
           "startDate": "2026-12-24",
-          "final": false,
-          "closeStatus": "PROVISIONAL",
+          "final": true,
+          "closeStatus": "KIS_AUCTION",
           "tradingDays": 3,
           "trades": 3,
-          "restatedBy": "POSTMARKET_CMP-289",
+          "restatedBy": "POSTMARKET_CMP-297",
           "net": {
             "dayPct": 5.799225842696635,
             "cumPct": 1.7932689908925603
@@ -756,9 +1176,83 @@
           "tradingDays": 3,
           "trades": 2
         }
-      }
+      },
+      "postmarketHistory": [
+        {
+          "replacedAt": "2026-12-30T06:41:02.422894+00:00",
+          "revision": "8c6a8a5cfd58aa95",
+          "postmarket": {
+            "status": "reviewed",
+            "results": [
+              {
+                "ticker": "064350",
+                "name": "현대로템",
+                "status": "provisional",
+                "open": 71200,
+                "close": 75500,
+                "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+                "closeStatus": "PROVISIONAL"
+              }
+            ],
+            "publishedAt": "2026-12-29T06:40:54.189733+00:00",
+            "revision": "8c6a8a5cfd58aa95"
+          },
+          "strategy": {
+            "base": {
+              "executed": true,
+              "category": "PICK",
+              "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+              "ticker": "064350",
+              "name": "현대로템",
+              "dayPct": 6.039325842696619,
+              "cumPct": 2.489940772855559,
+              "exposures": {
+                "1.0": {
+                  "dayPct": 6.039325842696619,
+                  "cumPct": 2.489940772855559
+                },
+                "0.5": {
+                  "dayPct": 3.0196629213483095,
+                  "cumPct": 1.288371466199667
+                },
+                "0.3": {
+                  "dayPct": 1.8117977528089857,
+                  "cumPct": 0.7835094241227081
+                }
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-12-24",
+              "final": false,
+              "closeStatus": "PROVISIONAL",
+              "tradingDays": 3,
+              "trades": 3,
+              "restatedBy": "POSTMARKET_CMP-289",
+              "net": {
+                "dayPct": 5.799225842696635,
+                "cumPct": 1.7932689908925603
+              }
+            },
+            "second": {
+              "executed": false,
+              "category": "NO_SECOND",
+              "detail": "모델이 1종목만 추천",
+              "dayPct": 0,
+              "cumPct": -2.405421566673316,
+              "net": {
+                "dayPct": 0,
+                "cumPct": -2.848712176236856
+              },
+              "asOf": "2026-12-29",
+              "startDate": "2026-12-24",
+              "final": true,
+              "tradingDays": 3,
+              "trades": 2
+            }
+          }
+        }
+      ]
     }
   ],
   "strategyVersion": "V1",
-  "updatedAt": "2026-12-29T06:41:26.360Z"
+  "updatedAt": "2026-12-30T06:41:20.849Z"
 }

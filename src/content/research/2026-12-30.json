@@ -11,7 +11,8 @@
       "PREMARKET_CMP_FABLE-291",
       "PREMARKET_CMP_ASTRA62-293",
       "PREMARKET_CMP_OPUS-294",
-      "PREMARKET_CMP_SONNET56-295"
+      "PREMARKET_CMP_SONNET56-295",
+      "POSTMARKET_CMP-297"
     ],
     "origins": [
       "158 서버 공개용 내보내기"
@@ -25,7 +26,8 @@
       "short": "Sonnet",
       "role": "operating",
       "runs": [
-        "PREMARKET-290"
+        "PREMARKET-290",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -100,8 +102,72 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          },
+          {
+            "ticker": "207940",
+            "name": "삼성바이오로직스",
+            "status": "provisional",
+            "open": 1481000,
+            "close": 1591000,
+            "prevClose": 1467000,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          },
+          {
+            "ticker": "139130",
+            "name": "iM금융지주",
+            "status": "provisional",
+            "open": 16140,
+            "close": 16150,
+            "prevClose": 16100,
+            "basis": "정규장 09:00 분봉 시가 → 마감 후 KRX 현재가 기반 잠정 종가",
+            "closeStatus": "PROVISIONAL_UNCONFIRMED"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:40:55.653779+00:00",
+        "revision": "37fc571c5e25539a"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 30.678970520701142,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 30.678970520701142
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 14.860823364142096
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 8.795082397751086
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 38,
+          "trades": 33,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     },
     {
@@ -111,7 +177,8 @@
       "short": "Opus",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_OPUS-294"
+        "PREMARKET_CMP_OPUS-294",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -188,8 +255,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:41:02.011506+00:00",
+        "revision": "67bc05a9a17bb805"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 26.464018500503904,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 26.464018500503904
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 13.030473982524482
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 7.759978415059043
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-06",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 38,
+          "trades": 35,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     },
     {
@@ -199,7 +310,8 @@
       "short": "Astra 6.3",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA63-292"
+        "PREMARKET_CMP_ASTRA63-292",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -269,8 +381,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:41:02.011506+00:00",
+        "revision": "dc367ced8ed6fb3c"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 3.0888593456699143,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 3.0888593456699143
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 1.5843199584310907
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 0.9601934435660375
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-12-24",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 4,
+          "trades": 4,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     },
     {
@@ -280,7 +436,8 @@
       "short": "Fable",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_FABLE-291"
+        "PREMARKET_CMP_FABLE-291",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -338,8 +495,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:41:02.011506+00:00",
+        "revision": "e5d5e001d0ee4d0b"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 39.670621069306634,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 39.670621069306634
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 18.53036487280244
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 10.81828815095931
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 23,
+          "trades": 21,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     },
     {
@@ -349,7 +550,8 @@
       "short": "Astra 6.2",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_ASTRA62-293"
+        "PREMARKET_CMP_ASTRA62-293",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -414,8 +616,52 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:41:02.011506+00:00",
+        "revision": "455b55359b45a024"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 22.231387694903027,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 22.231387694903027
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 10.915655362907795
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 6.49706221298223
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-11-27",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 23,
+          "trades": 22,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     },
     {
@@ -425,7 +671,8 @@
       "short": "Sonnet 5.6",
       "role": "comparison",
       "runs": [
-        "PREMARKET_CMP_SONNET56-295"
+        "PREMARKET_CMP_SONNET56-295",
+        "POSTMARKET_CMP-297"
       ],
       "premarket": {
         "status": "published",
@@ -498,11 +745,55 @@
         "rankStatus": "모델 순위 확인"
       },
       "postmarket": {
-        "status": "pending",
-        "results": []
+        "status": "reviewed",
+        "results": [
+          {
+            "ticker": "035250",
+            "name": "강원랜드",
+            "status": "provisional",
+            "open": 13690,
+            "close": 13770,
+            "basis": "09:00 분봉 시가(시가 단일가 포함) → KIS 현재가(KRX) 15:40 조회 - 시간외 단일가(16:00) 전 정규장 종가, 잠정 (다음 거래일 과거 분봉 종가 단일가로 확정)",
+            "closeStatus": "PROVISIONAL"
+          }
+        ],
+        "publishedAt": "2026-12-30T06:41:02.011506+00:00",
+        "revision": "dc367ced8ed6fb3c"
+      },
+      "strategy": {
+        "base": {
+          "executed": true,
+          "category": "PICK",
+          "detail": "잠정 종가 - 다음 거래일 종가 단일가로 확정",
+          "ticker": "035250",
+          "name": "강원랜드",
+          "dayPct": 0.5843681519357213,
+          "cumPct": 3.0888593456699143,
+          "exposures": {
+            "1.0": {
+              "dayPct": 0.5843681519357213,
+              "cumPct": 3.0888593456699143
+            },
+            "0.5": {
+              "dayPct": 0.29218407596786067,
+              "cumPct": 1.5843199584310907
+            },
+            "0.3": {
+              "dayPct": 0.1753104455807164,
+              "cumPct": 0.9601934435660375
+            }
+          },
+          "asOf": "2026-12-30",
+          "startDate": "2026-12-24",
+          "final": false,
+          "closeStatus": "PROVISIONAL",
+          "tradingDays": 4,
+          "trades": 4,
+          "restatedBy": "POSTMARKET_CMP-297"
+        }
       }
     }
   ],
   "strategyVersion": "V1",
-  "updatedAt": "2026-12-29T23:33:24.808Z"
+  "updatedAt": "2026-12-30T06:41:20.849Z"
 }
